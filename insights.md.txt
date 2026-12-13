@@ -1,0 +1,24 @@
+# Key Dashboard Insights
+
+## Overall Performance
+- Total Sales: 32,563,976
+- Total Profit: 3,395,812
+- Total Orders: 1,200
+
+## Analysis Performed
+1. Monthly Sales Trend – Analyzes how sales change over time.
+2. Sales by Region – Compares sales across different regions.
+3. Sales by Category – Examines sales across product categories.
+4. Sales by Customer Segment – Compares customer segment performance.
+5. Top 10 Products – Identifies the leading products based on sales.
+
+## Interactive Analysis
+The dashboard includes filters for:
+- Region
+- Category
+- Customer Segment
+
+These filters allow users to explore the data from different perspectives.
+
+## Conclusion
+The Tableau dashboard provides an interactive view of business sales and profit performance. It helps users explore sales trends, regional performance, product categories, and customer segments.

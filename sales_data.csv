@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,Customer_Name,Customer_Segment,Region,State,City,Category,Sub_Category,Product,Quantity,Sales,Discount,Profit,Payment_Mode
+ORD-00381,2025-01-02,Meera Nair,Small Business,East,Bihar,Patna,Furniture,Tables,Desk,3,27258.91,0.2,868.62,Cash
+ORD-00773,2025-01-02,Kabir Singh,Corporate,North,Uttar Pradesh,Lucknow,Furniture,Tables,Desk,2,17972.33,0.2,2992.18,UPI
+ORD-00901,2025-01-02,Advik Bose,Consumer,West,Maharashtra,Pune,Office Supplies,Paper,Notebook,1,114.56,0.0,36.95,Debit Card
+ORD-00845,2025-01-02,Advik Bose,Consumer,South,Telangana,Hyderabad,Furniture,Tables,Desk,1,7623.91,0.25,436.67,Credit Card
+ORD-00846,2025-01-02,Advik Bose,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Paper,Printer Paper,1,287.07,0.15,68.61,Debit Card
+ORD-00465,2025-01-03,Aarav Sharma,Corporate,South,Karnataka,Bengaluru,Office Supplies,Paper,Notebook,1,109.49,0.05,22.75,Net Banking
+ORD-00104,2025-01-03,Kiara Jain,Small Business,North,Delhi,Delhi,Office Supplies,Accessories,Stapler,1,252.59,0.05,67.29,Credit Card
+ORD-01190,2025-01-03,Kiara Jain,Corporate,South,Tamil Nadu,Chennai,Office Supplies,Paper,Printer Paper,5,1607.41,0.15,343.03,Debit Card
+ORD-00707,2025-01-03,Ishaan Kumar,Consumer,West,Gujarat,Ahmedabad,Technology,Computers,Laptop,2,107187.27,0.0,16422.76,Cash
+ORD-00575,2025-01-03,Kiara Jain,Consumer,East,West Bengal,Kolkata,Technology,Phones,Smartphone,1,21269.38,0.05,1656.81,Credit Card
+ORD-00303,2025-01-04,Tara Menon,Consumer,South,Tamil Nadu,Chennai,Furniture,Tables,Desk,3,24063.0,0.2,2842.47,Net Banking
+ORD-01070,2025-01-04,Ira Reddy,Small Business,North,Rajasthan,Jaipur,Furniture,Tables,Desk,1,11542.5,0.05,1671.24,Credit Card
+ORD-01175,2025-01-04,Advik Bose,Small Business,West,Maharashtra,Pune,Furniture,Chairs,Office Chair,3,16440.9,0.05,2860.06,Credit Card
+ORD-00790,2025-01-05,Rohan Iyer,Corporate,West,Maharashtra,Pune,Furniture,Storage,Bookshelf,4,24654.37,0.25,1637.89,Net Banking
+ORD-00801,2025-01-05,Neel Joshi,Consumer,North,Delhi,Delhi,Office Supplies,Paper,Notebook,3,301.7,0.2,55.51,Debit Card
+ORD-01038,2025-01-06,Kabir Singh,Corporate,North,Rajasthan,Jaipur,Technology,Computers,Laptop,2,83955.81,0.25,2777.04,Net Banking
+ORD-00410,2025-01-06,Meera Nair,Corporate,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,Printer Paper,5,1296.93,0.25,188.11,Cash
+ORD-00839,2025-01-06,Rohan Iyer,Corporate,West,Maharashtra,Pune,Technology,Accessories,Monitor,1,11839.66,0.1,925.91,Cash
+ORD-00889,2025-01-06,Ishaan Kumar,Corporate,North,Delhi,Delhi,Furniture,Chairs,Office Chair,4,19626.27,0.15,2561.45,Net Banking
+ORD-01121,2025-01-06,Meera Nair,Small Business,West,Gujarat,Ahmedabad,Technology,Accessories,Headphones,2,4604.17,0.05,465.44,Cash
+ORD-00478,2025-01-07,Ananya Rao,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Writing,Pen Set,1,159.29,0.2,29.4,Cash
+ORD-00415,2025-01-07,Rohan Iyer,Small Business,North,Rajasthan,Jaipur,Office Supplies,Accessories,Stapler,1,245.57,0.05,61.59,Net Banking
+ORD-00233,2025-01-08,Sana Khan,Corporate,West,Maharashtra,Mumbai,Office Supplies,Paper,Printer Paper,5,1467.1,0.1,328.37,Credit Card
+ORD-00540,2025-01-08,Kabir Singh,Small Business,West,Maharashtra,Mumbai,Furniture,Chairs,Office Chair,4,21659.29,0.1,3538.61,Cash
+ORD-00300,2025-01-08,Sana Khan,Small Business,East,Bihar,Patna,Technology,Accessories,Monitor,4,42644.77,0.2,369.13,UPI
+ORD-01167,2025-01-09,Ananya Rao,Corporate,South,Tamil Nadu,Coimbatore,Technology,Accessories,Headphones,3,6557.34,0.2,228.92,Cash
+ORD-00369,2025-01-09,Kabir Singh,Consumer,West,Maharashtra,Mumbai,Technology,Computers,Laptop,4,156448.43,0.25,-3123.81,Credit Card
+ORD-00821,2025-01-09,Meera Nair,Consumer,East,Odisha,Bhubaneswar,Office Supplies,Paper,Notebook,1,86.49,0.25,-7.84,Cash
+ORD-00272,2025-01-09,Ishaan Kumar,Consumer,East,Odisha,Bhubaneswar,Office Supplies,Paper,Printer Paper,2,601.21,0.15,126.12,Debit Card
+ORD-00170,2025-01-09,Neel Joshi,Corporate,North,Delhi,Delhi,Technology,Phones,Smartphone,1,22169.39,0.1,1600.14,Debit Card
+ORD-00429,2025-01-10,Tara Menon,Consumer,North,Delhi,Delhi,Technology,Accessories,Headphones,3,5552.48,0.25,-296.74,Cash
+ORD-01180,2025-01-10,Tara Menon,Corporate,East,Bihar,Patna,Technology,Accessories,Headphones,3,5485.09,0.25,-26.6,UPI
+ORD-00454,2025-01-10,Diya Patel,Consumer,South,Telangana,Hyderabad,Furniture,Storage,Bookshelf,3,25381.08,0.0,4889.83,Net Banking
+ORD-00830,2025-01-11,Meera Nair,Corporate,South,Karnataka,Bengaluru,Technology,Computers,Laptop,4,181953.55,0.2,8059.9,Credit Card
+ORD-00138,2025-01-12,Advik Bose,Small Business,West,Maharashtra,Pune,Furniture,Chairs,Office Chair,4,21955.65,0.15,2943.91,Credit Card
+ORD-00385,2025-01-12,Ishaan Kumar,Consumer,East,Odisha,Bhubaneswar,Technology,Phones,Smartphone,1,24493.99,0.0,3996.56,Net Banking
+ORD-00787,2025-01-12,Meera Nair,Small Business,West,Maharashtra,Mumbai,Technology,Phones,Smartphone,2,41033.32,0.1,3940.41,Cash
+ORD-00147,2025-01-13,Neel Joshi,Corporate,West,Gujarat,Ahmedabad,Technology,Accessories,Headphones,3,6143.81,0.1,635.92,Net Banking
+ORD-00663,2025-01-13,Aadhya Gupta,Corporate,East,Odisha,Bhubaneswar,Furniture,Tables,Desk,5,52299.16,0.0,10374.4,Net Banking
+ORD-00970,2025-01-14,Tara Menon,Small Business,South,Tamil Nadu,Chennai,Office Supplies,Writing,Pen Set,5,972.93,0.0,315.68,Net Banking
+ORD-00117,2025-01-14,Neel Joshi,Corporate,West,Gujarat,Ahmedabad,Office Supplies,Paper,Printer Paper,3,757.13,0.25,114.13,Net Banking
+ORD-00844,2025-01-14,Meera Nair,Small Business,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Notebook,3,323.26,0.15,73.17,Cash
+ORD-00328,2025-01-14,Kabir Singh,Corporate,East,Bihar,Patna,Technology,Phones,Smartphone,5,103346.79,0.15,1858.34,Credit Card
+ORD-00870,2025-01-15,Rohan Iyer,Small Business,North,Delhi,Delhi,Technology,Accessories,Headphones,2,3653.44,0.2,134.31,Net Banking
+ORD-00817,2025-01-16,Vivaan Shah,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Paper,Notebook,1,87.28,0.25,7.15,UPI
+ORD-00056,2025-01-16,Tara Menon,Small Business,West,Maharashtra,Mumbai,Technology,Accessories,Headphones,1,2312.99,0.0,416.74,Credit Card
+ORD-00562,2025-01-16,Vivaan Shah,Small Business,East,Bihar,Patna,Furniture,Tables,Desk,1,9929.12,0.05,2166.88,Debit Card
+ORD-01099,2025-01-16,Neel Joshi,Consumer,East,Bihar,Patna,Office Supplies,Paper,Printer Paper,3,902.11,0.15,187.89,UPI
+ORD-01019,2025-01-16,Kiara Jain,Corporate,East,Bihar,Patna,Office Supplies,Writing,Pen Set,5,785.37,0.2,159.97,Cash
+ORD-00250,2025-01-16,Meera Nair,Small Business,East,Bihar,Patna,Furniture,Storage,Bookshelf,5,34593.67,0.2,3462.79,Net Banking
+ORD-00902,2025-01-16,Neel Joshi,Corporate,West,Maharashtra,Mumbai,Office Supplies,Paper,Notebook,5,566.92,0.1,121.27,Net Banking
+ORD-01110,2025-01-17,Aadhya Gupta,Corporate,East,West Bengal,Kolkata,Furniture,Tables,Desk,5,51314.8,0.05,8063.26,UPI
+ORD-00811,2025-01-17,Kabir Singh,Corporate,East,Bihar,Patna,Furniture,Storage,Bookshelf,4,25276.73,0.2,1779.32,UPI
+ORD-00397,2025-01-17,Advik Bose,Small Business,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,Notebook,4,476.67,0.05,120.13,Credit Card
+ORD-00352,2025-01-17,Tara Menon,Small Business,West,Maharashtra,Mumbai,Office Supplies,Accessories,Stapler,5,1286.3,0.05,354.5,Cash
+ORD-00574,2025-01-18,Diya Patel,Consumer,East,Bihar,Patna,Technology,Accessories,Headphones,2,5304.07,0.05,506.79,Net Banking
+ORD-00584,2025-01-19,Aarav Sharma,Consumer,North,Uttar Pradesh,Lucknow,Technology,Computers,Laptop,4,212043.37,0.1,30403.74,UPI
+ORD-00848,2025-01-19,Neel Joshi,Small Business,West,Gujarat,Ahmedabad,Furniture,Chairs,Office Chair,5,35745.0,0.0,8524.58,Cash
+ORD-00699,2025-01-19,Rohan Iyer,Small Business,North,Delhi,Delhi,Office Supplies,Accessories,Stapler,4,840.24,0.2,173.24,Cash
+ORD-00546,2025-01-20,Ira Reddy,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Paper,Notebook,3,305.94,0.05,71.85,Debit Card
+ORD-00898,2025-01-20,Kiara Jain,Corporate,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,Printer Paper,2,772.81,0.0,222.48,UPI
+ORD-00887,2025-01-20,Ishaan Kumar,Corporate,East,Bihar,Patna,Technology,Phones,Smartphone,3,56852.65,0.2,3359.28,Cash
+ORD-00542,2025-01-21,Kiara Jain,Small Business,West,Maharashtra,Pune,Furniture,Storage,Bookshelf,3,24885.49,0.0,6794.45,Cash
+ORD-00858,2025-01-21,Advik Bose,Small Business,South,Karnataka,Bengaluru,Office Supplies,Paper,Printer Paper,1,240.03,0.25,40.49,Cash
+ORD-01026,2025-01-21,Aarav Sharma,Corporate,West,Maharashtra,Pune,Furniture,Tables,Desk,5,47117.01,0.1,6620.6,Debit Card
+ORD-01021,2025-01-21,Sana Khan,Consumer,North,Delhi,Delhi,Office Supplies,Paper,Notebook,1,88.42,0.2,9.32,Net Banking
+ORD-00150,2025-01-22,Sana Khan,Corporate,North,Delhi,Delhi,Furniture,Chairs,Office Chair,1,5650.07,0.2,360.89,Debit Card
+ORD-01136,2025-01-22,Meera Nair,Corporate,East,West Bengal,Kolkata,Office Supplies,Paper,Notebook,4,474.01,0.1,112.2,Credit Card
+ORD-00619,2025-01-23,Ira Reddy,Corporate,East,Bihar,Patna,Furniture,Tables,Desk,5,50934.92,0.15,5557.36,Net Banking
+ORD-00279,2025-01-24,Diya Patel,Consumer,South,Tamil Nadu,Coimbatore,Office Supplies,Writing,Pen Set,2,338.03,0.15,54.35,UPI
+ORD-00036,2025-01-24,Neel Joshi,Consumer,West,Maharashtra,Pune,Furniture,Chairs,Office Chair,1,5912.16,0.15,699.57,Credit Card
+ORD-01035,2025-01-25,Ira Reddy,Consumer,West,Maharashtra,Mumbai,Furniture,Storage,Bookshelf,4,23604.63,0.25,2145.88,UPI
+ORD-00045,2025-01-25,Vivaan Shah,Consumer,North,Delhi,Delhi,Office Supplies,Paper,Printer Paper,5,1701.49,0.0,555.08,Debit Card
+ORD-00518,2025-01-25,Diya Patel,Corporate,East,Odisha,Bhubaneswar,Technology,Computers,Laptop,2,104084.39,0.0,17669.51,Net Banking
+ORD-00387,2025-01-25,Neel Joshi,Consumer,East,Bihar,Patna,Technology,Accessories,Headphones,2,4282.6,0.05,396.39,Debit Card
+ORD-00899,2025-01-26,Tara Menon,Small Business,East,West Bengal,Kolkata,Office Supplies,Accessories,Stapler,3,655.35,0.15,144.85,Debit Card
+ORD-01022,2025-01-27,Rohan Iyer,Consumer,South,Telangana,Hyderabad,Furniture,Chairs,Office Chair,4,21627.99,0.1,3875.87,Cash
+ORD-00659,2025-01-27,Ishaan Kumar,Consumer,South,Tamil Nadu,Chennai,Furniture,Storage,Bookshelf,2,10781.01,0.25,803.83,Debit Card
+ORD-01055,2025-01-28,Arjun Das,Small Business,South,Tamil Nadu,Chennai,Technology,Computers,Laptop,2,77078.54,0.25,-511.9,Credit Card
+ORD-00069,2025-01-28,Advik Bose,Corporate,West,Gujarat,Ahmedabad,Office Supplies,Writing,Pen Set,2,329.22,0.0,87.83,Net Banking
+ORD-01027,2025-01-29,Ishaan Kumar,Consumer,East,Odisha,Bhubaneswar,Furniture,Storage,Bookshelf,3,23596.95,0.0,5269.67,Net Banking
+ORD-00127,2025-01-29,Aarav Sharma,Small Business,East,West Bengal,Kolkata,Technology,Phones,Smartphone,3,51888.99,0.15,-558.58,Debit Card
+ORD-00217,2025-01-29,Diya Patel,Consumer,North,Rajasthan,Jaipur,Furniture,Tables,Desk,1,7457.67,0.25,171.9,Debit Card
+ORD-01096,2025-01-30,Arjun Das,Corporate,West,Gujarat,Ahmedabad,Office Supplies,Paper,Notebook,3,273.05,0.25,53.15,Net Banking
+ORD-00439,2025-01-30,Kiara Jain,Corporate,East,Bihar,Patna,Office Supplies,Paper,Printer Paper,1,329.85,0.15,48.51,UPI
+ORD-00280,2025-01-31,Arjun Das,Small Business,North,Uttar Pradesh,Lucknow,Office Supplies,Writing,Pen Set,1,152.5,0.05,38.75,Net Banking
+ORD-01122,2025-01-31,Tara Menon,Corporate,East,Odisha,Bhubaneswar,Technology,Computers,Laptop,3,155499.25,0.05,14507.6,Credit Card
+ORD-00431,2025-01-31,Sana Khan,Small Business,South,Karnataka,Bengaluru,Office Supplies,Writing,Pen Set,5,788.72,0.05,215.54,Debit Card
+ORD-00246,2025-01-31,Tara Menon,Consumer,North,Uttar Pradesh,Lucknow,Furniture,Chairs,Office Chair,5,23640.61,0.25,-145.49,UPI
+ORD-00678,2025-01-31,Ira Reddy,Corporate,South,Karnataka,Bengaluru,Office Supplies,Paper,Notebook,2,178.1,0.2,39.96,Debit Card
+ORD-00196,2025-02-01,Aarav Sharma,Consumer,South,Telangana,Hyderabad,Technology,Phones,Smartphone,1,22130.33,0.1,2253.22,Cash
+ORD-00007,2025-02-01,Ananya Rao,Corporate,North,Uttar Pradesh,Lucknow,Furniture,Storage,Bookshelf,1,7118.62,0.0,1490.71,UPI
+ORD-00881,2025-02-01,Aarav Sharma,Corporate,West,Maharashtra,Pune,Office Supplies,Paper,Notebook,1,114.49,0.0,40.0,UPI
+ORD-00753,2025-02-01,Neel Joshi,Consumer,South,Telangana,Hyderabad,Office Supplies,Accessories,Stapler,5,1140.37,0.1,243.6,Credit Card
+ORD-00728,2025-02-02,Meera Nair,Small Business,East,Odisha,Bhubaneswar,Furniture,Tables,Desk,3,22226.33,0.25,628.11,Credit Card
+ORD-00172,2025-02-02,Diya Patel,Small Business,West,Gujarat,Ahmedabad,Furniture,Tables,Desk,5,46010.13,0.25,2925.96,Debit Card
+ORD-00695,2025-02-02,Aadhya Gupta,Small Business,East,Odisha,Bhubaneswar,Office Supplies,Accessories,Stapler,3,706.14,0.15,142.01,Debit Card
+ORD-00001,2025-02-02,Ira Reddy,Consumer,North,Delhi,Delhi,Office Supplies,Writing,Pen Set,5,860.82,0.1,210.11,Credit Card
+ORD-00359,2025-02-03,Rohan Iyer,Consumer,West,Maharashtra,Pune,Technology,Accessories,Monitor,5,58881.75,0.1,5293.79,Debit Card
+ORD-00133,2025-02-03,Aadhya Gupta,Small Business,West,Maharashtra,Pune,Technology,Phones,Smartphone,2,32932.72,0.15,934.68,Net Banking
+ORD-00910,2025-02-03,Aadhya Gupta,Corporate,West,Maharashtra,Mumbai,Technology,Accessories,Monitor,3,30842.67,0.2,1759.15,Credit Card
+ORD-00826,2025-02-03,Kabir Singh,Consumer,South,Tamil Nadu,Coimbatore,Furniture,Tables,Desk,2,18147.59,0.25,115.81,Net Banking
+ORD-00033,2025-02-03,Advik Bose,Consumer,North,Delhi,Delhi,Technology,Phones,Smartphone,5,89916.53,0.2,3309.76,Net Banking
+ORD-00700,2025-02-04,Aarav Sharma,Consumer,North,Delhi,Delhi,Furniture,Storage,Bookshelf,3,16833.38,0.25,751.76,Credit Card
+ORD-00791,2025-02-04,Ira Reddy,Small Business,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,4,32816.0,0.0,8721.63,Cash
+ORD-00376,2025-02-04,Arjun Das,Small Business,North,Delhi,Delhi,Furniture,Chairs,Office Chair,5,32374.94,0.1,4585.25,Credit Card
+ORD-00977,2025-02-04,Rohan Iyer,Small Business,East,West Bengal,Kolkata,Furniture,Tables,Desk,1,11929.19,0.0,3048.23,Net Banking
+ORD-00010,2025-02-04,Aadhya Gupta,Consumer,West,Maharashtra,Pune,Furniture,Storage,Bookshelf,4,32425.95,0.0,6617.64,Debit Card
+ORD-00581,2025-02-04,Meera Nair,Corporate,East,Odisha,Bhubaneswar,Furniture,Chairs,Office Chair,1,7065.57,0.0,1421.95,UPI
+ORD-00243,2025-02-04,Sana Khan,Consumer,West,Maharashtra,Mumbai,Furniture,Chairs,Office Chair,4,27715.43,0.0,4622.1,UPI
+ORD-00674,2025-02-04,Aadhya Gupta,Small Business,South,Telangana,Hyderabad,Office Supplies,Accessories,Stapler,4,817.89,0.15,175.22,UPI
+ORD-00951,2025-02-04,Neel Joshi,Small Business,North,Uttar Pradesh,Lucknow,Technology,Computers,Laptop,3,174309.66,0.05,18757.12,Net Banking
+ORD-00218,2025-02-05,Neel Joshi,Corporate,East,West Bengal,Kolkata,Office Supplies,Paper,Notebook,1,123.44,0.0,25.08,Cash
+ORD-00087,2025-02-05,Arjun Das,Corporate,North,Rajasthan,Jaipur,Furniture,Tables,Desk,4,39761.75,0.1,7370.03,Debit Card
+ORD-00588,2025-02-06,Kiara Jain,Consumer,North,Rajasthan,Jaipur,Technology,Computers,Laptop,4,204915.71,0.05,37573.27,Cash
+ORD-00891,2025-02-06,Ishaan Kumar,Small Business,North,Rajasthan,Jaipur,Office Supplies,Paper,Printer Paper,1,291.86,0.15,48.85,Net Banking
+ORD-00258,2025-02-07,Rohan Iyer,Small Business,East,Odisha,Bhubaneswar,Technology,Computers,Laptop,3,111297.84,0.25,1552.29,Debit Card
+ORD-00580,2025-02-07,Rohan Iyer,Corporate,North,Rajasthan,Jaipur,Furniture,Tables,Desk,3,25057.15,0.2,2984.9,Credit Card
+ORD-00583,2025-02-08,Diya Patel,Corporate,South,Tamil Nadu,Chennai,Furniture,Storage,Bookshelf,3,16853.92,0.25,785.94,Debit Card
+ORD-00460,2025-02-08,Ishaan Kumar,Small Business,South,Karnataka,Bengaluru,Technology,Accessories,Headphones,4,9759.72,0.1,761.92,Credit Card
+ORD-01166,2025-02-08,Vivaan Shah,Corporate,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,5,37849.98,0.05,6487.65,Credit Card
+ORD-00818,2025-02-08,Diya Patel,Corporate,East,West Bengal,Kolkata,Office Supplies,Writing,Pen Set,5,748.17,0.1,219.42,UPI
+ORD-00171,2025-02-08,Tara Menon,Small Business,West,Gujarat,Ahmedabad,Office Supplies,Paper,Printer Paper,5,1717.58,0.0,635.9,UPI
+ORD-00516,2025-02-08,Meera Nair,Small Business,North,Delhi,Delhi,Furniture,Tables,Desk,2,16609.4,0.15,1918.52,UPI
+ORD-00322,2025-02-09,Tara Menon,Small Business,South,Tamil Nadu,Coimbatore,Office Supplies,Accessories,Stapler,4,883.79,0.0,217.97,Debit Card
+ORD-00480,2025-02-09,Aadhya Gupta,Corporate,North,Delhi,Delhi,Technology,Accessories,Monitor,4,39619.78,0.2,662.82,UPI
+ORD-00310,2025-02-09,Ishaan Kumar,Corporate,East,West Bengal,Kolkata,Furniture,Storage,Bookshelf,2,13840.3,0.05,2379.65,Net Banking
+ORD-00808,2025-02-10,Vivaan Shah,Corporate,South,Tamil Nadu,Coimbatore,Technology,Computers,Laptop,2,116672.94,0.05,12887.65,Debit Card
+ORD-00873,2025-02-11,Arjun Das,Small Business,East,Bihar,Patna,Office Supplies,Paper,Notebook,1,92.21,0.15,11.69,Debit Card
+ORD-00501,2025-02-11,Aarav Sharma,Corporate,North,Rajasthan,Jaipur,Office Supplies,Paper,Printer Paper,1,294.35,0.2,35.57,UPI
+ORD-00120,2025-02-11,Tara Menon,Corporate,South,Tamil Nadu,Chennai,Technology,Computers,Laptop,2,93289.24,0.15,5434.75,Cash
+ORD-01020,2025-02-12,Ananya Rao,Small Business,South,Telangana,Hyderabad,Furniture,Storage,Bookshelf,5,32189.8,0.15,3640.19,Net Banking
+ORD-00538,2025-02-12,Ishaan Kumar,Corporate,East,Odisha,Bhubaneswar,Office Supplies,Paper,Notebook,5,661.87,0.0,186.34,Cash
+ORD-00726,2025-02-12,Kiara Jain,Small Business,South,Karnataka,Bengaluru,Technology,Accessories,Headphones,2,4968.75,0.05,560.8,Debit Card
+ORD-00365,2025-02-12,Ishaan Kumar,Small Business,North,Rajasthan,Jaipur,Technology,Phones,Smartphone,4,89523.54,0.05,7475.63,Credit Card
+ORD-01157,2025-02-13,Ishaan Kumar,Corporate,East,Bihar,Patna,Office Supplies,Accessories,Stapler,4,864.5,0.2,119.88,Debit Card
+ORD-00778,2025-02-13,Aadhya Gupta,Small Business,West,Gujarat,Ahmedabad,Technology,Computers,Laptop,5,280992.72,0.05,29986.94,Credit Card
+ORD-00313,2025-02-13,Tara Menon,Corporate,South,Tamil Nadu,Coimbatore,Technology,Computers,Laptop,2,106616.44,0.1,8463.74,Net Banking
+ORD-00497,2025-02-13,Kiara Jain,Consumer,South,Karnataka,Bengaluru,Furniture,Tables,Desk,2,22906.86,0.05,3651.95,UPI
+ORD-01050,2025-02-13,Tara Menon,Consumer,North,Delhi,Delhi,Technology,Accessories,Monitor,2,22440.07,0.1,2208.54,Credit Card
+ORD-00863,2025-02-13,Vivaan Shah,Small Business,East,Odisha,Bhubaneswar,Office Supplies,Writing,Pen Set,5,699.2,0.25,107.82,Cash
+ORD-00946,2025-02-13,Arjun Das,Small Business,North,Delhi,Delhi,Office Supplies,Accessories,Stapler,1,279.45,0.0,81.04,UPI
+ORD-00724,2025-02-13,Aarav Sharma,Small Business,West,Maharashtra,Pune,Office Supplies,Paper,Notebook,1,104.02,0.05,38.22,Credit Card
+ORD-00198,2025-02-13,Ishaan Kumar,Consumer,East,Bihar,Patna,Furniture,Storage,Bookshelf,1,6684.86,0.25,-25.21,Credit Card
+ORD-00418,2025-02-14,Aadhya Gupta,Small Business,South,Karnataka,Bengaluru,Technology,Phones,Smartphone,2,30813.65,0.25,133.89,Credit Card
+ORD-00784,2025-02-14,Diya Patel,Corporate,West,Maharashtra,Mumbai,Furniture,Storage,Bookshelf,4,21700.39,0.25,1778.8,Cash
+ORD-00783,2025-02-14,Ishaan Kumar,Consumer,East,West Bengal,Kolkata,Furniture,Chairs,Office Chair,4,22953.69,0.0,4669.25,Credit Card
+ORD-00386,2025-02-14,Ananya Rao,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Accessories,Stapler,4,719.79,0.25,109.88,UPI
+ORD-00436,2025-02-15,Aarav Sharma,Small Business,West,Maharashtra,Pune,Furniture,Storage,Bookshelf,4,21183.46,0.25,1107.35,UPI
+ORD-00874,2025-02-15,Aarav Sharma,Corporate,East,West Bengal,Kolkata,Technology,Accessories,Headphones,1,2772.46,0.0,482.05,Net Banking
+ORD-00221,2025-02-16,Advik Bose,Small Business,South,Tamil Nadu,Chennai,Technology,Accessories,Monitor,2,20687.29,0.1,1667.06,Cash
+ORD-00018,2025-02-16,Neel Joshi,Small Business,West,Gujarat,Ahmedabad,Technology,Accessories,Monitor,4,37482.73,0.25,-1068.81,Net Banking
+ORD-00759,2025-02-16,Aarav Sharma,Consumer,East,West Bengal,Kolkata,Office Supplies,Accessories,Stapler,3,594.94,0.15,124.92,UPI
+ORD-01005,2025-02-16,Ishaan Kumar,Corporate,North,Delhi,Delhi,Furniture,Chairs,Office Chair,3,16239.59,0.15,1687.83,Credit Card
+ORD-00157,2025-02-16,Sana Khan,Small Business,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,3,23424.35,0.0,5152.54,Debit Card
+ORD-00945,2025-02-17,Meera Nair,Small Business,West,Maharashtra,Mumbai,Office Supplies,Accessories,Stapler,1,202.84,0.2,34.4,Net Banking
+ORD-00434,2025-02-17,Tara Menon,Corporate,West,Maharashtra,Mumbai,Office Supplies,Writing,Pen Set,1,184.6,0.0,61.94,Net Banking
+ORD-00705,2025-02-17,Aadhya Gupta,Consumer,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,Notebook,5,463.33,0.2,70.66,UPI
+ORD-00074,2025-02-17,Advik Bose,Consumer,North,Rajasthan,Jaipur,Technology,Phones,Smartphone,1,18645.41,0.05,1794.47,Cash
+ORD-00670,2025-02-18,Aadhya Gupta,Consumer,South,Tamil Nadu,Coimbatore,Office Supplies,Accessories,Stapler,1,237.17,0.05,71.84,Credit Card
+ORD-00948,2025-02-18,Kabir Singh,Small Business,East,Odisha,Bhubaneswar,Technology,Accessories,Monitor,1,9487.44,0.2,125.97,UPI
+ORD-00443,2025-02-18,Diya Patel,Corporate,East,Bihar,Patna,Office Supplies,Paper,Printer Paper,3,916.15,0.15,190.09,Debit Card
+ORD-00414,2025-02-18,Rohan Iyer,Consumer,North,Uttar Pradesh,Lucknow,Technology,Accessories,Headphones,1,1725.31,0.25,-6.03,Net Banking
+ORD-00604,2025-02-19,Kiara Jain,Corporate,South,Tamil Nadu,Chennai,Technology,Phones,Smartphone,5,89669.14,0.1,11027.95,Credit Card
+ORD-00823,2025-02-19,Meera Nair,Consumer,East,Odisha,Bhubaneswar,Furniture,Tables,Desk,2,22841.18,0.0,4784.57,Debit Card
+ORD-00721,2025-02-20,Neel Joshi,Consumer,East,Odisha,Bhubaneswar,Technology,Accessories,Headphones,5,8614.01,0.25,-45.95,Cash
+ORD-00682,2025-02-20,Aarav Sharma,Small Business,East,West Bengal,Kolkata,Office Supplies,Accessories,Stapler,1,183.91,0.25,32.42,Debit Card
+ORD-01090,2025-02-21,Neel Joshi,Consumer,East,Odisha,Bhubaneswar,Technology,Accessories,Headphones,3,6513.6,0.05,708.56,Cash
+ORD-00118,2025-02-21,Diya Patel,Small Business,East,Bihar,Patna,Furniture,Tables,Desk,4,39239.8,0.05,7045.6,UPI
+ORD-00462,2025-02-21,Tara Menon,Consumer,South,Tamil Nadu,Chennai,Technology,Computers,Laptop,1,49146.02,0.2,1007.89,Net Banking
+ORD-00620,2025-02-21,Kabir Singh,Corporate,East,Odisha,Bhubaneswar,Furniture,Chairs,Office Chair,2,13287.9,0.0,2357.68,Cash
+ORD-00306,2025-02-21,Aadhya Gupta,Small Business,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,5,37097.6,0.0,8578.8,Debit Card
+ORD-00100,2025-02-21,Vivaan Shah,Corporate,East,Odisha,Bhubaneswar,Technology,Computers,Laptop,3,144928.52,0.05,17003.94,Credit Card
+ORD-00769,2025-02-21,Kabir Singh,Corporate,North,Delhi,Delhi,Office Supplies,Accessories,Stapler,1,206.37,0.1,62.81,UPI
+ORD-00241,2025-02-21,Kiara Jain,Corporate,East,Odisha,Bhubaneswar,Office Supplies,Paper,Printer Paper,3,805.87,0.2,136.53,Cash
+ORD-01187,2025-02-21,Ira Reddy,Consumer,North,Rajasthan,Jaipur,Furniture,Tables,Desk,2,21790.13,0.1,3788.56,Cash
+ORD-00329,2025-02-21,Tara Menon,Small Business,West,Gujarat,Ahmedabad,Office Supplies,Writing,Pen Set,5,727.6,0.15,154.53,Cash
+ORD-00834,2025-02-22,Kabir Singh,Small Business,East,West Bengal,Kolkata,Office Supplies,Accessories,Stapler,3,585.4,0.15,111.34,Cash
+ORD-00924,2025-02-22,Vivaan Shah,Corporate,North,Delhi,Delhi,Office Supplies,Paper,Notebook,5,443.44,0.25,59.04,Credit Card
+ORD-01063,2025-02-22,Aadhya Gupta,Consumer,South,Tamil Nadu,Chennai,Furniture,Storage,Bookshelf,3,21034.45,0.15,2942.94,UPI
+ORD-00528,2025-02-22,Arjun Das,Consumer,West,Maharashtra,Mumbai,Technology,Computers,Laptop,2,89777.5,0.2,2480.18,Debit Card
+ORD-00408,2025-02-22,Rohan Iyer,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Accessories,Stapler,1,250.94,0.0,50.92,Debit Card
+ORD-00256,2025-02-22,Aadhya Gupta,Small Business,South,Telangana,Hyderabad,Office Supplies,Accessories,Stapler,3,685.85,0.05,165.04,Debit Card
+ORD-00752,2025-02-23,Aarav Sharma,Small Business,West,Maharashtra,Pune,Office Supplies,Paper,Printer Paper,3,1028.54,0.0,333.5,Debit Card
+ORD-00975,2025-02-23,Kabir Singh,Small Business,East,West Bengal,Kolkata,Technology,Computers,Laptop,3,115589.86,0.25,-4089.08,Net Banking
+ORD-00522,2025-02-23,Meera Nair,Small Business,North,Rajasthan,Jaipur,Technology,Accessories,Monitor,4,45627.49,0.05,4894.55,UPI
+ORD-00457,2025-02-24,Ishaan Kumar,Consumer,South,Telangana,Hyderabad,Technology,Computers,Laptop,1,42616.52,0.2,2058.83,Debit Card
+ORD-01104,2025-02-24,Ishaan Kumar,Corporate,North,Rajasthan,Jaipur,Furniture,Storage,Bookshelf,4,27266.37,0.15,3541.92,Credit Card
+ORD-00938,2025-02-24,Vivaan Shah,Consumer,West,Maharashtra,Pune,Technology,Accessories,Headphones,3,6090.04,0.2,130.15,UPI
+ORD-00390,2025-02-25,Tara Menon,Corporate,North,Delhi,Delhi,Furniture,Tables,Desk,1,9076.49,0.2,796.26,Net Banking
+ORD-00182,2025-02-25,Diya Patel,Corporate,East,Odisha,Bhubaneswar,Office Supplies,Paper,Notebook,5,516.87,0.1,140.68,Net Banking
+ORD-00273,2025-02-25,Tara Menon,Corporate,West,Gujarat,Ahmedabad,Office Supplies,Accessories,Stapler,2,393.44,0.25,25.43,Cash
+ORD-00357,2025-02-25,Rohan Iyer,Corporate,South,Tamil Nadu,Coimbatore,Furniture,Chairs,Office Chair,1,5869.72,0.15,716.54,Net Banking
+ORD-00533,2025-02-26,Tara Menon,Small Business,North,Uttar Pradesh,Lucknow,Furniture,Storage,Bookshelf,2,13136.82,0.25,952.73,Credit Card
+ORD-00536,2025-02-26,Meera Nair,Consumer,South,Tamil Nadu,Chennai,Furniture,Chairs,Office Chair,4,19291.05,0.25,1736.75,Credit Card
+ORD-00058,2025-02-26,Sana Khan,Consumer,South,Tamil Nadu,Coimbatore,Furniture,Tables,Desk,1,9552.4,0.15,726.02,Credit Card
+ORD-00961,2025-02-26,Kiara Jain,Small Business,South,Tamil Nadu,Chennai,Technology,Phones,Smartphone,5,100675.3,0.1,9584.27,UPI
+ORD-01046,2025-02-26,Aadhya Gupta,Corporate,North,Delhi,Delhi,Technology,Accessories,Monitor,2,20364.42,0.1,2183.01,Debit Card
+ORD-00884,2025-02-26,Rohan Iyer,Corporate,South,Karnataka,Bengaluru,Furniture,Storage,Bookshelf,1,7032.33,0.05,1333.73,UPI
+ORD-00937,2025-02-27,Ananya Rao,Small Business,North,Delhi,Delhi,Technology,Accessories,Monitor,4,52360.0,0.0,8927.8,UPI
+ORD-00847,2025-02-27,Ananya Rao,Consumer,East,Bihar,Patna,Office Supplies,Paper,Printer Paper,2,638.15,0.05,174.37,UPI
+ORD-00750,2025-02-27,Kabir Singh,Corporate,South,Karnataka,Bengaluru,Technology,Computers,Laptop,3,137950.39,0.15,10951.9,Debit Card
+ORD-00287,2025-02-28,Ira Reddy,Consumer,East,Odisha,Bhubaneswar,Office Supplies,Accessories,Stapler,1,196.32,0.15,53.77,Debit Card
+ORD-00178,2025-02-28,Kabir Singh,Consumer,South,Tamil Nadu,Chennai,Office Supplies,Paper,Notebook,1,126.56,0.0,47.7,Debit Card
+ORD-00083,2025-02-28,Kiara Jain,Consumer,West,Maharashtra,Pune,Office Supplies,Paper,Printer Paper,4,1315.21,0.1,318.06,Debit Card
+ORD-01076,2025-03-01,Diya Patel,Consumer,West,Maharashtra,Pune,Furniture,Chairs,Office Chair,2,10912.8,0.2,494.7,Cash
+ORD-00467,2025-03-02,Meera Nair,Corporate,East,West Bengal,Kolkata,Furniture,Storage,Bookshelf,5,31085.72,0.25,1331.98,Credit Card
+ORD-00187,2025-03-02,Neel Joshi,Corporate,South,Telangana,Hyderabad,Furniture,Tables,Desk,5,39087.89,0.2,3253.92,UPI
+ORD-00041,2025-03-02,Ananya Rao,Small Business,North,Uttar Pradesh,Lucknow,Technology,Accessories,Monitor,4,40143.67,0.15,3464.45,Credit Card
+ORD-00623,2025-03-02,Kiara Jain,Small Business,East,Bihar,Patna,Technology,Accessories,Headphones,5,9877.47,0.25,-94.02,Cash
+ORD-00350,2025-03-02,Kabir Singh,Corporate,East,Bihar,Patna,Furniture,Tables,Desk,4,39534.12,0.05,7370.56,Net Banking
+ORD-01078,2025-03-02,Kiara Jain,Corporate,West,Maharashtra,Pune,Technology,Accessories,Monitor,5,52586.85,0.1,6533.58,Cash
+ORD-00532,2025-03-02,Diya Patel,Consumer,East,West Bengal,Kolkata,Furniture,Storage,Bookshelf,2,15794.35,0.05,2627.1,UPI
+ORD-00168,2025-03-02,Advik Bose,Small Business,East,Bihar,Patna,Technology,Computers,Laptop,1,53034.43,0.1,6954.31,Debit Card
+ORD-00703,2025-03-03,Meera Nair,Small Business,East,Bihar,Patna,Office Supplies,Paper,Notebook,5,570.43,0.05,144.23,Net Banking
+ORD-00685,2025-03-03,Advik Bose,Small Business,East,West Bengal,Kolkata,Office Supplies,Writing,Pen Set,4,739.93,0.05,196.31,Cash
+ORD-00704,2025-03-04,Arjun Das,Consumer,West,Maharashtra,Mumbai,Technology,Accessories,Headphones,3,7601.67,0.0,1182.07,Cash
+ORD-00262,2025-03-04,Diya Patel,Consumer,North,Delhi,Delhi,Office Supplies,Accessories,Stapler,2,380.97,0.2,63.67,UPI
+ORD-01193,2025-03-04,Meera Nair,Small Business,North,Uttar Pradesh,Lucknow,Technology,Computers,Laptop,1,39837.4,0.2,2466.4,UPI
+ORD-00411,2025-03-05,Meera Nair,Consumer,West,Maharashtra,Pune,Technology,Accessories,Monitor,3,30877.3,0.05,3930.75,Net Banking
+ORD-00259,2025-03-05,Meera Nair,Small Business,East,Odisha,Bhubaneswar,Office Supplies,Accessories,Stapler,5,967.7,0.25,113.76,Net Banking
+ORD-00544,2025-03-05,Ira Reddy,Consumer,West,Maharashtra,Mumbai,Furniture,Tables,Desk,5,47973.38,0.2,4171.52,Net Banking
+ORD-01032,2025-03-05,Diya Patel,Corporate,West,Maharashtra,Pune,Office Supplies,Accessories,Stapler,3,650.71,0.2,130.58,Cash
+ORD-00908,2025-03-05,Neel Joshi,Small Business,North,Delhi,Delhi,Furniture,Storage,Bookshelf,5,32695.53,0.15,3604.3,Debit Card
+ORD-01174,2025-03-06,Ananya Rao,Consumer,South,Telangana,Hyderabad,Furniture,Chairs,Office Chair,4,25269.91,0.0,6121.27,Credit Card
+ORD-00661,2025-03-06,Meera Nair,Consumer,South,Karnataka,Bengaluru,Furniture,Tables,Desk,2,21741.76,0.0,5077.89,Debit Card
+ORD-00761,2025-03-06,Diya Patel,Corporate,West,Maharashtra,Pune,Furniture,Storage,Bookshelf,1,8924.05,0.0,2392.65,UPI
+ORD-00230,2025-03-06,Kabir Singh,Small Business,North,Uttar Pradesh,Lucknow,Furniture,Storage,Bookshelf,2,14948.65,0.1,2045.95,Net Banking
+ORD-00251,2025-03-07,Ishaan Kumar,Small Business,West,Gujarat,Ahmedabad,Technology,Phones,Smartphone,4,91110.64,0.05,11154.35,Net Banking
+ORD-00392,2025-03-07,Sana Khan,Consumer,South,Telangana,Hyderabad,Technology,Phones,Smartphone,3,57205.49,0.1,3477.62,Net Banking
+ORD-00349,2025-03-07,Diya Patel,Corporate,South,Telangana,Hyderabad,Office Supplies,Accessories,Stapler,1,219.57,0.2,33.49,Net Banking
+ORD-01106,2025-03-08,Neel Joshi,Small Business,South,Tamil Nadu,Chennai,Furniture,Tables,Desk,2,18689.66,0.15,2694.29,Credit Card
+ORD-00912,2025-03-08,Kabir Singh,Consumer,South,Telangana,Hyderabad,Office Supplies,Accessories,Stapler,3,666.97,0.0,216.12,Credit Card
+ORD-00635,2025-03-08,Ishaan Kumar,Small Business,East,Odisha,Bhubaneswar,Office Supplies,Writing,Pen Set,4,606.51,0.15,113.65,Debit Card
+ORD-00023,2025-03-08,Ira Reddy,Small Business,East,Odisha,Bhubaneswar,Technology,Computers,Laptop,3,147800.19,0.2,5069.4,UPI
+ORD-00469,2025-03-08,Diya Patel,Corporate,North,Delhi,Delhi,Technology,Phones,Smartphone,2,45980.36,0.0,7914.48,Debit Card
+ORD-00564,2025-03-08,Kiara Jain,Corporate,East,Bihar,Patna,Technology,Computers,Laptop,4,185902.5,0.05,16349.35,Debit Card
+ORD-00253,2025-03-10,Kiara Jain,Corporate,East,Bihar,Patna,Furniture,Storage,Bookshelf,3,24969.59,0.0,5479.42,UPI
+ORD-00072,2025-03-11,Ishaan Kumar,Corporate,North,Delhi,Delhi,Technology,Accessories,Monitor,3,27860.03,0.15,1914.53,Net Banking
+ORD-01178,2025-03-11,Kiara Jain,Small Business,East,West Bengal,Kolkata,Furniture,Tables,Desk,3,22202.26,0.25,914.69,Cash
+ORD-01115,2025-03-12,Kiara Jain,Corporate,West,Maharashtra,Mumbai,Furniture,Chairs,Office Chair,5,26374.32,0.1,4352.92,Net Banking
+ORD-00523,2025-03-12,Aarav Sharma,Corporate,North,Rajasthan,Jaipur,Office Supplies,Accessories,Stapler,3,712.96,0.05,194.16,Credit Card
+ORD-00888,2025-03-12,Kabir Singh,Consumer,East,Bihar,Patna,Furniture,Chairs,Office Chair,3,15874.18,0.15,2114.82,Net Banking
+ORD-01113,2025-03-12,Vivaan Shah,Corporate,West,Maharashtra,Pune,Technology,Accessories,Monitor,4,46801.54,0.0,8146.81,UPI
+ORD-00543,2025-03-13,Neel Joshi,Consumer,West,Maharashtra,Mumbai,Technology,Accessories,Headphones,3,5753.85,0.15,215.43,Cash
+ORD-00398,2025-03-13,Tara Menon,Small Business,West,Maharashtra,Pune,Office Supplies,Paper,Notebook,1,115.88,0.05,41.99,Net Banking
+ORD-00052,2025-03-13,Diya Patel,Corporate,North,Delhi,Delhi,Office Supplies,Paper,Printer Paper,5,1644.27,0.1,446.47,Cash
+ORD-00993,2025-03-13,Ira Reddy,Small Business,South,Tamil Nadu,Coimbatore,Furniture,Tables,Desk,3,27024.11,0.25,1794.91,UPI
+ORD-00838,2025-03-14,Rohan Iyer,Corporate,South,Telangana,Hyderabad,Office Supplies,Accessories,Stapler,2,522.67,0.0,141.93,Credit Card
+ORD-00426,2025-03-14,Aadhya Gupta,Small Business,North,Uttar Pradesh,Lucknow,Technology,Accessories,Headphones,1,2127.81,0.15,144.67,UPI
+ORD-00102,2025-03-14,Aadhya Gupta,Corporate,East,West Bengal,Kolkata,Furniture,Chairs,Office Chair,1,6494.9,0.1,1016.94,Debit Card
+ORD-00009,2025-03-15,Ishaan Kumar,Consumer,North,Uttar Pradesh,Lucknow,Technology,Accessories,Headphones,2,3670.42,0.25,-62.17,UPI
+ORD-00339,2025-03-15,Kabir Singh,Small Business,West,Maharashtra,Pune,Furniture,Chairs,Office Chair,3,18540.44,0.15,2431.45,Debit Card
+ORD-00664,2025-03-15,Vivaan Shah,Consumer,North,Delhi,Delhi,Office Supplies,Paper,Notebook,3,351.95,0.0,111.9,Cash
+ORD-00872,2025-03-15,Diya Patel,Small Business,East,Odisha,Bhubaneswar,Furniture,Storage,Bookshelf,2,14190.39,0.1,3147.34,Debit Card
+ORD-01085,2025-03-15,Advik Bose,Small Business,North,Uttar Pradesh,Lucknow,Furniture,Chairs,Office Chair,5,36392.51,0.0,7706.67,Net Banking
+ORD-00224,2025-03-15,Kabir Singh,Corporate,West,Maharashtra,Pune,Furniture,Storage,Bookshelf,5,36732.26,0.1,5717.91,UPI
+ORD-00653,2025-03-15,Aarav Sharma,Small Business,East,Bihar,Patna,Office Supplies,Writing,Pen Set,2,313.63,0.15,60.44,Cash
+ORD-00735,2025-03-18,Meera Nair,Corporate,North,Rajasthan,Jaipur,Office Supplies,Paper,Printer Paper,2,549.38,0.25,80.92,Debit Card
+ORD-01072,2025-03-18,Kabir Singh,Corporate,South,Telangana,Hyderabad,Office Supplies,Writing,Pen Set,3,461.54,0.1,100.07,Cash
+ORD-00142,2025-03-20,Ira Reddy,Small Business,West,Maharashtra,Pune,Furniture,Chairs,Office Chair,3,17211.46,0.15,2482.99,Net Banking
+ORD-00903,2025-03-21,Aarav Sharma,Consumer,North,Delhi,Delhi,Technology,Phones,Smartphone,3,60770.31,0.15,4080.47,Credit Card
+ORD-00964,2025-03-21,Ira Reddy,Consumer,North,Delhi,Delhi,Furniture,Storage,Bookshelf,3,25312.05,0.05,5247.51,Credit Card
+ORD-00363,2025-03-23,Meera Nair,Consumer,West,Maharashtra,Mumbai,Office Supplies,Writing,Pen Set,5,791.39,0.2,159.72,Cash
+ORD-00078,2025-03-24,Ira Reddy,Corporate,East,Odisha,Bhubaneswar,Technology,Accessories,Headphones,1,2072.04,0.15,149.15,Debit Card
+ORD-00976,2025-03-24,Diya Patel,Small Business,West,Maharashtra,Mumbai,Technology,Computers,Laptop,4,197053.41,0.1,28887.51,Debit Card
+ORD-00032,2025-03-24,Diya Patel,Corporate,West,Gujarat,Ahmedabad,Technology,Computers,Laptop,3,172139.02,0.05,19698.22,Debit Card
+ORD-00412,2025-03-25,Advik Bose,Small Business,West,Maharashtra,Mumbai,Office Supplies,Paper,Printer Paper,4,1341.42,0.1,253.12,Net Banking
+ORD-00567,2025-03-25,Sana Khan,Consumer,East,West Bengal,Kolkata,Office Supplies,Paper,Printer Paper,2,620.34,0.1,127.44,Net Banking
+ORD-00626,2025-03-26,Vivaan Shah,Consumer,South,Karnataka,Bengaluru,Technology,Accessories,Headphones,2,3979.54,0.15,97.28,UPI
+ORD-00326,2025-03-26,Advik Bose,Corporate,South,Tamil Nadu,Chennai,Office Supplies,Paper,Notebook,4,392.22,0.25,51.32,Credit Card
+ORD-00486,2025-03-26,Advik Bose,Corporate,East,West Bengal,Kolkata,Furniture,Tables,Desk,4,31145.21,0.25,1768.98,UPI
+ORD-01112,2025-03-26,Ananya Rao,Small Business,West,Maharashtra,Pune,Office Supplies,Writing,Pen Set,1,170.96,0.15,38.79,Credit Card
+ORD-00637,2025-03-27,Arjun Das,Small Business,West,Maharashtra,Mumbai,Furniture,Chairs,Office Chair,2,8921.25,0.25,247.81,Debit Card
+ORD-00148,2025-03-27,Sana Khan,Consumer,North,Uttar Pradesh,Lucknow,Technology,Phones,Smartphone,2,36513.81,0.2,1785.75,UPI
+ORD-00566,2025-03-28,Kiara Jain,Small Business,South,Karnataka,Bengaluru,Office Supplies,Paper,Printer Paper,5,1393.3,0.25,215.1,Debit Card
+ORD-00510,2025-03-28,Neel Joshi,Small Business,East,West Bengal,Kolkata,Furniture,Storage,Bookshelf,3,19851.23,0.25,1094.16,UPI
+ORD-00327,2025-03-28,Ananya Rao,Small Business,West,Gujarat,Ahmedabad,Office Supplies,Writing,Pen Set,1,166.96,0.05,43.61,Debit Card
+ORD-00719,2025-03-28,Kiara Jain,Small Business,South,Tamil Nadu,Chennai,Technology,Computers,Laptop,3,140665.76,0.05,22106.13,UPI
+ORD-00832,2025-03-29,Meera Nair,Consumer,South,Tamil Nadu,Coimbatore,Technology,Phones,Smartphone,1,15715.1,0.25,-76.96,Cash
+ORD-00097,2025-03-29,Ananya Rao,Corporate,East,West Bengal,Kolkata,Furniture,Tables,Desk,2,22974.49,0.0,3941.87,Debit Card
+ORD-00189,2025-03-29,Ishaan Kumar,Corporate,West,Maharashtra,Mumbai,Technology,Computers,Laptop,1,44448.93,0.25,-403.46,UPI
+ORD-00593,2025-03-29,Diya Patel,Consumer,West,Maharashtra,Pune,Furniture,Tables,Desk,1,9573.71,0.05,1787.03,Credit Card
+ORD-00854,2025-03-29,Ishaan Kumar,Small Business,West,Maharashtra,Pune,Furniture,Tables,Desk,2,23937.79,0.0,5896.26,Cash
+ORD-01047,2025-03-29,Meera Nair,Small Business,South,Telangana,Hyderabad,Office Supplies,Writing,Pen Set,1,124.15,0.25,-2.26,Debit Card
+ORD-00384,2025-03-29,Aarav Sharma,Corporate,East,Odisha,Bhubaneswar,Technology,Computers,Laptop,5,212056.96,0.2,9759.87,Net Banking
+ORD-01124,2025-03-30,Vivaan Shah,Small Business,South,Tamil Nadu,Chennai,Furniture,Chairs,Office Chair,4,24899.1,0.0,4530.2,Credit Card
+ORD-00857,2025-03-31,Ananya Rao,Corporate,East,Odisha,Bhubaneswar,Technology,Computers,Laptop,1,49463.19,0.0,9912.4,Credit Card
+ORD-01013,2025-03-31,Meera Nair,Small Business,East,Odisha,Bhubaneswar,Furniture,Chairs,Office Chair,3,19111.81,0.0,4183.09,Cash
+ORD-00315,2025-03-31,Rohan Iyer,Corporate,West,Gujarat,Ahmedabad,Technology,Accessories,Headphones,2,4220.2,0.1,396.37,UPI
+ORD-00119,2025-03-31,Ishaan Kumar,Consumer,South,Tamil Nadu,Coimbatore,Furniture,Storage,Bookshelf,1,6558.7,0.25,283.43,Credit Card
+ORD-01107,2025-03-31,Meera Nair,Consumer,West,Maharashtra,Mumbai,Technology,Computers,Laptop,2,101701.36,0.0,14385.62,Debit Card
+ORD-00989,2025-03-31,Ira Reddy,Small Business,South,Karnataka,Bengaluru,Furniture,Storage,Bookshelf,2,12866.05,0.25,791.75,Credit Card
+ORD-00831,2025-03-31,Sana Khan,Corporate,North,Rajasthan,Jaipur,Furniture,Tables,Desk,3,32451.72,0.05,6970.29,Debit Card
+ORD-00508,2025-04-01,Kabir Singh,Corporate,North,Rajasthan,Jaipur,Office Supplies,Paper,Printer Paper,5,1509.96,0.1,370.21,Credit Card
+ORD-00925,2025-04-01,Ananya Rao,Small Business,East,Odisha,Bhubaneswar,Furniture,Chairs,Office Chair,5,34049.34,0.0,8225.6,Credit Card
+ORD-00617,2025-04-02,Tara Menon,Small Business,South,Telangana,Hyderabad,Technology,Computers,Laptop,2,90634.94,0.2,4024.16,Net Banking
+ORD-00483,2025-04-02,Rohan Iyer,Corporate,East,Odisha,Bhubaneswar,Office Supplies,Writing,Pen Set,1,119.33,0.25,5.3,Debit Card
+ORD-00568,2025-04-02,Rohan Iyer,Small Business,South,Karnataka,Bengaluru,Office Supplies,Paper,Printer Paper,4,1170.34,0.15,268.73,UPI
+ORD-00696,2025-04-03,Kiara Jain,Consumer,West,Maharashtra,Mumbai,Furniture,Storage,Bookshelf,1,6701.2,0.25,587.6,Debit Card
+ORD-00919,2025-04-03,Ishaan Kumar,Small Business,North,Delhi,Delhi,Furniture,Storage,Bookshelf,5,27574.88,0.25,1543.56,Cash
+ORD-00933,2025-04-04,Diya Patel,Consumer,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,3,21333.94,0.05,3131.8,Cash
+ORD-00346,2025-04-04,Ira Reddy,Small Business,North,Delhi,Delhi,Office Supplies,Writing,Pen Set,1,180.43,0.05,47.72,Cash
+ORD-01179,2025-04-05,Aarav Sharma,Corporate,West,Maharashtra,Mumbai,Office Supplies,Paper,Notebook,2,229.3,0.05,65.49,Cash
+ORD-00380,2025-04-06,Advik Bose,Corporate,West,Maharashtra,Pune,Technology,Accessories,Headphones,4,8421.98,0.05,836.31,Credit Card
+ORD-00211,2025-04-06,Ishaan Kumar,Small Business,East,West Bengal,Kolkata,Furniture,Chairs,Office Chair,3,15363.65,0.15,1526.17,UPI
+ORD-00209,2025-04-07,Tara Menon,Consumer,West,Gujarat,Ahmedabad,Furniture,Chairs,Office Chair,5,24199.24,0.25,2000.98,Credit Card
+ORD-00292,2025-04-08,Neel Joshi,Consumer,East,Odisha,Bhubaneswar,Furniture,Chairs,Office Chair,5,32723.6,0.1,4051.74,Cash
+ORD-00206,2025-04-08,Diya Patel,Corporate,East,West Bengal,Kolkata,Furniture,Storage,Bookshelf,1,7716.91,0.05,1292.54,UPI
+ORD-00618,2025-04-08,Ananya Rao,Corporate,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,Printer Paper,1,269.03,0.15,57.39,Cash
+ORD-00744,2025-04-09,Sana Khan,Consumer,South,Tamil Nadu,Chennai,Office Supplies,Accessories,Stapler,3,601.4,0.1,134.36,Credit Card
+ORD-01011,2025-04-09,Kabir Singh,Corporate,West,Maharashtra,Pune,Furniture,Storage,Bookshelf,4,28285.56,0.05,5650.47,Credit Card
+ORD-01123,2025-04-09,Aarav Sharma,Consumer,West,Maharashtra,Pune,Office Supplies,Paper,Printer Paper,3,878.15,0.25,127.79,Cash
+ORD-00890,2025-04-09,Sana Khan,Corporate,South,Telangana,Hyderabad,Office Supplies,Writing,Pen Set,1,166.64,0.0,50.4,Credit Card
+ORD-00509,2025-04-09,Kabir Singh,Consumer,East,West Bengal,Kolkata,Technology,Phones,Smartphone,4,81708.65,0.0,13397.05,Cash
+ORD-00779,2025-04-09,Arjun Das,Small Business,East,Bihar,Patna,Technology,Accessories,Monitor,4,44705.63,0.05,6698.91,Net Banking
+ORD-00216,2025-04-10,Diya Patel,Corporate,West,Gujarat,Ahmedabad,Furniture,Tables,Desk,5,43444.48,0.15,5119.98,Cash
+ORD-00143,2025-04-11,Kiara Jain,Small Business,South,Telangana,Hyderabad,Technology,Accessories,Headphones,2,3629.7,0.25,110.23,Net Banking
+ORD-00281,2025-04-11,Sana Khan,Corporate,North,Rajasthan,Jaipur,Office Supplies,Writing,Pen Set,5,834.15,0.0,264.73,Credit Card
+ORD-00505,2025-04-11,Kabir Singh,Small Business,East,Bihar,Patna,Technology,Accessories,Headphones,2,4529.9,0.0,500.81,Credit Card
+ORD-00950,2025-04-12,Kiara Jain,Corporate,West,Gujarat,Ahmedabad,Technology,Accessories,Monitor,1,9875.82,0.2,170.15,Net Banking
+ORD-00111,2025-04-12,Ira Reddy,Corporate,East,West Bengal,Kolkata,Technology,Accessories,Headphones,4,9206.46,0.05,1263.52,Credit Card
+ORD-00039,2025-04-12,Diya Patel,Small Business,North,Uttar Pradesh,Lucknow,Furniture,Chairs,Office Chair,2,9614.21,0.2,1055.35,Net Banking
+ORD-00413,2025-04-12,Arjun Das,Corporate,West,Maharashtra,Mumbai,Office Supplies,Paper,Printer Paper,4,1423.51,0.0,421.78,UPI
+ORD-01192,2025-04-12,Advik Bose,Consumer,North,Uttar Pradesh,Lucknow,Technology,Accessories,Monitor,4,41248.25,0.05,4896.5,UPI
+ORD-01028,2025-04-13,Tara Menon,Small Business,West,Maharashtra,Pune,Furniture,Chairs,Office Chair,1,6284.75,0.05,1365.61,Net Banking
+ORD-00152,2025-04-13,Ira Reddy,Corporate,North,Uttar Pradesh,Lucknow,Furniture,Storage,Bookshelf,4,30337.44,0.0,6932.01,Cash
+ORD-00314,2025-04-13,Meera Nair,Corporate,North,Uttar Pradesh,Lucknow,Technology,Computers,Laptop,2,91310.21,0.1,8191.13,Net Banking
+ORD-00399,2025-04-13,Kabir Singh,Small Business,South,Karnataka,Bengaluru,Technology,Accessories,Headphones,2,4374.3,0.15,521.38,Net Banking
+ORD-00299,2025-04-14,Kiara Jain,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Writing,Pen Set,4,589.63,0.15,124.67,Debit Card
+ORD-00573,2025-04-14,Meera Nair,Consumer,West,Maharashtra,Mumbai,Furniture,Storage,Bookshelf,5,39071.43,0.0,9483.02,Net Banking
+ORD-00534,2025-04-14,Kiara Jain,Small Business,North,Rajasthan,Jaipur,Office Supplies,Accessories,Stapler,2,484.99,0.05,137.95,Credit Card
+ORD-00814,2025-04-14,Advik Bose,Corporate,East,Bihar,Patna,Technology,Accessories,Headphones,1,2055.01,0.2,38.68,UPI
+ORD-00450,2025-04-15,Arjun Das,Consumer,South,Telangana,Hyderabad,Office Supplies,Accessories,Stapler,3,797.34,0.0,229.84,UPI
+ORD-00481,2025-04-16,Ishaan Kumar,Small Business,North,Uttar Pradesh,Lucknow,Technology,Accessories,Monitor,5,40057.34,0.25,-766.98,Cash
+ORD-00096,2025-04-16,Aadhya Gupta,Consumer,East,Bihar,Patna,Furniture,Storage,Bookshelf,2,14034.03,0.1,2180.18,Cash
+ORD-00855,2025-04-16,Arjun Das,Consumer,North,Delhi,Delhi,Office Supplies,Writing,Pen Set,4,721.25,0.0,230.05,Credit Card
+ORD-00841,2025-04-16,Diya Patel,Consumer,West,Gujarat,Ahmedabad,Technology,Accessories,Monitor,3,24128.18,0.25,-235.29,Debit Card
+ORD-00495,2025-04-16,Tara Menon,Consumer,West,Maharashtra,Pune,Technology,Accessories,Monitor,3,34085.46,0.1,2587.56,Debit Card
+ORD-00660,2025-04-16,Sana Khan,Small Business,West,Maharashtra,Pune,Furniture,Storage,Bookshelf,2,15789.79,0.0,3901.01,Cash
+ORD-01114,2025-04-17,Advik Bose,Small Business,South,Karnataka,Bengaluru,Technology,Phones,Smartphone,3,69085.61,0.0,10207.16,Debit Card
+ORD-00342,2025-04-17,Kabir Singh,Corporate,South,Tamil Nadu,Coimbatore,Furniture,Tables,Desk,1,9160.68,0.1,1194.32,Credit Card
+ORD-00154,2025-04-18,Meera Nair,Consumer,North,Rajasthan,Jaipur,Furniture,Storage,Bookshelf,3,21287.07,0.2,755.58,Net Banking
+ORD-00796,2025-04-18,Vivaan Shah,Corporate,West,Maharashtra,Pune,Technology,Phones,Smartphone,1,23303.88,0.05,3657.65,Cash
+ORD-00271,2025-04-18,Kiara Jain,Consumer,North,Delhi,Delhi,Technology,Phones,Smartphone,2,30045.33,0.25,198.7,Debit Card
+ORD-00419,2025-04-19,Neel Joshi,Corporate,West,Maharashtra,Pune,Office Supplies,Paper,Printer Paper,2,627.15,0.05,160.52,Credit Card
+ORD-00638,2025-04-19,Kiara Jain,Small Business,East,Odisha,Bhubaneswar,Furniture,Chairs,Office Chair,5,25736.32,0.15,2869.27,UPI
+ORD-00263,2025-04-20,Diya Patel,Small Business,South,Karnataka,Bengaluru,Furniture,Tables,Desk,2,24301.42,0.0,4561.45,Credit Card
+ORD-00442,2025-04-20,Aadhya Gupta,Corporate,East,West Bengal,Kolkata,Furniture,Chairs,Office Chair,3,13797.03,0.2,549.16,UPI
+ORD-00353,2025-04-20,Arjun Das,Corporate,South,Telangana,Hyderabad,Technology,Accessories,Headphones,2,4594.33,0.0,740.44,UPI
+ORD-00971,2025-04-20,Advik Bose,Corporate,South,Tamil Nadu,Coimbatore,Technology,Accessories,Headphones,3,6629.68,0.0,798.66,Credit Card
+ORD-00928,2025-04-20,Ira Reddy,Small Business,South,Telangana,Hyderabad,Furniture,Tables,Desk,3,25147.35,0.15,3652.72,Net Banking
+ORD-00190,2025-04-21,Rohan Iyer,Small Business,East,West Bengal,Kolkata,Office Supplies,Paper,Notebook,3,259.85,0.2,42.53,UPI
+ORD-00802,2025-04-21,Rohan Iyer,Small Business,North,Rajasthan,Jaipur,Office Supplies,Paper,Printer Paper,5,1550.58,0.2,218.26,Credit Card
+ORD-00307,2025-04-21,Sana Khan,Consumer,West,Maharashtra,Mumbai,Technology,Accessories,Headphones,2,4640.48,0.15,328.31,Debit Card
+ORD-00136,2025-04-21,Ira Reddy,Consumer,North,Uttar Pradesh,Lucknow,Furniture,Chairs,Office Chair,3,19326.84,0.1,2512.63,Net Banking
+ORD-00952,2025-04-22,Rohan Iyer,Small Business,North,Uttar Pradesh,Lucknow,Office Supplies,Writing,Pen Set,3,492.1,0.1,123.04,Debit Card
+ORD-01105,2025-04-22,Vivaan Shah,Corporate,South,Tamil Nadu,Chennai,Office Supplies,Paper,Notebook,4,407.48,0.1,71.98,UPI
+ORD-00226,2025-04-22,Rohan Iyer,Consumer,North,Rajasthan,Jaipur,Office Supplies,Accessories,Stapler,4,766.08,0.25,137.58,Cash
+ORD-01155,2025-04-22,Kabir Singh,Corporate,West,Maharashtra,Pune,Office Supplies,Writing,Pen Set,5,681.36,0.25,81.93,UPI
+ORD-01186,2025-04-23,Meera Nair,Small Business,West,Maharashtra,Mumbai,Technology,Phones,Smartphone,1,16026.08,0.2,152.94,Net Banking
+ORD-00239,2025-04-23,Aadhya Gupta,Consumer,East,West Bengal,Kolkata,Furniture,Chairs,Office Chair,1,6879.8,0.0,1140.22,UPI
+ORD-01060,2025-04-24,Sana Khan,Small Business,South,Telangana,Hyderabad,Furniture,Storage,Bookshelf,3,18809.62,0.2,1623.71,UPI
+ORD-00333,2025-04-24,Kiara Jain,Consumer,West,Maharashtra,Mumbai,Office Supplies,Paper,Printer Paper,5,1827.4,0.05,495.22,Cash
+ORD-00526,2025-04-24,Kiara Jain,Consumer,North,Delhi,Delhi,Furniture,Storage,Bookshelf,1,7118.22,0.2,498.49,UPI
+ORD-00400,2025-04-24,Kiara Jain,Small Business,West,Maharashtra,Mumbai,Furniture,Storage,Bookshelf,1,6204.45,0.15,577.6,Net Banking
+ORD-00088,2025-04-25,Vivaan Shah,Consumer,East,Odisha,Bhubaneswar,Furniture,Tables,Desk,4,37590.45,0.2,4850.52,Net Banking
+ORD-01014,2025-04-25,Meera Nair,Consumer,East,West Bengal,Kolkata,Technology,Phones,Smartphone,3,61448.77,0.0,10353.57,UPI
+ORD-00447,2025-04-25,Ananya Rao,Corporate,South,Telangana,Hyderabad,Technology,Computers,Laptop,1,45658.8,0.1,3109.67,Debit Card
+ORD-01034,2025-04-25,Kiara Jain,Consumer,South,Karnataka,Bengaluru,Furniture,Storage,Bookshelf,3,22316.88,0.1,3363.46,Debit Card
+ORD-00749,2025-04-25,Aadhya Gupta,Corporate,South,Tamil Nadu,Chennai,Furniture,Tables,Desk,3,33291.46,0.05,5588.14,Debit Card
+ORD-00748,2025-04-25,Sana Khan,Corporate,West,Gujarat,Ahmedabad,Office Supplies,Accessories,Stapler,4,885.16,0.1,198.07,Net Banking
+ORD-01177,2025-04-26,Tara Menon,Corporate,North,Uttar Pradesh,Lucknow,Office Supplies,Accessories,Stapler,3,688.1,0.1,160.01,Cash
+ORD-00968,2025-04-26,Kabir Singh,Consumer,South,Telangana,Hyderabad,Technology,Computers,Laptop,4,149542.37,0.25,-199.96,Cash
+ORD-00799,2025-04-26,Diya Patel,Small Business,North,Uttar Pradesh,Lucknow,Office Supplies,Writing,Pen Set,4,554.83,0.15,129.9,Cash
+ORD-00368,2025-04-26,Sana Khan,Consumer,West,Maharashtra,Mumbai,Technology,Accessories,Headphones,1,1692.21,0.25,5.24,Cash
+ORD-00988,2025-04-26,Tara Menon,Small Business,West,Maharashtra,Pune,Furniture,Chairs,Office Chair,4,20309.28,0.2,2499.13,Credit Card
+ORD-00309,2025-04-26,Neel Joshi,Corporate,East,Odisha,Bhubaneswar,Technology,Accessories,Monitor,4,39544.51,0.1,3933.43,Credit Card
+ORD-00338,2025-04-26,Tara Menon,Corporate,East,Odisha,Bhubaneswar,Technology,Phones,Smartphone,4,61455.11,0.25,-108.43,Net Banking
+ORD-00525,2025-04-27,Sana Khan,Corporate,West,Gujarat,Ahmedabad,Office Supplies,Writing,Pen Set,3,406.78,0.2,92.93,Credit Card
+ORD-00554,2025-04-27,Ishaan Kumar,Corporate,East,Odisha,Bhubaneswar,Technology,Accessories,Headphones,3,5803.64,0.15,364.36,UPI
+ORD-00403,2025-04-27,Ira Reddy,Small Business,North,Delhi,Delhi,Technology,Accessories,Headphones,5,11706.74,0.05,2314.88,Cash
+ORD-00321,2025-04-28,Rohan Iyer,Corporate,East,Bihar,Patna,Technology,Computers,Laptop,5,220676.85,0.25,5400.4,Cash
+ORD-00167,2025-04-28,Ira Reddy,Corporate,West,Gujarat,Ahmedabad,Furniture,Chairs,Office Chair,2,8972.42,0.25,502.4,UPI
+ORD-00607,2025-04-28,Rohan Iyer,Consumer,West,Maharashtra,Mumbai,Furniture,Tables,Desk,5,60283.67,0.0,9586.23,Net Banking
+ORD-00595,2025-04-28,Meera Nair,Corporate,North,Delhi,Delhi,Technology,Phones,Smartphone,2,46619.63,0.0,8442.74,Debit Card
+ORD-00066,2025-04-29,Neel Joshi,Small Business,East,Bihar,Patna,Furniture,Tables,Desk,4,35028.9,0.1,4942.41,Debit Card
+ORD-01095,2025-04-30,Vivaan Shah,Small Business,South,Telangana,Hyderabad,Technology,Accessories,Monitor,1,11236.74,0.1,861.86,Cash
+ORD-00632,2025-04-30,Vivaan Shah,Small Business,North,Rajasthan,Jaipur,Technology,Accessories,Monitor,1,12527.08,0.0,2245.16,Debit Card
+ORD-00646,2025-04-30,Ishaan Kumar,Small Business,North,Delhi,Delhi,Furniture,Storage,Bookshelf,3,20303.1,0.1,3263.62,Credit Card
+ORD-00077,2025-05-01,Kiara Jain,Small Business,West,Maharashtra,Pune,Technology,Accessories,Headphones,5,8820.75,0.25,-208.4,Credit Card
+ORD-01145,2025-05-01,Meera Nair,Small Business,North,Delhi,Delhi,Furniture,Chairs,Office Chair,2,9265.71,0.25,427.35,Cash
+ORD-00254,2025-05-01,Rohan Iyer,Corporate,South,Karnataka,Bengaluru,Furniture,Chairs,Office Chair,4,19660.66,0.15,2883.96,UPI
+ORD-00487,2025-05-02,Diya Patel,Consumer,North,Delhi,Delhi,Office Supplies,Writing,Pen Set,1,176.7,0.0,57.78,Debit Card
+ORD-01030,2025-05-02,Ishaan Kumar,Consumer,East,West Bengal,Kolkata,Office Supplies,Accessories,Stapler,2,394.15,0.2,58.17,Net Banking
+ORD-00294,2025-05-02,Ananya Rao,Consumer,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,4,25424.17,0.15,3022.92,UPI
+ORD-00738,2025-05-02,Ishaan Kumar,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Accessories,Stapler,4,990.85,0.05,286.65,Credit Card
+ORD-01069,2025-05-02,Kabir Singh,Corporate,West,Maharashtra,Pune,Office Supplies,Writing,Pen Set,3,436.66,0.2,69.06,UPI
+ORD-00371,2025-05-03,Sana Khan,Small Business,West,Gujarat,Ahmedabad,Technology,Phones,Smartphone,4,89021.15,0.05,7755.85,UPI
+ORD-00169,2025-05-03,Diya Patel,Corporate,West,Maharashtra,Mumbai,Technology,Computers,Laptop,2,117242.47,0.0,15491.78,Net Banking
+ORD-00199,2025-05-04,Vivaan Shah,Corporate,South,Tamil Nadu,Chennai,Office Supplies,Paper,Notebook,3,319.08,0.05,81.72,Net Banking
+ORD-01176,2025-05-04,Diya Patel,Corporate,South,Karnataka,Bengaluru,Office Supplies,Accessories,Stapler,4,881.79,0.1,226.31,UPI
+ORD-00627,2025-05-04,Aadhya Gupta,Corporate,East,West Bengal,Kolkata,Office Supplies,Paper,Notebook,2,232.37,0.1,55.63,UPI
+ORD-01142,2025-05-04,Meera Nair,Small Business,South,Tamil Nadu,Chennai,Furniture,Tables,Desk,4,39443.26,0.05,8370.09,Net Banking
+ORD-01160,2025-05-05,Ishaan Kumar,Corporate,North,Rajasthan,Jaipur,Furniture,Tables,Desk,3,32544.5,0.05,5420.27,Debit Card
+ORD-00991,2025-05-06,Kiara Jain,Small Business,North,Rajasthan,Jaipur,Office Supplies,Accessories,Stapler,3,575.24,0.2,105.14,UPI
+ORD-00197,2025-05-06,Rohan Iyer,Consumer,South,Telangana,Hyderabad,Furniture,Tables,Desk,5,46174.75,0.15,5784.1,Debit Card
+ORD-00139,2025-05-07,Ishaan Kumar,Corporate,West,Maharashtra,Mumbai,Office Supplies,Paper,Printer Paper,3,871.8,0.1,220.91,Net Banking
+ORD-00268,2025-05-07,Ishaan Kumar,Corporate,West,Maharashtra,Mumbai,Technology,Phones,Smartphone,4,79307.25,0.05,7877.22,Credit Card
+ORD-00979,2025-05-09,Ira Reddy,Small Business,West,Gujarat,Ahmedabad,Technology,Computers,Laptop,2,112001.61,0.05,10614.69,Net Banking
+ORD-00044,2025-05-10,Advik Bose,Small Business,West,Maharashtra,Pune,Technology,Computers,Laptop,2,89294.07,0.15,5033.82,Cash
+ORD-00521,2025-05-11,Rohan Iyer,Corporate,North,Delhi,Delhi,Furniture,Chairs,Office Chair,1,6758.53,0.05,1397.76,UPI
+ORD-00998,2025-05-12,Diya Patel,Consumer,East,Bihar,Patna,Technology,Accessories,Headphones,2,4881.13,0.05,608.66,Net Banking
+ORD-00765,2025-05-12,Sana Khan,Corporate,South,Telangana,Hyderabad,Furniture,Storage,Bookshelf,2,17908.75,0.0,3973.68,Credit Card
+ORD-00301,2025-05-13,Diya Patel,Small Business,West,Maharashtra,Pune,Office Supplies,Paper,Printer Paper,3,1015.79,0.1,239.73,Net Banking
+ORD-00194,2025-05-13,Vivaan Shah,Consumer,South,Telangana,Hyderabad,Office Supplies,Paper,Notebook,4,348.88,0.2,64.04,Credit Card
+ORD-00746,2025-05-13,Rohan Iyer,Corporate,North,Delhi,Delhi,Office Supplies,Writing,Pen Set,4,698.42,0.05,205.44,Net Banking
+ORD-00053,2025-05-13,Sana Khan,Corporate,South,Telangana,Hyderabad,Technology,Computers,Laptop,4,230588.09,0.05,22827.29,UPI
+ORD-00063,2025-05-14,Vivaan Shah,Consumer,North,Rajasthan,Jaipur,Office Supplies,Paper,Printer Paper,4,1071.19,0.2,199.23,Net Banking
+ORD-00630,2025-05-14,Arjun Das,Small Business,South,Telangana,Hyderabad,Technology,Accessories,Headphones,5,9424.82,0.25,-252.5,Credit Card
+ORD-00201,2025-05-14,Sana Khan,Small Business,North,Rajasthan,Jaipur,Furniture,Chairs,Office Chair,4,23842.61,0.15,3994.68,Cash
+ORD-01138,2025-05-14,Rohan Iyer,Consumer,West,Maharashtra,Mumbai,Furniture,Chairs,Office Chair,5,31663.26,0.0,7522.42,Credit Card
+ORD-01052,2025-05-14,Aarav Sharma,Consumer,North,Delhi,Delhi,Furniture,Storage,Bookshelf,4,27396.66,0.2,4264.62,UPI
+ORD-00393,2025-05-15,Advik Bose,Corporate,East,Bihar,Patna,Furniture,Tables,Desk,1,11193.8,0.05,2130.0,Net Banking
+ORD-00628,2025-05-15,Diya Patel,Corporate,South,Telangana,Hyderabad,Technology,Accessories,Headphones,5,10726.49,0.2,58.16,Net Banking
+ORD-01151,2025-05-16,Arjun Das,Consumer,West,Maharashtra,Pune,Office Supplies,Paper,Printer Paper,5,1474.6,0.05,385.03,Debit Card
+ORD-01044,2025-05-16,Arjun Das,Consumer,West,Maharashtra,Pune,Technology,Computers,Laptop,3,141132.37,0.05,17398.65,Cash
+ORD-00332,2025-05-16,Kabir Singh,Consumer,North,Delhi,Delhi,Office Supplies,Paper,Printer Paper,4,1226.41,0.05,352.87,Debit Card
+ORD-00022,2025-05-16,Kiara Jain,Consumer,South,Tamil Nadu,Chennai,Office Supplies,Writing,Pen Set,4,692.68,0.0,181.93,UPI
+ORD-00909,2025-05-16,Arjun Das,Small Business,West,Maharashtra,Pune,Furniture,Tables,Desk,2,19906.53,0.0,4360.06,Credit Card
+ORD-00068,2025-05-16,Sana Khan,Corporate,East,Odisha,Bhubaneswar,Office Supplies,Paper,Notebook,5,623.35,0.05,187.79,Credit Card
+ORD-00576,2025-05-17,Tara Menon,Corporate,West,Gujarat,Ahmedabad,Furniture,Tables,Desk,5,45366.97,0.15,6810.65,Net Banking
+ORD-00374,2025-05-17,Ira Reddy,Consumer,East,Bihar,Patna,Technology,Computers,Laptop,2,93401.38,0.15,4344.32,Cash
+ORD-00498,2025-05-17,Arjun Das,Small Business,East,Odisha,Bhubaneswar,Technology,Accessories,Monitor,4,47937.79,0.0,9058.98,Cash
+ORD-00770,2025-05-18,Rohan Iyer,Small Business,South,Tamil Nadu,Coimbatore,Furniture,Chairs,Office Chair,2,8660.66,0.25,320.03,UPI
+ORD-00913,2025-05-18,Meera Nair,Corporate,West,Maharashtra,Pune,Office Supplies,Accessories,Stapler,2,434.48,0.1,97.76,Cash
+ORD-00379,2025-05-19,Ishaan Kumar,Corporate,North,Delhi,Delhi,Furniture,Chairs,Office Chair,3,17685.94,0.15,3216.46,Cash
+ORD-00634,2025-05-19,Diya Patel,Small Business,South,Tamil Nadu,Chennai,Technology,Accessories,Headphones,3,6215.03,0.25,-79.32,Cash
+ORD-00758,2025-05-20,Meera Nair,Consumer,South,Tamil Nadu,Chennai,Office Supplies,Paper,Notebook,1,121.43,0.0,43.96,Debit Card
+ORD-00188,2025-05-20,Vivaan Shah,Corporate,East,Odisha,Bhubaneswar,Furniture,Storage,Bookshelf,4,23560.2,0.2,1976.76,Credit Card
+ORD-01017,2025-05-21,Sana Khan,Consumer,East,Odisha,Bhubaneswar,Office Supplies,Paper,Printer Paper,5,1603.66,0.1,458.34,UPI
+ORD-01159,2025-05-21,Kabir Singh,Corporate,East,Odisha,Bhubaneswar,Office Supplies,Paper,Printer Paper,1,310.83,0.15,59.87,Cash
+ORD-00614,2025-05-21,Arjun Das,Consumer,West,Maharashtra,Mumbai,Furniture,Storage,Bookshelf,2,14647.35,0.1,2108.52,UPI
+ORD-00094,2025-05-22,Ishaan Kumar,Small Business,West,Maharashtra,Pune,Office Supplies,Paper,Printer Paper,3,873.04,0.15,197.94,Credit Card
+ORD-01066,2025-05-22,Arjun Das,Small Business,North,Rajasthan,Jaipur,Technology,Accessories,Headphones,2,4422.04,0.1,338.76,Net Banking
+ORD-00809,2025-05-23,Tara Menon,Corporate,North,Delhi,Delhi,Office Supplies,Accessories,Stapler,4,749.02,0.15,170.93,Debit Card
+ORD-01173,2025-05-23,Ishaan Kumar,Corporate,West,Gujarat,Ahmedabad,Office Supplies,Paper,Printer Paper,1,272.64,0.2,40.69,Net Banking
+ORD-01094,2025-05-24,Meera Nair,Consumer,East,Bihar,Patna,Office Supplies,Accessories,Stapler,4,839.34,0.2,137.54,Cash
+ORD-00552,2025-05-24,Neel Joshi,Small Business,East,Odisha,Bhubaneswar,Furniture,Storage,Bookshelf,2,15727.74,0.0,3770.88,UPI
+ORD-00440,2025-05-26,Aarav Sharma,Consumer,North,Delhi,Delhi,Office Supplies,Accessories,Stapler,3,708.61,0.05,214.8,Credit Card
+ORD-01168,2025-05-26,Aarav Sharma,Consumer,North,Delhi,Delhi,Furniture,Chairs,Office Chair,3,13405.51,0.25,967.63,Net Banking
+ORD-00027,2025-05-27,Rohan Iyer,Consumer,North,Delhi,Delhi,Technology,Computers,Laptop,2,106445.99,0.0,14094.14,Cash
+ORD-00957,2025-05-27,Aarav Sharma,Small Business,South,Tamil Nadu,Coimbatore,Technology,Phones,Smartphone,4,83567.39,0.05,7425.61,Cash
+ORD-00585,2025-05-28,Vivaan Shah,Corporate,West,Maharashtra,Pune,Furniture,Chairs,Office Chair,1,6173.54,0.15,796.61,Credit Card
+ORD-00942,2025-05-28,Tara Menon,Small Business,North,Uttar Pradesh,Lucknow,Furniture,Tables,Desk,4,37189.61,0.05,5781.26,Debit Card
+ORD-00164,2025-05-29,Advik Bose,Consumer,East,Bihar,Patna,Furniture,Chairs,Office Chair,4,21941.11,0.1,3483.06,Credit Card
+ORD-00687,2025-05-29,Meera Nair,Corporate,South,Telangana,Hyderabad,Technology,Computers,Laptop,3,144518.8,0.2,7324.11,Cash
+ORD-01131,2025-05-29,Advik Bose,Consumer,South,Telangana,Hyderabad,Technology,Accessories,Headphones,3,7617.27,0.0,1345.56,UPI
+ORD-00065,2025-05-30,Ananya Rao,Small Business,East,Bihar,Patna,Furniture,Storage,Bookshelf,4,27321.88,0.05,5355.63,Debit Card
+ORD-00144,2025-05-30,Kiara Jain,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Paper,Printer Paper,2,639.35,0.1,162.5,Credit Card
+ORD-00163,2025-05-30,Meera Nair,Corporate,East,Bihar,Patna,Office Supplies,Writing,Pen Set,5,765.38,0.2,176.9,Net Banking
+ORD-00373,2025-05-30,Ishaan Kumar,Corporate,North,Uttar Pradesh,Lucknow,Technology,Phones,Smartphone,5,102612.17,0.0,13787.46,Net Banking
+ORD-00962,2025-05-30,Kabir Singh,Consumer,West,Gujarat,Ahmedabad,Technology,Phones,Smartphone,4,78716.69,0.15,2994.3,Credit Card
+ORD-00907,2025-05-31,Aadhya Gupta,Consumer,East,Bihar,Patna,Technology,Computers,Laptop,2,102097.37,0.15,3593.36,Debit Card
+ORD-00496,2025-05-31,Advik Bose,Consumer,South,Tamil Nadu,Coimbatore,Furniture,Tables,Desk,4,42951.33,0.1,7366.63,UPI
+ORD-00960,2025-05-31,Kabir Singh,Small Business,West,Maharashtra,Mumbai,Technology,Accessories,Monitor,4,37405.06,0.2,2005.3,Cash
+ORD-00572,2025-06-01,Arjun Das,Corporate,West,Maharashtra,Mumbai,Technology,Phones,Smartphone,5,108961.28,0.1,11485.52,Net Banking
+ORD-01191,2025-06-01,Kabir Singh,Small Business,East,West Bengal,Kolkata,Office Supplies,Writing,Pen Set,5,694.77,0.15,143.66,Cash
+ORD-01043,2025-06-01,Sana Khan,Corporate,East,West Bengal,Kolkata,Technology,Phones,Smartphone,2,45575.99,0.05,6269.48,Net Banking
+ORD-00248,2025-06-01,Aarav Sharma,Corporate,West,Maharashtra,Pune,Furniture,Storage,Bookshelf,4,24617.54,0.25,2174.28,UPI
+ORD-00275,2025-06-02,Kabir Singh,Corporate,East,West Bengal,Kolkata,Office Supplies,Paper,Printer Paper,1,283.99,0.1,55.87,Cash
+ORD-00624,2025-06-02,Tara Menon,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Writing,Pen Set,2,289.04,0.1,68.93,Cash
+ORD-00972,2025-06-02,Kiara Jain,Small Business,South,Tamil Nadu,Chennai,Office Supplies,Paper,Printer Paper,1,367.23,0.0,117.38,UPI
+ORD-00425,2025-06-02,Kiara Jain,Small Business,East,West Bengal,Kolkata,Furniture,Storage,Bookshelf,5,36366.15,0.05,7195.6,Cash
+ORD-00732,2025-06-02,Diya Patel,Consumer,North,Rajasthan,Jaipur,Technology,Phones,Smartphone,4,90024.52,0.0,12532.49,Debit Card
+ORD-00165,2025-06-02,Ishaan Kumar,Corporate,South,Telangana,Hyderabad,Office Supplies,Writing,Pen Set,4,644.24,0.05,179.5,UPI
+ORD-01079,2025-06-02,Kiara Jain,Small Business,South,Tamil Nadu,Chennai,Furniture,Tables,Desk,2,22426.33,0.05,4724.97,Net Banking
+ORD-00464,2025-06-02,Vivaan Shah,Consumer,North,Delhi,Delhi,Furniture,Tables,Desk,2,21869.61,0.0,4842.16,Debit Card
+ORD-00929,2025-06-02,Diya Patel,Small Business,South,Tamil Nadu,Coimbatore,Office Supplies,Writing,Pen Set,3,503.86,0.15,102.84,Debit Card
+ORD-01185,2025-06-03,Sana Khan,Small Business,West,Maharashtra,Mumbai,Office Supplies,Paper,Printer Paper,3,816.6,0.25,104.72,UPI
+ORD-01059,2025-06-04,Advik Bose,Consumer,West,Maharashtra,Mumbai,Furniture,Chairs,Office Chair,1,5728.0,0.15,661.83,Cash
+ORD-00777,2025-06-04,Aadhya Gupta,Corporate,West,Maharashtra,Pune,Furniture,Storage,Bookshelf,5,33542.02,0.05,4408.4,UPI
+ORD-00500,2025-06-05,Neel Joshi,Corporate,West,Maharashtra,Pune,Office Supplies,Writing,Pen Set,2,318.2,0.2,35.99,Credit Card
+ORD-00954,2025-06-06,Arjun Das,Consumer,North,Rajasthan,Jaipur,Furniture,Storage,Bookshelf,3,19866.72,0.25,1552.06,Cash
+ORD-00547,2025-06-06,Tara Menon,Small Business,West,Maharashtra,Pune,Furniture,Storage,Bookshelf,3,22175.76,0.05,3128.83,UPI
+ORD-00473,2025-06-07,Sana Khan,Corporate,North,Rajasthan,Jaipur,Technology,Accessories,Monitor,2,18484.03,0.15,1255.65,Debit Card
+ORD-00795,2025-06-07,Kabir Singh,Consumer,North,Uttar Pradesh,Lucknow,Furniture,Storage,Bookshelf,5,33778.76,0.15,3874.73,UPI
+ORD-00238,2025-06-07,Diya Patel,Corporate,West,Maharashtra,Pune,Technology,Accessories,Monitor,4,50078.42,0.0,8467.88,Cash
+ORD-01153,2025-06-07,Ishaan Kumar,Consumer,East,West Bengal,Kolkata,Technology,Accessories,Monitor,5,52308.34,0.1,5544.58,Credit Card
+ORD-00994,2025-06-07,Meera Nair,Small Business,North,Rajasthan,Jaipur,Office Supplies,Writing,Pen Set,2,307.42,0.1,71.64,Net Banking
+ORD-00435,2025-06-08,Vivaan Shah,Small Business,North,Uttar Pradesh,Lucknow,Technology,Accessories,Monitor,4,38760.39,0.1,4674.6,Debit Card
+ORD-00091,2025-06-08,Ananya Rao,Small Business,South,Tamil Nadu,Coimbatore,Furniture,Storage,Bookshelf,3,17002.63,0.2,2340.01,Credit Card
+ORD-00407,2025-06-08,Aadhya Gupta,Corporate,West,Maharashtra,Mumbai,Office Supplies,Accessories,Stapler,5,1088.51,0.15,260.22,UPI
+ORD-00633,2025-06-08,Aarav Sharma,Corporate,South,Tamil Nadu,Coimbatore,Office Supplies,Writing,Pen Set,3,408.9,0.2,65.39,Net Banking
+ORD-01100,2025-06-08,Sana Khan,Corporate,South,Tamil Nadu,Coimbatore,Technology,Phones,Smartphone,4,73836.65,0.1,5228.58,Net Banking
+ORD-00354,2025-06-08,Diya Patel,Corporate,West,Maharashtra,Pune,Technology,Phones,Smartphone,3,49136.96,0.2,1710.48,Net Banking
+ORD-00621,2025-06-08,Arjun Das,Consumer,East,Bihar,Patna,Office Supplies,Writing,Pen Set,1,155.32,0.2,39.97,Credit Card
+ORD-00005,2025-06-08,Arjun Das,Corporate,West,Maharashtra,Pune,Furniture,Chairs,Office Chair,3,16325.87,0.25,1040.38,UPI
+ORD-00155,2025-06-08,Tara Menon,Small Business,East,Bihar,Patna,Furniture,Storage,Bookshelf,4,31315.49,0.05,6690.19,Debit Card
+ORD-00756,2025-06-09,Advik Bose,Small Business,South,Tamil Nadu,Coimbatore,Furniture,Chairs,Office Chair,5,29204.57,0.05,5168.84,Net Banking
+ORD-01039,2025-06-09,Vivaan Shah,Corporate,South,Karnataka,Bengaluru,Technology,Computers,Laptop,5,291030.16,0.05,37482.15,Net Banking
+ORD-00082,2025-06-09,Aarav Sharma,Corporate,North,Uttar Pradesh,Lucknow,Furniture,Tables,Desk,3,26806.54,0.1,4363.74,Debit Card
+ORD-00140,2025-06-09,Sana Khan,Small Business,East,Bihar,Patna,Furniture,Chairs,Office Chair,5,21685.48,0.25,485.61,Debit Card
+ORD-00121,2025-06-10,Sana Khan,Small Business,West,Maharashtra,Pune,Technology,Phones,Smartphone,2,36812.64,0.15,2370.47,Debit Card
+ORD-00298,2025-06-10,Sana Khan,Small Business,East,West Bengal,Kolkata,Furniture,Storage,Bookshelf,5,37191.77,0.1,7902.87,Debit Card
+ORD-00004,2025-06-10,Vivaan Shah,Consumer,West,Maharashtra,Mumbai,Furniture,Storage,Bookshelf,5,36458.82,0.1,5865.72,Credit Card
+ORD-00030,2025-06-11,Ira Reddy,Corporate,South,Tamil Nadu,Coimbatore,Office Supplies,Accessories,Stapler,5,994.19,0.25,114.27,Net Banking
+ORD-00285,2025-06-11,Rohan Iyer,Consumer,East,Bihar,Patna,Office Supplies,Paper,Notebook,1,112.11,0.0,43.59,Net Banking
+ORD-00935,2025-06-11,Advik Bose,Small Business,North,Rajasthan,Jaipur,Office Supplies,Accessories,Stapler,2,360.8,0.25,47.29,Credit Card
+ORD-00800,2025-06-11,Aadhya Gupta,Corporate,West,Maharashtra,Mumbai,Technology,Accessories,Headphones,4,7602.44,0.2,202.97,Net Banking
+ORD-00186,2025-06-12,Arjun Das,Corporate,West,Maharashtra,Mumbai,Office Supplies,Paper,Notebook,3,316.84,0.0,87.55,Net Banking
+ORD-00869,2025-06-12,Rohan Iyer,Corporate,East,West Bengal,Kolkata,Technology,Accessories,Headphones,5,12763.83,0.05,1591.04,Cash
+ORD-00047,2025-06-12,Sana Khan,Small Business,East,Bihar,Patna,Office Supplies,Paper,Notebook,3,317.52,0.1,74.48,UPI
+ORD-00689,2025-06-12,Tara Menon,Corporate,North,Uttar Pradesh,Lucknow,Office Supplies,Accessories,Stapler,3,658.58,0.1,124.19,UPI
+ORD-00923,2025-06-12,Aarav Sharma,Corporate,South,Tamil Nadu,Chennai,Office Supplies,Writing,Pen Set,3,535.81,0.05,137.38,Net Banking
+ORD-00267,2025-06-13,Arjun Das,Small Business,East,Odisha,Bhubaneswar,Office Supplies,Accessories,Stapler,5,1390.63,0.0,447.16,Debit Card
+ORD-01092,2025-06-13,Ishaan Kumar,Small Business,West,Maharashtra,Pune,Technology,Accessories,Headphones,5,10143.21,0.15,674.29,Debit Card
+ORD-00219,2025-06-13,Rohan Iyer,Small Business,North,Rajasthan,Jaipur,Office Supplies,Paper,Printer Paper,1,278.52,0.25,51.2,Net Banking
+ORD-00883,2025-06-13,Arjun Das,Corporate,North,Uttar Pradesh,Lucknow,Furniture,Storage,Bookshelf,2,15912.0,0.0,2958.82,Credit Card
+ORD-01184,2025-06-13,Tara Menon,Small Business,South,Karnataka,Bengaluru,Office Supplies,Accessories,Stapler,4,810.67,0.2,160.26,Debit Card
+ORD-00031,2025-06-14,Aadhya Gupta,Corporate,South,Tamil Nadu,Chennai,Technology,Accessories,Monitor,5,62430.92,0.05,5297.81,Net Banking
+ORD-00214,2025-06-14,Advik Bose,Small Business,South,Telangana,Hyderabad,Furniture,Storage,Bookshelf,4,22965.49,0.25,911.54,Cash
+ORD-00020,2025-06-14,Advik Bose,Consumer,North,Rajasthan,Jaipur,Furniture,Chairs,Office Chair,5,31544.27,0.05,5669.7,Debit Card
+ORD-01057,2025-06-14,Advik Bose,Small Business,West,Maharashtra,Pune,Office Supplies,Paper,Printer Paper,5,1649.9,0.1,355.5,UPI
+ORD-00792,2025-06-15,Aadhya Gupta,Corporate,South,Telangana,Hyderabad,Office Supplies,Writing,Pen Set,4,611.89,0.05,152.64,Net Banking
+ORD-00833,2025-06-15,Ira Reddy,Consumer,East,Bihar,Patna,Office Supplies,Paper,Printer Paper,2,581.03,0.2,117.07,UPI
+ORD-00506,2025-06-15,Kiara Jain,Consumer,West,Gujarat,Ahmedabad,Furniture,Chairs,Office Chair,2,10965.25,0.05,1898.73,UPI
+ORD-00871,2025-06-16,Kiara Jain,Consumer,West,Maharashtra,Mumbai,Office Supplies,Paper,Printer Paper,5,1297.47,0.2,216.22,Net Banking
+ORD-00205,2025-06-16,Ira Reddy,Small Business,South,Tamil Nadu,Coimbatore,Furniture,Storage,Bookshelf,1,6803.76,0.1,1125.59,Cash
+ORD-00537,2025-06-16,Tara Menon,Consumer,South,Tamil Nadu,Chennai,Furniture,Chairs,Office Chair,2,12885.98,0.1,2399.12,Credit Card
+ORD-00222,2025-06-16,Neel Joshi,Corporate,South,Karnataka,Bengaluru,Furniture,Tables,Desk,1,10037.09,0.15,1091.65,Debit Card
+ORD-00114,2025-06-17,Rohan Iyer,Consumer,East,Odisha,Bhubaneswar,Furniture,Tables,Desk,4,41513.54,0.0,8016.01,UPI
+ORD-00798,2025-06-17,Kiara Jain,Consumer,South,Tamil Nadu,Chennai,Office Supplies,Writing,Pen Set,2,259.28,0.2,40.07,Net Banking
+ORD-00905,2025-06-17,Tara Menon,Small Business,East,Odisha,Bhubaneswar,Office Supplies,Writing,Pen Set,1,127.71,0.25,20.98,Debit Card
+ORD-00335,2025-06-17,Sana Khan,Small Business,North,Uttar Pradesh,Lucknow,Furniture,Storage,Bookshelf,5,42236.41,0.05,8090.45,UPI
+ORD-00916,2025-06-17,Diya Patel,Consumer,East,Odisha,Bhubaneswar,Office Supplies,Writing,Pen Set,5,730.98,0.15,140.6,Cash
+ORD-00612,2025-06-18,Sana Khan,Small Business,South,Tamil Nadu,Chennai,Furniture,Tables,Desk,3,31525.63,0.1,3341.05,Cash
+ORD-00176,2025-06-18,Arjun Das,Consumer,South,Tamil Nadu,Coimbatore,Technology,Phones,Smartphone,3,56110.32,0.15,4621.99,Debit Card
+ORD-00073,2025-06-18,Ira Reddy,Consumer,South,Telangana,Hyderabad,Furniture,Tables,Desk,1,8321.68,0.25,253.31,UPI
+ORD-00939,2025-06-18,Arjun Das,Small Business,North,Uttar Pradesh,Lucknow,Technology,Computers,Laptop,5,193771.13,0.25,5618.64,UPI
+ORD-00485,2025-06-18,Tara Menon,Consumer,South,Telangana,Hyderabad,Furniture,Tables,Desk,1,8200.26,0.25,469.42,Cash
+ORD-00647,2025-06-18,Neel Joshi,Corporate,East,Odisha,Bhubaneswar,Furniture,Tables,Desk,5,55082.79,0.1,7571.45,Debit Card
+ORD-00231,2025-06-19,Advik Bose,Consumer,South,Tamil Nadu,Coimbatore,Technology,Phones,Smartphone,2,40252.37,0.05,5093.4,Net Banking
+ORD-00277,2025-06-20,Sana Khan,Consumer,East,Bihar,Patna,Technology,Accessories,Headphones,5,9439.7,0.15,699.06,Debit Card
+ORD-00054,2025-06-20,Ananya Rao,Corporate,East,West Bengal,Kolkata,Office Supplies,Paper,Printer Paper,3,992.98,0.1,234.8,Cash
+ORD-01075,2025-06-20,Neel Joshi,Corporate,North,Delhi,Delhi,Furniture,Chairs,Office Chair,3,17005.14,0.15,2021.56,Debit Card
+ORD-00474,2025-06-20,Aadhya Gupta,Consumer,North,Uttar Pradesh,Lucknow,Furniture,Chairs,Office Chair,3,18331.81,0.05,3515.41,Debit Card
+ORD-00710,2025-06-20,Sana Khan,Corporate,West,Gujarat,Ahmedabad,Technology,Computers,Laptop,4,210486.0,0.05,35076.33,UPI
+ORD-01102,2025-06-21,Meera Nair,Small Business,South,Tamil Nadu,Chennai,Furniture,Tables,Desk,2,18864.33,0.15,2583.54,UPI
+ORD-00124,2025-06-21,Sana Khan,Corporate,North,Delhi,Delhi,Technology,Accessories,Headphones,5,11171.58,0.05,1686.99,UPI
+ORD-00367,2025-06-21,Aarav Sharma,Small Business,West,Gujarat,Ahmedabad,Furniture,Chairs,Office Chair,2,12088.13,0.1,2417.11,Cash
+ORD-00070,2025-06-21,Ishaan Kumar,Corporate,South,Telangana,Hyderabad,Office Supplies,Paper,Printer Paper,1,333.08,0.05,76.07,Cash
+ORD-00109,2025-06-22,Rohan Iyer,Consumer,South,Tamil Nadu,Chennai,Office Supplies,Paper,Printer Paper,3,987.82,0.0,288.65,Cash
+ORD-00290,2025-06-22,Kiara Jain,Small Business,East,West Bengal,Kolkata,Technology,Accessories,Headphones,4,6938.23,0.25,-167.94,Net Banking
+ORD-00974,2025-06-23,Ira Reddy,Corporate,North,Uttar Pradesh,Lucknow,Furniture,Storage,Bookshelf,2,16618.33,0.05,3436.76,Credit Card
+ORD-00709,2025-06-23,Aarav Sharma,Corporate,South,Telangana,Hyderabad,Furniture,Storage,Bookshelf,1,6806.09,0.1,1137.5,Credit Card
+ORD-00944,2025-06-23,Meera Nair,Corporate,East,West Bengal,Kolkata,Furniture,Tables,Desk,4,33747.8,0.2,1741.16,UPI
+ORD-00519,2025-06-23,Neel Joshi,Corporate,West,Maharashtra,Mumbai,Furniture,Tables,Desk,5,54316.45,0.0,12219.27,Cash
+ORD-00076,2025-06-23,Advik Bose,Consumer,East,Odisha,Bhubaneswar,Office Supplies,Accessories,Stapler,1,255.74,0.0,87.31,Net Banking
+ORD-00622,2025-06-24,Kabir Singh,Small Business,East,Bihar,Patna,Furniture,Storage,Bookshelf,5,32682.91,0.15,4507.17,Credit Card
+ORD-00768,2025-06-24,Ananya Rao,Corporate,East,West Bengal,Kolkata,Technology,Accessories,Headphones,5,12600.16,0.0,2263.68,Credit Card
+ORD-00973,2025-06-24,Ira Reddy,Consumer,East,Odisha,Bhubaneswar,Furniture,Chairs,Office Chair,4,25246.42,0.05,4882.86,UPI
+ORD-00785,2025-06-24,Vivaan Shah,Small Business,West,Maharashtra,Pune,Office Supplies,Paper,Notebook,1,115.17,0.05,38.89,UPI
+ORD-00644,2025-06-25,Ishaan Kumar,Small Business,West,Maharashtra,Mumbai,Technology,Accessories,Monitor,1,9317.26,0.2,256.16,Credit Card
+ORD-01101,2025-06-25,Arjun Das,Consumer,West,Maharashtra,Pune,Office Supplies,Paper,Notebook,1,118.96,0.1,20.21,Debit Card
+ORD-00276,2025-06-26,Sana Khan,Consumer,North,Delhi,Delhi,Office Supplies,Paper,Printer Paper,3,829.13,0.2,127.02,Credit Card
+ORD-01146,2025-06-26,Aarav Sharma,Small Business,East,Bihar,Patna,Office Supplies,Paper,Printer Paper,1,337.69,0.1,69.41,Cash
+ORD-01031,2025-06-27,Kabir Singh,Consumer,East,Odisha,Bhubaneswar,Technology,Accessories,Monitor,4,38232.34,0.25,1837.17,Credit Card
+ORD-00282,2025-06-27,Diya Patel,Consumer,West,Maharashtra,Pune,Furniture,Chairs,Office Chair,2,9837.09,0.25,563.47,Net Banking
+ORD-00729,2025-06-28,Ira Reddy,Small Business,South,Tamil Nadu,Chennai,Office Supplies,Writing,Pen Set,2,292.46,0.25,35.59,Net Banking
+ORD-01116,2025-06-28,Meera Nair,Small Business,East,Bihar,Patna,Furniture,Chairs,Office Chair,1,5349.25,0.1,655.04,Debit Card
+ORD-00651,2025-06-28,Kiara Jain,Consumer,West,Maharashtra,Pune,Office Supplies,Paper,Notebook,2,226.01,0.05,65.3,Cash
+ORD-00444,2025-06-28,Ananya Rao,Consumer,South,Telangana,Hyderabad,Office Supplies,Paper,Notebook,3,302.63,0.2,61.69,Credit Card
+ORD-00284,2025-06-29,Aadhya Gupta,Corporate,East,Bihar,Patna,Furniture,Storage,Bookshelf,4,26585.34,0.25,2437.81,Credit Card
+ORD-00235,2025-06-29,Vivaan Shah,Consumer,West,Maharashtra,Mumbai,Technology,Phones,Smartphone,5,84428.41,0.25,1041.75,Net Banking
+ORD-00718,2025-06-29,Ira Reddy,Small Business,East,West Bengal,Kolkata,Technology,Phones,Smartphone,3,61742.89,0.15,5182.1,Debit Card
+ORD-00563,2025-06-29,Diya Patel,Small Business,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,Printer Paper,1,287.43,0.2,58.29,Net Banking
+ORD-00203,2025-06-30,Arjun Das,Consumer,North,Delhi,Delhi,Technology,Accessories,Headphones,2,4241.0,0.1,297.1,Debit Card
+ORD-01018,2025-06-30,Rohan Iyer,Consumer,West,Maharashtra,Pune,Technology,Accessories,Monitor,5,48506.16,0.15,2061.93,UPI
+ORD-00185,2025-06-30,Advik Bose,Small Business,East,Odisha,Bhubaneswar,Office Supplies,Writing,Pen Set,2,362.92,0.0,98.99,Cash
+ORD-01120,2025-06-30,Tara Menon,Corporate,North,Delhi,Delhi,Technology,Phones,Smartphone,2,43377.16,0.0,5622.22,Net Banking
+ORD-00252,2025-06-30,Arjun Das,Consumer,North,Rajasthan,Jaipur,Technology,Computers,Laptop,5,231712.21,0.15,21377.85,Debit Card
+ORD-00055,2025-07-01,Ira Reddy,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Paper,Printer Paper,4,1278.44,0.0,392.42,Credit Card
+ORD-00183,2025-07-01,Advik Bose,Consumer,West,Gujarat,Ahmedabad,Technology,Accessories,Monitor,4,38319.43,0.2,919.25,UPI
+ORD-01162,2025-07-02,Diya Patel,Small Business,East,Bihar,Patna,Technology,Computers,Laptop,5,232031.73,0.2,7952.63,UPI
+ORD-00453,2025-07-02,Arjun Das,Small Business,East,Bihar,Patna,Technology,Accessories,Headphones,5,10414.0,0.15,917.82,Cash
+ORD-00405,2025-07-02,Ananya Rao,Corporate,South,Karnataka,Bengaluru,Technology,Accessories,Monitor,1,9536.77,0.2,692.87,Net Banking
+ORD-00406,2025-07-02,Aadhya Gupta,Corporate,North,Delhi,Delhi,Office Supplies,Paper,Printer Paper,1,328.06,0.15,52.96,Debit Card
+ORD-00021,2025-07-02,Arjun Das,Consumer,South,Tamil Nadu,Chennai,Office Supplies,Writing,Pen Set,1,186.86,0.05,38.85,Debit Card
+ORD-00180,2025-07-02,Kiara Jain,Corporate,West,Gujarat,Ahmedabad,Technology,Computers,Laptop,2,114547.78,0.0,15185.2,Debit Card
+ORD-01091,2025-07-03,Rohan Iyer,Corporate,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Notebook,3,307.7,0.15,72.14,UPI
+ORD-01053,2025-07-03,Aarav Sharma,Consumer,South,Tamil Nadu,Coimbatore,Technology,Accessories,Headphones,3,5392.69,0.2,150.24,Credit Card
+ORD-00667,2025-07-03,Kabir Singh,Corporate,East,Bihar,Patna,Office Supplies,Accessories,Stapler,1,256.85,0.0,59.71,Net Banking
+ORD-01008,2025-07-03,Advik Bose,Small Business,South,Telangana,Hyderabad,Furniture,Tables,Desk,4,47335.2,0.0,9435.87,UPI
+ORD-00629,2025-07-04,Diya Patel,Consumer,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,1,6424.03,0.1,974.89,Debit Card
+ORD-00556,2025-07-04,Aarav Sharma,Small Business,South,Karnataka,Bengaluru,Office Supplies,Accessories,Stapler,3,654.7,0.15,133.98,UPI
+ORD-00420,2025-07-04,Meera Nair,Corporate,West,Gujarat,Ahmedabad,Office Supplies,Paper,Printer Paper,4,1173.55,0.25,175.56,Debit Card
+ORD-00159,2025-07-04,Ira Reddy,Small Business,West,Maharashtra,Pune,Technology,Accessories,Headphones,5,8974.99,0.25,196.08,Credit Card
+ORD-01152,2025-07-04,Neel Joshi,Consumer,East,West Bengal,Kolkata,Office Supplies,Paper,Notebook,3,311.43,0.15,55.01,Net Banking
+ORD-00876,2025-07-04,Kiara Jain,Consumer,North,Rajasthan,Jaipur,Furniture,Chairs,Office Chair,5,30404.03,0.15,3026.94,Debit Card
+ORD-00115,2025-07-04,Neel Joshi,Corporate,East,Odisha,Bhubaneswar,Technology,Computers,Laptop,4,204664.57,0.05,28937.43,UPI
+ORD-00445,2025-07-05,Advik Bose,Consumer,West,Maharashtra,Mumbai,Technology,Phones,Smartphone,5,101456.93,0.1,4169.82,UPI
+ORD-01051,2025-07-05,Kiara Jain,Consumer,North,Delhi,Delhi,Office Supplies,Paper,Notebook,4,399.85,0.25,57.66,Debit Card
+ORD-00897,2025-07-05,Neel Joshi,Small Business,North,Rajasthan,Jaipur,Office Supplies,Accessories,Stapler,5,1107.65,0.0,374.11,Net Banking
+ORD-00940,2025-07-05,Neel Joshi,Small Business,North,Delhi,Delhi,Office Supplies,Paper,Printer Paper,1,285.28,0.15,59.43,Cash
+ORD-00017,2025-07-07,Ananya Rao,Consumer,South,Telangana,Hyderabad,Technology,Computers,Laptop,2,78065.31,0.2,1300.86,Credit Card
+ORD-00344,2025-07-07,Advik Bose,Small Business,North,Delhi,Delhi,Office Supplies,Paper,Notebook,3,319.98,0.15,68.58,UPI
+ORD-01000,2025-07-07,Kabir Singh,Corporate,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Printer Paper,2,669.86,0.0,178.59,Credit Card
+ORD-00608,2025-07-07,Diya Patel,Small Business,North,Delhi,Delhi,Furniture,Tables,Desk,1,11506.48,0.0,2543.69,Cash
+ORD-00803,2025-07-08,Advik Bose,Small Business,South,Tamil Nadu,Chennai,Office Supplies,Accessories,Stapler,3,667.13,0.05,172.98,Cash
+ORD-00717,2025-07-08,Arjun Das,Consumer,South,Tamil Nadu,Coimbatore,Furniture,Storage,Bookshelf,3,20002.5,0.2,1873.05,Credit Card
+ORD-00549,2025-07-08,Sana Khan,Small Business,North,Uttar Pradesh,Lucknow,Technology,Computers,Laptop,2,99805.6,0.1,9040.24,Cash
+ORD-01165,2025-07-08,Sana Khan,Corporate,West,Maharashtra,Mumbai,Technology,Accessories,Monitor,2,23289.78,0.05,2071.34,Cash
+ORD-01010,2025-07-09,Rohan Iyer,Corporate,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,2,13525.87,0.1,2663.44,Cash
+ORD-01015,2025-07-09,Advik Bose,Corporate,North,Rajasthan,Jaipur,Office Supplies,Paper,Printer Paper,3,821.42,0.25,85.48,Debit Card
+ORD-00366,2025-07-09,Aadhya Gupta,Consumer,North,Delhi,Delhi,Office Supplies,Accessories,Stapler,1,220.06,0.2,61.28,Cash
+ORD-00701,2025-07-09,Ishaan Kumar,Corporate,West,Gujarat,Ahmedabad,Furniture,Chairs,Office Chair,3,18452.59,0.15,1772.65,Credit Card
+ORD-00296,2025-07-10,Diya Patel,Consumer,West,Gujarat,Ahmedabad,Technology,Computers,Laptop,3,123024.17,0.25,-1308.81,Debit Card
+ORD-00893,2025-07-10,Aadhya Gupta,Corporate,South,Tamil Nadu,Coimbatore,Office Supplies,Writing,Pen Set,4,610.76,0.15,138.98,Credit Card
+ORD-00712,2025-07-10,Advik Bose,Small Business,West,Maharashtra,Mumbai,Furniture,Tables,Desk,3,33342.45,0.05,7081.63,UPI
+ORD-00449,2025-07-10,Advik Bose,Corporate,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Printer Paper,3,1157.09,0.0,313.55,Credit Card
+ORD-00679,2025-07-10,Kiara Jain,Consumer,North,Rajasthan,Jaipur,Office Supplies,Accessories,Stapler,5,1017.97,0.2,184.77,Cash
+ORD-00578,2025-07-11,Ira Reddy,Consumer,South,Tamil Nadu,Chennai,Office Supplies,Paper,Notebook,2,174.37,0.25,33.69,Debit Card
+ORD-01195,2025-07-11,Rohan Iyer,Consumer,North,Delhi,Delhi,Office Supplies,Writing,Pen Set,4,711.15,0.0,223.07,UPI
+ORD-01074,2025-07-11,Rohan Iyer,Small Business,West,Maharashtra,Pune,Office Supplies,Writing,Pen Set,3,535.48,0.05,140.2,Cash
+ORD-00997,2025-07-12,Arjun Das,Small Business,North,Rajasthan,Jaipur,Furniture,Tables,Desk,4,39049.01,0.05,7697.27,UPI
+ORD-00011,2025-07-12,Ishaan Kumar,Small Business,East,West Bengal,Kolkata,Office Supplies,Writing,Pen Set,2,290.9,0.25,44.48,Credit Card
+ORD-00507,2025-07-13,Aarav Sharma,Small Business,North,Delhi,Delhi,Office Supplies,Paper,Printer Paper,2,645.63,0.05,173.57,Net Banking
+ORD-00488,2025-07-13,Aadhya Gupta,Corporate,South,Tamil Nadu,Chennai,Office Supplies,Paper,Printer Paper,4,1324.56,0.15,272.53,Cash
+ORD-00995,2025-07-13,Neel Joshi,Consumer,North,Rajasthan,Jaipur,Furniture,Chairs,Office Chair,1,5153.78,0.15,537.62,Debit Card
+ORD-01147,2025-07-13,Kiara Jain,Small Business,South,Telangana,Hyderabad,Technology,Phones,Smartphone,4,64681.56,0.2,267.26,UPI
+ORD-01164,2025-07-13,Advik Bose,Consumer,North,Uttar Pradesh,Lucknow,Technology,Computers,Laptop,5,220016.66,0.2,7675.18,Credit Card
+ORD-00656,2025-07-14,Vivaan Shah,Consumer,South,Tamil Nadu,Coimbatore,Technology,Phones,Smartphone,4,75921.19,0.2,3331.5,UPI
+ORD-00747,2025-07-14,Meera Nair,Small Business,East,Bihar,Patna,Furniture,Chairs,Office Chair,3,20751.93,0.0,4571.03,Cash
+ORD-00351,2025-07-14,Sana Khan,Small Business,South,Telangana,Hyderabad,Technology,Phones,Smartphone,2,48686.51,0.0,8437.53,Credit Card
+ORD-00648,2025-07-15,Aarav Sharma,Small Business,North,Rajasthan,Jaipur,Office Supplies,Paper,Notebook,4,433.45,0.05,127.77,Cash
+ORD-00561,2025-07-15,Kiara Jain,Consumer,East,Odisha,Bhubaneswar,Office Supplies,Paper,Notebook,4,524.7,0.0,156.23,Debit Card
+ORD-00606,2025-07-15,Ishaan Kumar,Corporate,South,Telangana,Hyderabad,Furniture,Chairs,Office Chair,4,24115.4,0.0,5236.19,Net Banking
+ORD-00931,2025-07-16,Neel Joshi,Small Business,West,Gujarat,Ahmedabad,Office Supplies,Paper,Printer Paper,5,1344.99,0.15,259.0,Net Banking
+ORD-01140,2025-07-16,Meera Nair,Corporate,East,Bihar,Patna,Furniture,Tables,Desk,5,52511.59,0.1,8086.66,Net Banking
+ORD-00927,2025-07-17,Rohan Iyer,Consumer,West,Maharashtra,Mumbai,Office Supplies,Paper,Notebook,5,543.86,0.0,158.9,Credit Card
+ORD-00289,2025-07-17,Advik Bose,Consumer,West,Maharashtra,Mumbai,Technology,Accessories,Monitor,5,60035.68,0.05,8773.46,Credit Card
+ORD-00877,2025-07-17,Meera Nair,Consumer,West,Maharashtra,Pune,Technology,Accessories,Headphones,1,2533.73,0.0,449.02,Debit Card
+ORD-00539,2025-07-17,Advik Bose,Consumer,West,Gujarat,Ahmedabad,Furniture,Tables,Desk,2,20173.51,0.05,3239.07,Cash
+ORD-00305,2025-07-18,Neel Joshi,Corporate,South,Karnataka,Bengaluru,Office Supplies,Accessories,Stapler,4,861.25,0.05,199.01,Credit Card
+ORD-00789,2025-07-18,Rohan Iyer,Small Business,North,Delhi,Delhi,Technology,Accessories,Monitor,1,10714.08,0.15,1175.31,Credit Card
+ORD-00917,2025-07-18,Kiara Jain,Small Business,West,Gujarat,Ahmedabad,Furniture,Chairs,Office Chair,3,16151.91,0.2,1565.66,UPI
+ORD-00295,2025-07-18,Aadhya Gupta,Consumer,West,Maharashtra,Pune,Furniture,Storage,Bookshelf,4,35697.05,0.0,9206.66,Credit Card
+ORD-00807,2025-07-18,Kiara Jain,Corporate,South,Telangana,Hyderabad,Office Supplies,Paper,Printer Paper,3,752.19,0.2,128.4,Cash
+ORD-00229,2025-07-19,Ananya Rao,Small Business,South,Tamil Nadu,Coimbatore,Technology,Accessories,Headphones,4,9388.39,0.05,1553.03,Cash
+ORD-00983,2025-07-19,Aadhya Gupta,Consumer,South,Telangana,Hyderabad,Technology,Accessories,Monitor,4,35852.32,0.25,567.28,Net Banking
+ORD-00029,2025-07-19,Vivaan Shah,Small Business,North,Rajasthan,Jaipur,Technology,Phones,Smartphone,5,89983.48,0.15,4895.57,Net Banking
+ORD-00057,2025-07-19,Neel Joshi,Consumer,East,West Bengal,Kolkata,Office Supplies,Paper,Notebook,1,123.46,0.0,47.06,Net Banking
+ORD-00331,2025-07-19,Aadhya Gupta,Consumer,North,Uttar Pradesh,Lucknow,Furniture,Storage,Bookshelf,4,31109.44,0.1,4333.26,Cash
+ORD-00879,2025-07-20,Sana Khan,Corporate,South,Tamil Nadu,Coimbatore,Furniture,Tables,Desk,1,8354.97,0.25,517.41,Credit Card
+ORD-00992,2025-07-20,Aarav Sharma,Small Business,West,Maharashtra,Pune,Technology,Computers,Laptop,3,146958.13,0.0,27465.46,Net Banking
+ORD-00655,2025-07-21,Arjun Das,Corporate,North,Rajasthan,Jaipur,Technology,Accessories,Headphones,1,1657.11,0.25,-28.44,Cash
+ORD-00762,2025-07-21,Ishaan Kumar,Small Business,South,Tamil Nadu,Chennai,Furniture,Tables,Desk,4,41768.6,0.15,4160.96,Net Banking
+ORD-00034,2025-07-22,Ishaan Kumar,Corporate,South,Karnataka,Bengaluru,Furniture,Chairs,Office Chair,1,5791.71,0.05,1206.96,Cash
+ORD-00330,2025-07-22,Ira Reddy,Small Business,West,Gujarat,Ahmedabad,Office Supplies,Paper,Printer Paper,2,594.45,0.05,150.37,Cash
+ORD-00456,2025-07-22,Tara Menon,Corporate,East,Odisha,Bhubaneswar,Technology,Accessories,Monitor,4,38961.2,0.15,1867.1,Cash
+ORD-00755,2025-07-22,Tara Menon,Consumer,East,Odisha,Bhubaneswar,Office Supplies,Writing,Pen Set,1,169.18,0.0,45.06,UPI
+ORD-00132,2025-07-22,Neel Joshi,Small Business,East,Odisha,Bhubaneswar,Furniture,Chairs,Office Chair,5,34015.23,0.05,5525.48,UPI
+ORD-01084,2025-07-22,Ananya Rao,Corporate,North,Uttar Pradesh,Lucknow,Technology,Accessories,Headphones,1,2089.99,0.1,269.17,Credit Card
+ORD-00113,2025-07-22,Ananya Rao,Consumer,East,Bihar,Patna,Technology,Accessories,Monitor,4,32722.46,0.25,-266.22,Cash
+ORD-00308,2025-07-22,Rohan Iyer,Corporate,East,Bihar,Patna,Technology,Accessories,Monitor,1,8851.62,0.2,459.85,Debit Card
+ORD-01003,2025-07-23,Kiara Jain,Small Business,North,Rajasthan,Jaipur,Furniture,Tables,Desk,4,34365.72,0.25,1747.16,Cash
+ORD-00158,2025-07-23,Aarav Sharma,Small Business,North,Uttar Pradesh,Lucknow,Furniture,Tables,Desk,5,46121.04,0.15,6578.8,UPI
+ORD-01129,2025-07-23,Sana Khan,Small Business,West,Maharashtra,Mumbai,Office Supplies,Paper,Printer Paper,4,1286.29,0.0,364.94,Credit Card
+ORD-00134,2025-07-24,Kabir Singh,Corporate,West,Maharashtra,Mumbai,Technology,Accessories,Headphones,2,4250.75,0.05,640.2,Net Banking
+ORD-00079,2025-07-26,Kabir Singh,Consumer,East,Bihar,Patna,Technology,Phones,Smartphone,3,53648.24,0.2,1432.1,Net Banking
+ORD-00706,2025-07-26,Aadhya Gupta,Small Business,South,Tamil Nadu,Chennai,Furniture,Tables,Desk,3,33161.89,0.05,5867.53,Net Banking
+ORD-00980,2025-07-26,Ira Reddy,Consumer,East,Odisha,Bhubaneswar,Technology,Accessories,Headphones,3,5790.63,0.25,-46.73,Debit Card
+ORD-01189,2025-07-26,Tara Menon,Consumer,South,Tamil Nadu,Chennai,Technology,Accessories,Headphones,5,10118.08,0.1,514.85,Cash
+ORD-00126,2025-07-26,Tara Menon,Small Business,West,Maharashtra,Pune,Technology,Computers,Laptop,5,231787.29,0.15,16163.45,Debit Card
+ORD-00131,2025-07-26,Diya Patel,Corporate,West,Maharashtra,Pune,Office Supplies,Accessories,Stapler,4,901.17,0.15,191.68,UPI
+ORD-01029,2025-07-26,Sana Khan,Corporate,South,Tamil Nadu,Chennai,Technology,Phones,Smartphone,3,60505.11,0.0,9279.15,Cash
+ORD-00437,2025-07-27,Ishaan Kumar,Small Business,West,Gujarat,Ahmedabad,Office Supplies,Writing,Pen Set,3,409.81,0.25,58.76,Net Banking
+ORD-00116,2025-07-27,Ishaan Kumar,Consumer,North,Delhi,Delhi,Technology,Accessories,Headphones,1,2494.84,0.05,390.29,UPI
+ORD-00978,2025-07-28,Meera Nair,Consumer,North,Delhi,Delhi,Office Supplies,Paper,Notebook,4,392.73,0.15,76.5,UPI
+ORD-00570,2025-07-28,Ananya Rao,Corporate,East,Bihar,Patna,Furniture,Tables,Desk,2,18282.72,0.1,3052.12,UPI
+ORD-00708,2025-07-28,Aadhya Gupta,Corporate,East,Bihar,Patna,Office Supplies,Writing,Pen Set,5,856.53,0.0,271.76,Credit Card
+ORD-00922,2025-07-28,Vivaan Shah,Consumer,East,West Bengal,Kolkata,Technology,Accessories,Headphones,1,2065.08,0.25,19.86,Net Banking
+ORD-00288,2025-07-28,Advik Bose,Corporate,East,West Bengal,Kolkata,Technology,Accessories,Monitor,1,10623.15,0.15,882.9,Debit Card
+ORD-00129,2025-07-29,Kiara Jain,Corporate,West,Gujarat,Ahmedabad,Furniture,Chairs,Office Chair,5,35781.19,0.0,6832.03,Net Banking
+ORD-00535,2025-07-30,Diya Patel,Small Business,West,Maharashtra,Pune,Technology,Accessories,Monitor,3,29727.32,0.1,2122.57,Cash
+ORD-00930,2025-07-30,Neel Joshi,Corporate,North,Delhi,Delhi,Technology,Accessories,Monitor,5,48183.16,0.2,1468.37,Debit Card
+ORD-00597,2025-07-31,Advik Bose,Corporate,South,Tamil Nadu,Chennai,Furniture,Tables,Desk,3,33753.9,0.0,6607.49,Net Banking
+ORD-00228,2025-07-31,Kiara Jain,Consumer,East,West Bengal,Kolkata,Technology,Accessories,Headphones,2,4139.5,0.25,-28.1,Credit Card
+ORD-00677,2025-07-31,Arjun Das,Consumer,North,Uttar Pradesh,Lucknow,Office Supplies,Writing,Pen Set,1,160.62,0.1,50.41,Credit Card
+ORD-00266,2025-08-01,Neel Joshi,Small Business,North,Uttar Pradesh,Lucknow,Technology,Accessories,Monitor,5,49742.14,0.15,2639.06,UPI
+ORD-01161,2025-08-01,Ira Reddy,Small Business,South,Tamil Nadu,Coimbatore,Office Supplies,Writing,Pen Set,3,563.16,0.05,154.26,Net Banking
+ORD-00424,2025-08-01,Vivaan Shah,Consumer,North,Delhi,Delhi,Furniture,Chairs,Office Chair,3,16050.43,0.25,1222.75,Cash
+ORD-00242,2025-08-02,Arjun Das,Consumer,North,Delhi,Delhi,Technology,Accessories,Headphones,5,11425.71,0.1,1133.92,Cash
+ORD-00260,2025-08-03,Tara Menon,Corporate,East,Odisha,Bhubaneswar,Technology,Accessories,Headphones,1,1999.39,0.1,163.61,UPI
+ORD-00985,2025-08-03,Advik Bose,Corporate,North,Rajasthan,Jaipur,Technology,Computers,Laptop,2,103138.98,0.05,12423.05,Net Banking
+ORD-00966,2025-08-03,Meera Nair,Corporate,South,Karnataka,Bengaluru,Technology,Computers,Laptop,5,225777.87,0.2,9743.46,UPI
+ORD-01156,2025-08-03,Advik Bose,Corporate,East,Bihar,Patna,Technology,Accessories,Monitor,1,11073.03,0.0,2051.74,Net Banking
+ORD-01118,2025-08-03,Advik Bose,Small Business,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Printer Paper,3,974.98,0.0,274.08,Credit Card
+ORD-00786,2025-08-03,Ananya Rao,Consumer,North,Rajasthan,Jaipur,Technology,Phones,Smartphone,5,106352.04,0.05,16275.11,Credit Card
+ORD-00548,2025-08-04,Kiara Jain,Small Business,South,Telangana,Hyderabad,Technology,Accessories,Monitor,4,46989.37,0.05,5738.4,Debit Card
+ORD-00981,2025-08-04,Arjun Das,Corporate,South,Tamil Nadu,Chennai,Technology,Accessories,Monitor,3,28827.18,0.2,505.24,Credit Card
+ORD-00270,2025-08-04,Aadhya Gupta,Small Business,East,Odisha,Bhubaneswar,Technology,Phones,Smartphone,3,58830.57,0.2,2360.36,Credit Card
+ORD-00698,2025-08-04,Advik Bose,Small Business,South,Tamil Nadu,Chennai,Office Supplies,Paper,Printer Paper,5,1411.0,0.2,236.77,Credit Card
+ORD-00688,2025-08-05,Ishaan Kumar,Corporate,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Notebook,4,404.8,0.15,90.31,Credit Card
+ORD-00520,2025-08-05,Ira Reddy,Consumer,West,Maharashtra,Mumbai,Furniture,Storage,Bookshelf,5,35352.89,0.1,5535.11,Net Banking
+ORD-00915,2025-08-05,Ira Reddy,Small Business,West,Gujarat,Ahmedabad,Technology,Accessories,Monitor,5,54896.21,0.05,8384.16,Cash
+ORD-00468,2025-08-06,Ira Reddy,Small Business,East,West Bengal,Kolkata,Office Supplies,Paper,Notebook,2,179.54,0.25,21.98,Cash
+ORD-00455,2025-08-06,Ishaan Kumar,Small Business,West,Maharashtra,Mumbai,Technology,Accessories,Monitor,4,41616.19,0.2,2423.09,UPI
+ORD-00665,2025-08-07,Ishaan Kumar,Consumer,South,Karnataka,Bengaluru,Office Supplies,Paper,Notebook,3,264.25,0.25,33.13,Cash
+ORD-00394,2025-08-07,Arjun Das,Corporate,South,Karnataka,Bengaluru,Furniture,Storage,Bookshelf,3,22538.99,0.0,5244.02,Debit Card
+ORD-01188,2025-08-07,Aadhya Gupta,Small Business,North,Delhi,Delhi,Furniture,Tables,Desk,4,40134.15,0.0,8061.59,Credit Card
+ORD-00720,2025-08-07,Rohan Iyer,Corporate,North,Rajasthan,Jaipur,Furniture,Storage,Bookshelf,3,22508.99,0.1,3714.16,Cash
+ORD-00531,2025-08-07,Vivaan Shah,Corporate,East,West Bengal,Kolkata,Furniture,Chairs,Office Chair,1,4660.27,0.2,434.26,Net Banking
+ORD-00967,2025-08-08,Meera Nair,Small Business,North,Rajasthan,Jaipur,Technology,Accessories,Monitor,1,10849.64,0.15,601.04,Debit Card
+ORD-01048,2025-08-08,Kabir Singh,Small Business,North,Uttar Pradesh,Lucknow,Technology,Phones,Smartphone,3,56506.1,0.05,5725.19,Credit Card
+ORD-00494,2025-08-09,Meera Nair,Small Business,North,Delhi,Delhi,Furniture,Chairs,Office Chair,3,14714.45,0.2,1663.7,Net Banking
+ORD-00137,2025-08-09,Sana Khan,Small Business,North,Uttar Pradesh,Lucknow,Technology,Accessories,Monitor,3,28531.12,0.2,561.82,Debit Card
+ORD-00625,2025-08-09,Diya Patel,Small Business,North,Delhi,Delhi,Furniture,Chairs,Office Chair,2,11974.71,0.05,2072.57,UPI
+ORD-00193,2025-08-10,Aadhya Gupta,Consumer,South,Tamil Nadu,Chennai,Furniture,Storage,Bookshelf,2,13429.52,0.1,1899.21,Debit Card
+ORD-00850,2025-08-10,Diya Patel,Corporate,South,Tamil Nadu,Coimbatore,Technology,Phones,Smartphone,1,18025.8,0.2,241.07,Debit Card
+ORD-01181,2025-08-10,Advik Bose,Small Business,West,Gujarat,Ahmedabad,Office Supplies,Writing,Pen Set,1,151.28,0.05,38.89,Net Banking
+ORD-00490,2025-08-10,Ananya Rao,Corporate,West,Gujarat,Ahmedabad,Office Supplies,Paper,Printer Paper,1,360.87,0.05,98.59,UPI
+ORD-00269,2025-08-12,Aadhya Gupta,Small Business,West,Maharashtra,Mumbai,Office Supplies,Writing,Pen Set,1,195.87,0.0,68.36,UPI
+ORD-00956,2025-08-12,Kiara Jain,Consumer,North,Uttar Pradesh,Lucknow,Office Supplies,Writing,Pen Set,5,801.72,0.15,195.84,Net Banking
+ORD-00767,2025-08-12,Ananya Rao,Consumer,South,Karnataka,Bengaluru,Technology,Phones,Smartphone,3,50305.6,0.25,-1440.33,Net Banking
+ORD-00896,2025-08-12,Ananya Rao,Corporate,South,Tamil Nadu,Chennai,Furniture,Storage,Bookshelf,3,21464.5,0.05,4354.92,Cash
+ORD-00953,2025-08-13,Aadhya Gupta,Small Business,West,Maharashtra,Mumbai,Office Supplies,Paper,Notebook,2,200.69,0.15,22.06,Debit Card
+ORD-01135,2025-08-13,Neel Joshi,Corporate,North,Delhi,Delhi,Furniture,Storage,Bookshelf,2,12437.65,0.25,780.04,Net Banking
+ORD-00672,2025-08-13,Advik Bose,Consumer,South,Karnataka,Bengaluru,Furniture,Tables,Desk,2,18320.0,0.25,1823.93,UPI
+ORD-00601,2025-08-13,Advik Bose,Consumer,West,Maharashtra,Pune,Technology,Accessories,Monitor,2,23105.76,0.05,3133.14,UPI
+ORD-00702,2025-08-13,Neel Joshi,Corporate,East,West Bengal,Kolkata,Office Supplies,Paper,Notebook,2,208.27,0.05,68.58,Cash
+ORD-00900,2025-08-13,Kiara Jain,Consumer,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,Notebook,3,380.52,0.0,125.29,Cash
+ORD-00323,2025-08-13,Meera Nair,Consumer,North,Rajasthan,Jaipur,Office Supplies,Paper,Notebook,3,316.8,0.1,77.54,Net Banking
+ORD-00987,2025-08-14,Kiara Jain,Consumer,South,Tamil Nadu,Coimbatore,Technology,Accessories,Monitor,4,34471.33,0.2,834.68,Cash
+ORD-01200,2025-08-15,Aarav Sharma,Small Business,East,West Bengal,Kolkata,Furniture,Chairs,Office Chair,4,21450.2,0.1,3210.1,Cash
+ORD-00675,2025-08-15,Aadhya Gupta,Corporate,East,Odisha,Bhubaneswar,Technology,Accessories,Monitor,4,41030.09,0.05,6742.69,Net Banking
+ORD-00343,2025-08-15,Aarav Sharma,Consumer,North,Delhi,Delhi,Office Supplies,Accessories,Stapler,3,671.67,0.1,134.17,Credit Card
+ORD-00825,2025-08-16,Aarav Sharma,Small Business,North,Uttar Pradesh,Lucknow,Furniture,Tables,Desk,3,30033.69,0.1,4939.52,Debit Card
+ORD-00996,2025-08-17,Ishaan Kumar,Corporate,West,Gujarat,Ahmedabad,Office Supplies,Paper,Notebook,4,438.9,0.0,114.27,Debit Card
+ORD-00240,2025-08-17,Kabir Singh,Consumer,East,West Bengal,Kolkata,Office Supplies,Writing,Pen Set,2,321.34,0.1,76.12,UPI
+ORD-00245,2025-08-18,Kabir Singh,Corporate,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Printer Paper,4,971.28,0.25,110.11,Net Banking
+ORD-01171,2025-08-18,Aarav Sharma,Small Business,South,Tamil Nadu,Chennai,Technology,Computers,Laptop,1,46854.35,0.15,2751.32,Credit Card
+ORD-00599,2025-08-18,Kiara Jain,Small Business,South,Tamil Nadu,Chennai,Furniture,Storage,Bookshelf,2,13914.8,0.15,1920.8,Net Banking
+ORD-00085,2025-08-18,Neel Joshi,Small Business,South,Telangana,Hyderabad,Technology,Computers,Laptop,5,226672.85,0.25,-7151.98,Cash
+ORD-00880,2025-08-18,Arjun Das,Small Business,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Printer Paper,5,1400.1,0.1,294.47,UPI
+ORD-00040,2025-08-19,Meera Nair,Consumer,South,Tamil Nadu,Chennai,Office Supplies,Paper,Notebook,2,248.81,0.0,70.4,Cash
+ORD-01111,2025-08-19,Ira Reddy,Corporate,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Notebook,4,378.57,0.25,68.48,Cash
+ORD-00192,2025-08-19,Kabir Singh,Small Business,East,Odisha,Bhubaneswar,Technology,Phones,Smartphone,2,39646.39,0.15,4181.5,Net Banking
+ORD-01172,2025-08-19,Kabir Singh,Small Business,North,Delhi,Delhi,Furniture,Storage,Bookshelf,1,7380.94,0.15,726.54,Credit Card
+ORD-00743,2025-08-20,Ishaan Kumar,Consumer,North,Delhi,Delhi,Furniture,Storage,Bookshelf,2,14089.04,0.15,1575.31,Debit Card
+ORD-00341,2025-08-20,Tara Menon,Small Business,North,Delhi,Delhi,Furniture,Tables,Desk,4,42893.68,0.0,7698.44,Net Banking
+ORD-00658,2025-08-20,Rohan Iyer,Corporate,East,West Bengal,Kolkata,Technology,Accessories,Monitor,5,66137.02,0.0,10228.43,Credit Card
+ORD-00458,2025-08-20,Sana Khan,Small Business,South,Tamil Nadu,Chennai,Technology,Accessories,Monitor,2,22602.58,0.05,2394.07,Cash
+ORD-00130,2025-08-20,Meera Nair,Corporate,East,Odisha,Bhubaneswar,Office Supplies,Paper,Notebook,3,346.38,0.0,99.07,Net Banking
+ORD-00475,2025-08-20,Advik Bose,Corporate,East,Bihar,Patna,Office Supplies,Paper,Printer Paper,4,1087.16,0.2,177.97,Cash
+ORD-01196,2025-08-20,Ira Reddy,Corporate,South,Telangana,Hyderabad,Furniture,Chairs,Office Chair,4,20084.61,0.2,2373.47,Debit Card
+ORD-00958,2025-08-20,Sana Khan,Corporate,South,Telangana,Hyderabad,Furniture,Chairs,Office Chair,5,35276.51,0.0,5977.21,Cash
+ORD-00782,2025-08-21,Neel Joshi,Small Business,West,Maharashtra,Mumbai,Technology,Computers,Laptop,3,124280.99,0.25,-2850.88,Net Banking
+ORD-00099,2025-08-21,Advik Bose,Corporate,East,Bihar,Patna,Office Supplies,Accessories,Stapler,3,654.87,0.2,99.97,Cash
+ORD-01128,2025-08-21,Kiara Jain,Corporate,South,Karnataka,Bengaluru,Furniture,Storage,Bookshelf,2,12569.03,0.15,836.81,Credit Card
+ORD-00920,2025-08-21,Aarav Sharma,Corporate,East,Bihar,Patna,Technology,Accessories,Headphones,4,7941.88,0.1,863.73,Net Banking
+ORD-00673,2025-08-21,Vivaan Shah,Small Business,East,West Bengal,Kolkata,Office Supplies,Writing,Pen Set,3,411.92,0.25,58.71,Cash
+ORD-01068,2025-08-22,Kiara Jain,Small Business,East,Bihar,Patna,Furniture,Tables,Desk,3,28308.14,0.15,3122.37,Cash
+ORD-00616,2025-08-22,Advik Bose,Corporate,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Notebook,2,214.78,0.15,46.3,Cash
+ORD-00600,2025-08-23,Aarav Sharma,Small Business,South,Telangana,Hyderabad,Furniture,Storage,Bookshelf,4,28011.77,0.2,1691.08,Credit Card
+ORD-00569,2025-08-23,Tara Menon,Corporate,South,Karnataka,Bengaluru,Technology,Accessories,Headphones,4,8391.02,0.25,-185.61,Debit Card
+ORD-00026,2025-08-24,Advik Bose,Small Business,East,Odisha,Bhubaneswar,Office Supplies,Writing,Pen Set,1,178.15,0.1,60.34,Net Banking
+ORD-00984,2025-08-25,Rohan Iyer,Consumer,South,Karnataka,Bengaluru,Furniture,Chairs,Office Chair,2,13126.41,0.05,2383.34,UPI
+ORD-01130,2025-08-25,Aarav Sharma,Corporate,West,Maharashtra,Mumbai,Furniture,Chairs,Office Chair,2,11378.9,0.05,2225.45,Debit Card
+ORD-00934,2025-08-25,Rohan Iyer,Corporate,East,Odisha,Bhubaneswar,Office Supplies,Writing,Pen Set,1,128.7,0.2,38.75,Debit Card
+ORD-00244,2025-08-26,Ishaan Kumar,Consumer,South,Telangana,Hyderabad,Office Supplies,Accessories,Stapler,2,472.47,0.15,77.06,Net Banking
+ORD-00771,2025-08-26,Ananya Rao,Consumer,North,Rajasthan,Jaipur,Office Supplies,Paper,Printer Paper,4,925.89,0.25,130.23,Net Banking
+ORD-00502,2025-08-26,Ira Reddy,Consumer,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,3,19852.25,0.1,3265.54,UPI
+ORD-01089,2025-08-26,Ishaan Kumar,Small Business,East,Odisha,Bhubaneswar,Technology,Accessories,Monitor,3,29264.06,0.25,540.8,Credit Card
+ORD-00824,2025-08-26,Ira Reddy,Small Business,East,Odisha,Bhubaneswar,Office Supplies,Writing,Pen Set,5,688.25,0.2,107.25,Debit Card
+ORD-00652,2025-08-27,Sana Khan,Small Business,South,Tamil Nadu,Coimbatore,Office Supplies,Accessories,Stapler,5,1107.97,0.15,266.51,Credit Card
+ORD-00986,2025-08-27,Meera Nair,Small Business,South,Karnataka,Bengaluru,Technology,Accessories,Headphones,3,7268.57,0.1,682.92,Cash
+ORD-00123,2025-08-27,Kabir Singh,Corporate,South,Telangana,Hyderabad,Technology,Phones,Smartphone,5,75838.82,0.25,928.17,Credit Card
+ORD-00003,2025-08-27,Arjun Das,Small Business,North,Delhi,Delhi,Technology,Computers,Laptop,3,112288.89,0.25,5326.13,Cash
+ORD-00842,2025-08-28,Advik Bose,Consumer,West,Maharashtra,Pune,Furniture,Tables,Desk,1,9432.73,0.1,1564.71,Net Banking
+ORD-00316,2025-08-29,Diya Patel,Consumer,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Printer Paper,1,314.37,0.05,84.77,Net Banking
+ORD-00730,2025-08-29,Kiara Jain,Consumer,West,Maharashtra,Mumbai,Technology,Phones,Smartphone,3,54124.69,0.15,2104.88,Credit Card
+ORD-00156,2025-08-30,Kiara Jain,Consumer,West,Maharashtra,Pune,Technology,Accessories,Monitor,4,35133.2,0.25,-527.32,Credit Card
+ORD-00255,2025-08-30,Advik Bose,Corporate,East,Odisha,Bhubaneswar,Furniture,Storage,Bookshelf,5,31668.9,0.15,3781.42,Debit Card
+ORD-00446,2025-08-30,Kabir Singh,Corporate,East,West Bengal,Kolkata,Furniture,Storage,Bookshelf,1,7469.29,0.0,1353.62,UPI
+ORD-00372,2025-08-30,Neel Joshi,Small Business,North,Delhi,Delhi,Furniture,Tables,Desk,2,19411.26,0.15,2025.56,Net Banking
+ORD-00822,2025-08-31,Diya Patel,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Paper,Notebook,1,96.3,0.15,26.9,Cash
+ORD-00819,2025-08-31,Aadhya Gupta,Consumer,North,Rajasthan,Jaipur,Office Supplies,Writing,Pen Set,1,143.19,0.1,46.14,UPI
+ORD-00237,2025-08-31,Tara Menon,Consumer,East,Odisha,Bhubaneswar,Office Supplies,Paper,Printer Paper,1,267.48,0.25,37.01,Credit Card
+ORD-00479,2025-08-31,Kabir Singh,Small Business,South,Telangana,Hyderabad,Furniture,Chairs,Office Chair,5,29374.29,0.15,3886.23,Debit Card
+ORD-00108,2025-08-31,Vivaan Shah,Corporate,East,Odisha,Bhubaneswar,Office Supplies,Accessories,Stapler,5,963.77,0.25,119.08,Debit Card
+ORD-00162,2025-08-31,Arjun Das,Consumer,East,Bihar,Patna,Furniture,Chairs,Office Chair,2,10869.0,0.25,287.55,Cash
+ORD-00122,2025-09-01,Vivaan Shah,Small Business,West,Maharashtra,Mumbai,Office Supplies,Paper,Printer Paper,2,775.98,0.0,255.4,Cash
+ORD-00311,2025-09-01,Arjun Das,Small Business,East,Bihar,Patna,Furniture,Chairs,Office Chair,5,23316.37,0.2,1454.95,Debit Card
+ORD-01049,2025-09-01,Kabir Singh,Consumer,South,Karnataka,Bengaluru,Technology,Phones,Smartphone,5,117656.79,0.0,19059.44,Net Banking
+ORD-00641,2025-09-02,Aarav Sharma,Small Business,East,Bihar,Patna,Office Supplies,Writing,Pen Set,1,145.66,0.25,20.39,Debit Card
+ORD-00859,2025-09-02,Rohan Iyer,Corporate,East,West Bengal,Kolkata,Technology,Accessories,Headphones,2,4210.62,0.05,450.1,Net Banking
+ORD-01132,2025-09-02,Neel Joshi,Small Business,West,Maharashtra,Mumbai,Furniture,Storage,Bookshelf,4,30055.42,0.05,6229.04,Credit Card
+ORD-00736,2025-09-02,Advik Bose,Consumer,East,Bihar,Patna,Office Supplies,Accessories,Stapler,3,760.56,0.0,230.33,Net Banking
+ORD-00080,2025-09-02,Tara Menon,Corporate,South,Tamil Nadu,Coimbatore,Technology,Accessories,Monitor,4,35302.51,0.25,103.46,Cash
+ORD-00283,2025-09-02,Rohan Iyer,Small Business,West,Maharashtra,Pune,Furniture,Chairs,Office Chair,4,26481.86,0.05,6441.53,Credit Card
+ORD-00312,2025-09-03,Ira Reddy,Consumer,East,West Bengal,Kolkata,Technology,Phones,Smartphone,2,37295.02,0.2,1782.68,Cash
+ORD-01071,2025-09-04,Ishaan Kumar,Corporate,North,Delhi,Delhi,Office Supplies,Paper,Notebook,4,444.54,0.1,100.39,UPI
+ORD-00257,2025-09-05,Tara Menon,Small Business,North,Uttar Pradesh,Lucknow,Furniture,Chairs,Office Chair,3,14291.53,0.25,968.96,Credit Card
+ORD-00416,2025-09-05,Aadhya Gupta,Corporate,West,Gujarat,Ahmedabad,Technology,Accessories,Headphones,2,3741.45,0.2,156.86,Cash
+ORD-00711,2025-09-05,Advik Bose,Corporate,East,Bihar,Patna,Office Supplies,Writing,Pen Set,1,138.06,0.15,32.5,Cash
+ORD-00049,2025-09-05,Kiara Jain,Corporate,South,Karnataka,Bengaluru,Technology,Accessories,Headphones,1,2119.65,0.15,49.63,UPI
+ORD-00827,2025-09-06,Tara Menon,Corporate,South,Telangana,Hyderabad,Technology,Phones,Smartphone,2,32726.76,0.25,247.03,Cash
+ORD-00550,2025-09-06,Meera Nair,Consumer,West,Maharashtra,Mumbai,Office Supplies,Paper,Notebook,1,110.27,0.1,36.72,Credit Card
+ORD-00813,2025-09-07,Kabir Singh,Corporate,North,Uttar Pradesh,Lucknow,Technology,Phones,Smartphone,2,29812.55,0.25,-220.33,UPI
+ORD-00060,2025-09-07,Rohan Iyer,Consumer,East,Odisha,Bhubaneswar,Office Supplies,Accessories,Stapler,3,799.13,0.0,221.9,UPI
+ORD-00098,2025-09-07,Meera Nair,Small Business,West,Gujarat,Ahmedabad,Technology,Accessories,Monitor,1,8446.17,0.25,-325.66,Cash
+ORD-00191,2025-09-07,Diya Patel,Corporate,West,Maharashtra,Pune,Office Supplies,Accessories,Stapler,3,565.07,0.2,96.59,Cash
+ORD-00075,2025-09-08,Advik Bose,Small Business,South,Tamil Nadu,Chennai,Furniture,Chairs,Office Chair,1,6417.49,0.05,916.62,Cash
+ORD-00636,2025-09-08,Meera Nair,Corporate,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,Notebook,5,541.93,0.0,145.52,Cash
+ORD-00615,2025-09-08,Rohan Iyer,Consumer,West,Maharashtra,Mumbai,Furniture,Chairs,Office Chair,3,17899.5,0.1,3037.86,Net Banking
+ORD-00788,2025-09-08,Advik Bose,Small Business,West,Gujarat,Ahmedabad,Technology,Accessories,Headphones,2,3755.15,0.25,-121.96,Net Banking
+ORD-01062,2025-09-08,Tara Menon,Corporate,East,Bihar,Patna,Furniture,Chairs,Office Chair,3,16391.56,0.05,3259.99,Net Banking
+ORD-01149,2025-09-09,Ishaan Kumar,Corporate,North,Rajasthan,Jaipur,Technology,Computers,Laptop,4,193322.19,0.2,7230.74,Net Banking
+ORD-00587,2025-09-09,Tara Menon,Consumer,East,Bihar,Patna,Office Supplies,Paper,Printer Paper,1,272.91,0.25,41.19,Cash
+ORD-00941,2025-09-10,Vivaan Shah,Corporate,South,Tamil Nadu,Chennai,Office Supplies,Paper,Printer Paper,3,1074.25,0.0,328.06,Net Banking
+ORD-01183,2025-09-10,Rohan Iyer,Small Business,West,Maharashtra,Mumbai,Office Supplies,Paper,Printer Paper,2,626.62,0.2,98.99,Net Banking
+ORD-00422,2025-09-11,Kiara Jain,Corporate,West,Maharashtra,Mumbai,Technology,Accessories,Monitor,2,22956.18,0.05,2422.08,Net Banking
+ORD-00666,2025-09-11,Arjun Das,Consumer,North,Uttar Pradesh,Lucknow,Office Supplies,Accessories,Stapler,3,716.06,0.1,159.55,Cash
+ORD-00875,2025-09-12,Sana Khan,Small Business,South,Telangana,Hyderabad,Technology,Computers,Laptop,2,94772.64,0.1,9810.01,Debit Card
+ORD-00866,2025-09-12,Tara Menon,Consumer,North,Uttar Pradesh,Lucknow,Technology,Accessories,Monitor,1,10269.65,0.2,814.43,Debit Card
+ORD-00008,2025-09-12,Arjun Das,Small Business,East,Bihar,Patna,Office Supplies,Writing,Pen Set,5,904.39,0.1,218.0,UPI
+ORD-00175,2025-09-12,Diya Patel,Corporate,North,Uttar Pradesh,Lucknow,Technology,Computers,Laptop,4,162329.29,0.2,3746.97,Credit Card
+ORD-00184,2025-09-12,Kabir Singh,Corporate,East,Bihar,Patna,Technology,Computers,Laptop,2,120007.42,0.0,22602.44,Cash
+ORD-00932,2025-09-13,Aarav Sharma,Corporate,West,Maharashtra,Pune,Technology,Accessories,Monitor,5,60160.89,0.0,9254.51,Net Banking
+ORD-00086,2025-09-13,Kabir Singh,Corporate,North,Delhi,Delhi,Office Supplies,Accessories,Stapler,2,475.22,0.1,112.02,Credit Card
+ORD-00204,2025-09-13,Kiara Jain,Small Business,East,Odisha,Bhubaneswar,Technology,Computers,Laptop,2,94898.03,0.2,1039.19,Net Banking
+ORD-00043,2025-09-13,Kabir Singh,Small Business,East,West Bengal,Kolkata,Furniture,Tables,Desk,1,9360.35,0.05,1540.91,Debit Card
+ORD-01194,2025-09-14,Advik Bose,Small Business,South,Karnataka,Bengaluru,Technology,Accessories,Headphones,1,2120.52,0.2,93.24,Net Banking
+ORD-00223,2025-09-14,Ishaan Kumar,Corporate,North,Uttar Pradesh,Lucknow,Office Supplies,Writing,Pen Set,5,674.78,0.25,94.24,UPI
+ORD-00982,2025-09-14,Diya Patel,Corporate,North,Rajasthan,Jaipur,Office Supplies,Accessories,Stapler,5,1322.4,0.05,397.05,Credit Card
+ORD-01041,2025-09-15,Rohan Iyer,Corporate,South,Tamil Nadu,Chennai,Office Supplies,Paper,Printer Paper,4,1230.72,0.05,339.92,Debit Card
+ORD-01064,2025-09-15,Advik Bose,Small Business,West,Gujarat,Ahmedabad,Technology,Accessories,Monitor,2,19512.22,0.2,536.21,UPI
+ORD-00110,2025-09-15,Vivaan Shah,Small Business,South,Tamil Nadu,Coimbatore,Technology,Accessories,Monitor,1,9181.93,0.25,-220.9,Cash
+ORD-00906,2025-09-16,Kabir Singh,Corporate,North,Uttar Pradesh,Lucknow,Technology,Accessories,Monitor,1,11035.26,0.05,1165.17,UPI
+ORD-00541,2025-09-16,Sana Khan,Small Business,North,Delhi,Delhi,Office Supplies,Paper,Notebook,5,598.08,0.05,167.58,Debit Card
+ORD-01045,2025-09-16,Tara Menon,Corporate,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,Notebook,4,458.06,0.1,95.04,UPI
+ORD-01077,2025-09-17,Tara Menon,Consumer,East,Bihar,Patna,Technology,Accessories,Monitor,1,11192.11,0.05,1511.79,Debit Card
+ORD-00892,2025-09-17,Advik Bose,Corporate,North,Rajasthan,Jaipur,Furniture,Storage,Bookshelf,1,6945.54,0.1,847.89,Credit Card
+ORD-01197,2025-09-18,Vivaan Shah,Corporate,East,Bihar,Patna,Technology,Computers,Laptop,2,111783.33,0.0,15835.29,Net Banking
+ORD-00177,2025-09-19,Kabir Singh,Small Business,South,Tamil Nadu,Chennai,Furniture,Chairs,Office Chair,4,24709.79,0.15,3784.49,Debit Card
+ORD-00430,2025-09-19,Aadhya Gupta,Small Business,South,Tamil Nadu,Coimbatore,Technology,Computers,Laptop,1,44570.04,0.2,908.62,Debit Card
+ORD-00212,2025-09-19,Kabir Singh,Consumer,South,Karnataka,Bengaluru,Furniture,Storage,Bookshelf,1,6868.86,0.05,1060.8,UPI
+ORD-00015,2025-09-19,Vivaan Shah,Consumer,West,Gujarat,Ahmedabad,Furniture,Chairs,Office Chair,2,12171.75,0.0,3119.37,Credit Card
+ORD-00774,2025-09-19,Sana Khan,Small Business,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,2,13089.67,0.2,1345.01,Net Banking
+ORD-00395,2025-09-20,Kiara Jain,Small Business,South,Telangana,Hyderabad,Furniture,Tables,Desk,4,43666.45,0.05,7341.8,Credit Card
+ORD-00236,2025-09-20,Sana Khan,Consumer,East,Bihar,Patna,Technology,Computers,Laptop,5,304404.31,0.0,45851.32,Credit Card
+ORD-00697,2025-09-21,Aadhya Gupta,Small Business,West,Maharashtra,Pune,Furniture,Storage,Bookshelf,3,23385.42,0.0,5533.16,Net Banking
+ORD-00174,2025-09-21,Arjun Das,Consumer,East,West Bengal,Kolkata,Furniture,Tables,Desk,3,25720.91,0.25,579.94,Net Banking
+ORD-00727,2025-09-21,Arjun Das,Corporate,East,West Bengal,Kolkata,Furniture,Tables,Desk,4,41304.18,0.15,4884.68,Debit Card
+ORD-00793,2025-09-21,Sana Khan,Small Business,West,Maharashtra,Mumbai,Office Supplies,Paper,Notebook,5,615.9,0.0,174.85,UPI
+ORD-01119,2025-09-21,Rohan Iyer,Small Business,North,Rajasthan,Jaipur,Technology,Accessories,Headphones,4,9984.36,0.0,1494.26,UPI
+ORD-00225,2025-09-21,Neel Joshi,Consumer,South,Karnataka,Bengaluru,Furniture,Storage,Bookshelf,4,28161.65,0.05,6372.9,Cash
+ORD-00461,2025-09-22,Ishaan Kumar,Corporate,South,Karnataka,Bengaluru,Furniture,Storage,Bookshelf,3,22488.98,0.15,2808.21,Net Banking
+ORD-00681,2025-09-22,Kabir Singh,Consumer,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,Notebook,5,498.96,0.2,74.43,Credit Card
+ORD-01137,2025-09-22,Ishaan Kumar,Corporate,West,Maharashtra,Pune,Furniture,Chairs,Office Chair,1,6047.09,0.1,891.29,Cash
+ORD-00676,2025-09-22,Advik Bose,Consumer,West,Gujarat,Ahmedabad,Technology,Phones,Smartphone,5,85077.01,0.25,598.24,Credit Card
+ORD-00713,2025-09-23,Neel Joshi,Small Business,West,Maharashtra,Mumbai,Furniture,Chairs,Office Chair,3,14500.29,0.2,1356.2,Credit Card
+ORD-00318,2025-09-23,Ananya Rao,Corporate,North,Delhi,Delhi,Furniture,Storage,Bookshelf,5,40399.98,0.05,6852.97,Debit Card
+ORD-00317,2025-09-24,Meera Nair,Small Business,South,Tamil Nadu,Chennai,Furniture,Tables,Desk,1,9431.84,0.1,990.94,Debit Card
+ORD-01033,2025-09-24,Ira Reddy,Consumer,East,Odisha,Bhubaneswar,Office Supplies,Accessories,Stapler,2,428.97,0.2,85.69,UPI
+ORD-00737,2025-09-24,Meera Nair,Small Business,East,Odisha,Bhubaneswar,Office Supplies,Paper,Printer Paper,4,1171.32,0.15,255.9,Debit Card
+ORD-00760,2025-09-24,Rohan Iyer,Corporate,South,Tamil Nadu,Chennai,Furniture,Chairs,Office Chair,3,13250.16,0.25,764.92,Debit Card
+ORD-00731,2025-09-24,Kiara Jain,Corporate,West,Maharashtra,Pune,Technology,Accessories,Headphones,4,8956.6,0.2,580.4,Debit Card
+ORD-01009,2025-09-25,Ira Reddy,Small Business,East,West Bengal,Kolkata,Technology,Computers,Laptop,3,175132.76,0.0,22521.83,Debit Card
+ORD-00377,2025-09-26,Ira Reddy,Small Business,West,Maharashtra,Mumbai,Furniture,Chairs,Office Chair,2,9795.0,0.2,543.15,Net Banking
+ORD-00013,2025-09-26,Diya Patel,Corporate,South,Karnataka,Bengaluru,Technology,Phones,Smartphone,5,92504.01,0.2,3807.29,Net Banking
+ORD-01002,2025-09-26,Tara Menon,Corporate,East,Odisha,Bhubaneswar,Furniture,Storage,Bookshelf,1,6242.56,0.25,413.88,UPI
+ORD-00662,2025-09-26,Vivaan Shah,Corporate,South,Tamil Nadu,Coimbatore,Office Supplies,Accessories,Stapler,5,1094.35,0.2,181.25,Credit Card
+ORD-00886,2025-09-26,Rohan Iyer,Corporate,North,Delhi,Delhi,Office Supplies,Writing,Pen Set,2,316.4,0.15,74.32,Credit Card
+ORD-00557,2025-09-26,Aarav Sharma,Consumer,West,Maharashtra,Mumbai,Office Supplies,Paper,Printer Paper,3,857.25,0.25,122.89,Debit Card
+ORD-00631,2025-09-26,Meera Nair,Consumer,East,Odisha,Bhubaneswar,Technology,Computers,Laptop,4,225023.65,0.05,43337.45,Cash
+ORD-00215,2025-09-26,Advik Bose,Consumer,East,Bihar,Patna,Furniture,Chairs,Office Chair,2,12554.99,0.0,2855.48,Net Banking
+ORD-00603,2025-09-27,Kiara Jain,Corporate,North,Rajasthan,Jaipur,Office Supplies,Paper,Printer Paper,5,1286.33,0.25,192.32,Net Banking
+ORD-00471,2025-09-27,Vivaan Shah,Consumer,South,Telangana,Hyderabad,Office Supplies,Writing,Pen Set,4,651.4,0.1,148.08,Cash
+ORD-00432,2025-09-27,Vivaan Shah,Small Business,North,Delhi,Delhi,Furniture,Chairs,Office Chair,5,27651.26,0.05,5513.06,Credit Card
+ORD-00739,2025-09-27,Sana Khan,Small Business,East,West Bengal,Kolkata,Furniture,Tables,Desk,5,46009.5,0.25,2031.87,Debit Card
+ORD-00805,2025-09-27,Diya Patel,Small Business,East,West Bengal,Kolkata,Furniture,Storage,Bookshelf,1,6945.71,0.05,1334.33,Net Banking
+ORD-00757,2025-09-27,Arjun Das,Corporate,East,Bihar,Patna,Office Supplies,Accessories,Stapler,2,374.1,0.15,70.4,UPI
+ORD-00059,2025-09-29,Rohan Iyer,Corporate,North,Uttar Pradesh,Lucknow,Technology,Accessories,Monitor,3,39053.11,0.0,8003.54,UPI
+ORD-01036,2025-09-29,Kiara Jain,Small Business,East,Odisha,Bhubaneswar,Technology,Accessories,Headphones,4,8886.82,0.2,-79.06,Net Banking
+ORD-01139,2025-09-29,Tara Menon,Corporate,West,Maharashtra,Pune,Office Supplies,Writing,Pen Set,5,655.37,0.25,111.54,Debit Card
+ORD-00878,2025-09-29,Aarav Sharma,Corporate,North,Delhi,Delhi,Technology,Accessories,Monitor,2,20948.38,0.2,1035.27,Cash
+ORD-00062,2025-09-29,Tara Menon,Small Business,West,Maharashtra,Pune,Office Supplies,Writing,Pen Set,5,853.98,0.15,197.19,Cash
+ORD-00378,2025-09-30,Ishaan Kumar,Small Business,East,Odisha,Bhubaneswar,Office Supplies,Paper,Printer Paper,2,611.84,0.2,84.91,Debit Card
+ORD-00512,2025-09-30,Aadhya Gupta,Consumer,West,Gujarat,Ahmedabad,Furniture,Chairs,Office Chair,1,5629.65,0.2,525.23,Cash
+ORD-00391,2025-09-30,Kiara Jain,Small Business,North,Rajasthan,Jaipur,Furniture,Chairs,Office Chair,2,11108.68,0.15,960.35,Cash
+ORD-00360,2025-10-01,Kabir Singh,Consumer,East,Odisha,Bhubaneswar,Technology,Phones,Smartphone,5,94769.09,0.2,-2876.5,Debit Card
+ORD-00895,2025-10-01,Meera Nair,Corporate,North,Rajasthan,Jaipur,Furniture,Tables,Desk,5,43874.57,0.1,6151.24,Debit Card
+ORD-00463,2025-10-01,Ananya Rao,Consumer,North,Rajasthan,Jaipur,Office Supplies,Paper,Printer Paper,3,1093.9,0.0,303.31,Credit Card
+ORD-01065,2025-10-02,Ananya Rao,Small Business,North,Delhi,Delhi,Furniture,Tables,Desk,5,41831.1,0.15,5785.63,Credit Card
+ORD-00493,2025-10-02,Kabir Singh,Consumer,North,Delhi,Delhi,Office Supplies,Accessories,Stapler,3,743.29,0.05,217.35,Debit Card
+ORD-01098,2025-10-03,Vivaan Shah,Corporate,North,Uttar Pradesh,Lucknow,Technology,Accessories,Monitor,2,21060.41,0.1,1827.49,Credit Card
+ORD-00234,2025-10-04,Advik Bose,Corporate,East,Bihar,Patna,Office Supplies,Accessories,Stapler,4,753.43,0.2,112.34,Net Banking
+ORD-00247,2025-10-04,Neel Joshi,Corporate,East,West Bengal,Kolkata,Office Supplies,Paper,Notebook,2,191.16,0.2,29.99,UPI
+ORD-00042,2025-10-04,Rohan Iyer,Corporate,North,Uttar Pradesh,Lucknow,Technology,Accessories,Monitor,5,40712.43,0.25,-898.13,Credit Card
+ORD-01073,2025-10-04,Advik Bose,Consumer,North,Delhi,Delhi,Office Supplies,Accessories,Stapler,4,711.67,0.2,109.74,Debit Card
+ORD-00051,2025-10-05,Tara Menon,Small Business,South,Karnataka,Bengaluru,Technology,Accessories,Monitor,3,32743.0,0.05,2307.78,UPI
+ORD-00014,2025-10-05,Arjun Das,Small Business,East,West Bengal,Kolkata,Technology,Accessories,Headphones,1,1982.74,0.25,30.43,Net Banking
+ORD-00742,2025-10-06,Ananya Rao,Consumer,South,Tamil Nadu,Coimbatore,Furniture,Chairs,Office Chair,3,18924.84,0.1,3206.2,Net Banking
+ORD-00714,2025-10-06,Aarav Sharma,Small Business,South,Karnataka,Bengaluru,Furniture,Tables,Desk,4,35161.02,0.1,6581.13,Debit Card
+ORD-00207,2025-10-06,Tara Menon,Small Business,West,Maharashtra,Mumbai,Furniture,Storage,Bookshelf,5,35210.25,0.0,6534.68,Net Banking
+ORD-01134,2025-10-06,Kiara Jain,Corporate,North,Delhi,Delhi,Furniture,Chairs,Office Chair,3,20313.94,0.05,3987.28,Cash
+ORD-00423,2025-10-07,Meera Nair,Consumer,West,Gujarat,Ahmedabad,Furniture,Tables,Desk,2,20598.08,0.05,4664.86,Cash
+ORD-00489,2025-10-07,Meera Nair,Consumer,North,Uttar Pradesh,Lucknow,Furniture,Tables,Desk,5,50783.94,0.15,4352.42,Net Banking
+ORD-00657,2025-10-07,Ishaan Kumar,Corporate,South,Tamil Nadu,Chennai,Office Supplies,Accessories,Stapler,1,222.53,0.15,62.89,UPI
+ORD-00128,2025-10-07,Advik Bose,Corporate,North,Delhi,Delhi,Furniture,Storage,Bookshelf,1,6771.12,0.2,317.66,Credit Card
+ORD-00320,2025-10-08,Meera Nair,Small Business,East,West Bengal,Kolkata,Technology,Accessories,Headphones,4,7704.33,0.25,-64.36,Net Banking
+ORD-00089,2025-10-08,Aadhya Gupta,Consumer,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Notebook,3,394.9,0.0,110.94,UPI
+ORD-01148,2025-10-08,Ananya Rao,Corporate,East,West Bengal,Kolkata,Furniture,Storage,Bookshelf,2,17110.31,0.0,3864.62,Debit Card
+ORD-00911,2025-10-09,Aarav Sharma,Consumer,East,Bihar,Patna,Technology,Phones,Smartphone,5,85734.04,0.2,1763.56,UPI
+ORD-00645,2025-10-09,Diya Patel,Consumer,North,Rajasthan,Jaipur,Office Supplies,Writing,Pen Set,5,766.32,0.15,171.42,UPI
+ORD-00370,2025-10-09,Ishaan Kumar,Corporate,East,Odisha,Bhubaneswar,Furniture,Tables,Desk,4,44161.72,0.1,6994.25,Net Banking
+ORD-00173,2025-10-09,Aadhya Gupta,Consumer,South,Telangana,Hyderabad,Furniture,Chairs,Office Chair,5,34767.76,0.0,7702.72,Debit Card
+ORD-00864,2025-10-09,Kiara Jain,Corporate,East,West Bengal,Kolkata,Office Supplies,Accessories,Stapler,5,990.98,0.1,217.43,Credit Card
+ORD-01058,2025-10-09,Arjun Das,Small Business,South,Karnataka,Bengaluru,Furniture,Tables,Desk,4,37017.66,0.05,6775.55,Credit Card
+ORD-01061,2025-10-09,Neel Joshi,Corporate,North,Rajasthan,Jaipur,Furniture,Chairs,Office Chair,1,6042.34,0.0,1199.3,Net Banking
+ORD-00002,2025-10-10,Tara Menon,Consumer,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Notebook,3,320.02,0.2,51.47,UPI
+ORD-00734,2025-10-10,Aadhya Gupta,Consumer,East,Bihar,Patna,Office Supplies,Writing,Pen Set,4,629.13,0.05,165.67,Net Banking
+ORD-00402,2025-10-11,Neel Joshi,Corporate,East,West Bengal,Kolkata,Office Supplies,Paper,Notebook,4,422.57,0.1,86.45,Net Banking
+ORD-00815,2025-10-11,Arjun Das,Small Business,East,West Bengal,Kolkata,Office Supplies,Paper,Printer Paper,1,326.11,0.0,100.05,Cash
+ORD-00836,2025-10-11,Ira Reddy,Consumer,West,Maharashtra,Mumbai,Technology,Phones,Smartphone,5,100267.78,0.05,16352.57,Net Banking
+ORD-00598,2025-10-12,Ananya Rao,Consumer,West,Maharashtra,Pune,Office Supplies,Paper,Printer Paper,5,1538.61,0.05,469.35,UPI
+ORD-00210,2025-10-12,Ishaan Kumar,Corporate,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,5,26828.3,0.25,2839.64,Debit Card
+ORD-00112,2025-10-12,Vivaan Shah,Consumer,East,West Bengal,Kolkata,Office Supplies,Paper,Printer Paper,1,298.3,0.2,66.59,UPI
+ORD-00107,2025-10-12,Tara Menon,Small Business,East,Odisha,Bhubaneswar,Office Supplies,Writing,Pen Set,5,865.85,0.05,177.46,Cash
+ORD-00766,2025-10-12,Vivaan Shah,Corporate,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Notebook,4,453.82,0.15,98.48,Debit Card
+ORD-00602,2025-10-12,Ira Reddy,Small Business,East,Bihar,Patna,Furniture,Chairs,Office Chair,5,34075.71,0.05,7726.67,Debit Card
+ORD-00050,2025-10-12,Diya Patel,Consumer,North,Uttar Pradesh,Lucknow,Furniture,Tables,Desk,3,31699.98,0.1,4103.34,Debit Card
+ORD-00806,2025-10-13,Tara Menon,Small Business,East,West Bengal,Kolkata,Furniture,Storage,Bookshelf,5,30737.4,0.25,1746.32,Credit Card
+ORD-00690,2025-10-13,Aadhya Gupta,Small Business,West,Maharashtra,Mumbai,Furniture,Tables,Desk,2,18704.41,0.15,2726.34,Cash
+ORD-00025,2025-10-13,Arjun Das,Small Business,South,Karnataka,Bengaluru,Office Supplies,Accessories,Stapler,1,196.54,0.25,9.72,Credit Card
+ORD-00278,2025-10-13,Ishaan Kumar,Small Business,South,Karnataka,Bengaluru,Technology,Accessories,Headphones,5,13230.85,0.05,1886.27,Credit Card
+ORD-00725,2025-10-14,Aadhya Gupta,Small Business,West,Gujarat,Ahmedabad,Technology,Accessories,Headphones,4,10330.7,0.0,1986.06,Debit Card
+ORD-00160,2025-10-14,Ananya Rao,Small Business,East,Bihar,Patna,Office Supplies,Paper,Printer Paper,4,1299.98,0.1,280.72,UPI
+ORD-00918,2025-10-14,Ishaan Kumar,Small Business,South,Karnataka,Bengaluru,Furniture,Storage,Bookshelf,2,15757.19,0.1,2212.71,Cash
+ORD-00016,2025-10-14,Neel Joshi,Corporate,East,Bihar,Patna,Office Supplies,Accessories,Stapler,2,330.41,0.25,48.12,Credit Card
+ORD-00955,2025-10-14,Sana Khan,Small Business,North,Rajasthan,Jaipur,Office Supplies,Paper,Printer Paper,2,661.03,0.1,130.29,Net Banking
+ORD-00476,2025-10-14,Kabir Singh,Consumer,West,Maharashtra,Mumbai,Office Supplies,Paper,Printer Paper,2,526.72,0.15,109.27,Net Banking
+ORD-00613,2025-10-14,Meera Nair,Corporate,East,Bihar,Patna,Technology,Computers,Laptop,3,153215.25,0.0,25697.26,Credit Card
+ORD-00249,2025-10-15,Rohan Iyer,Consumer,East,West Bengal,Kolkata,Office Supplies,Paper,Notebook,5,529.32,0.1,108.78,UPI
+ORD-00213,2025-10-15,Kabir Singh,Small Business,South,Karnataka,Bengaluru,Technology,Phones,Smartphone,1,18261.01,0.1,1688.05,UPI
+ORD-00106,2025-10-15,Ira Reddy,Corporate,East,West Bengal,Kolkata,Furniture,Storage,Bookshelf,2,10766.85,0.25,696.86,Cash
+ORD-00990,2025-10-15,Kiara Jain,Small Business,North,Rajasthan,Jaipur,Technology,Computers,Laptop,1,52818.77,0.1,5608.98,Cash
+ORD-01133,2025-10-17,Vivaan Shah,Consumer,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,2,11945.05,0.2,849.43,UPI
+ORD-00639,2025-10-17,Ira Reddy,Small Business,North,Uttar Pradesh,Lucknow,Furniture,Tables,Desk,2,18108.0,0.15,2225.53,Cash
+ORD-00559,2025-10-17,Sana Khan,Small Business,West,Maharashtra,Pune,Technology,Accessories,Monitor,4,40018.82,0.15,1423.11,Cash
+ORD-00261,2025-10-17,Aadhya Gupta,Small Business,North,Uttar Pradesh,Lucknow,Office Supplies,Accessories,Stapler,2,416.28,0.25,60.64,Credit Card
+ORD-00745,2025-10-18,Kabir Singh,Small Business,East,Odisha,Bhubaneswar,Office Supplies,Paper,Printer Paper,2,620.66,0.1,169.2,Credit Card
+ORD-00071,2025-10-18,Ira Reddy,Consumer,East,West Bengal,Kolkata,Technology,Accessories,Headphones,2,4419.9,0.0,905.81,Credit Card
+ORD-00135,2025-10-18,Meera Nair,Corporate,West,Maharashtra,Mumbai,Technology,Phones,Smartphone,4,80657.14,0.0,12691.03,Cash
+ORD-00692,2025-10-18,Vivaan Shah,Consumer,East,Bihar,Patna,Office Supplies,Accessories,Stapler,4,867.9,0.2,152.13,UPI
+ORD-00105,2025-10-18,Advik Bose,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Accessories,Stapler,4,837.22,0.25,91.86,UPI
+ORD-00484,2025-10-18,Ananya Rao,Consumer,South,Tamil Nadu,Chennai,Technology,Phones,Smartphone,1,15802.65,0.25,-539.08,UPI
+ORD-00716,2025-10-19,Arjun Das,Small Business,South,Telangana,Hyderabad,Furniture,Tables,Desk,3,26517.25,0.25,2452.27,Debit Card
+ORD-01012,2025-10-19,Sana Khan,Consumer,East,West Bengal,Kolkata,Furniture,Tables,Desk,3,29978.04,0.05,6209.17,Credit Card
+ORD-00852,2025-10-20,Aarav Sharma,Corporate,South,Tamil Nadu,Chennai,Office Supplies,Writing,Pen Set,5,854.34,0.15,158.98,Net Banking
+ORD-00860,2025-10-20,Sana Khan,Corporate,North,Rajasthan,Jaipur,Office Supplies,Paper,Notebook,3,298.22,0.2,52.55,Credit Card
+ORD-00686,2025-10-20,Kabir Singh,Consumer,North,Delhi,Delhi,Furniture,Tables,Desk,5,46482.25,0.1,6161.81,UPI
+ORD-00596,2025-10-20,Ishaan Kumar,Corporate,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,5,36089.57,0.15,2567.09,Debit Card
+ORD-01087,2025-10-20,Kiara Jain,Consumer,West,Maharashtra,Pune,Office Supplies,Paper,Notebook,5,568.19,0.1,128.2,Credit Card
+ORD-00591,2025-10-20,Ishaan Kumar,Consumer,East,West Bengal,Kolkata,Technology,Computers,Laptop,1,59911.78,0.0,11787.55,Cash
+ORD-00551,2025-10-21,Diya Patel,Corporate,North,Delhi,Delhi,Technology,Accessories,Monitor,2,22406.37,0.15,1645.55,Credit Card
+ORD-00103,2025-10-21,Aarav Sharma,Small Business,East,Bihar,Patna,Office Supplies,Writing,Pen Set,4,587.45,0.1,137.87,Credit Card
+ORD-00428,2025-10-21,Aadhya Gupta,Consumer,East,West Bengal,Kolkata,Furniture,Tables,Desk,3,28545.25,0.05,5979.48,Net Banking
+ORD-00092,2025-10-21,Meera Nair,Small Business,West,Gujarat,Ahmedabad,Furniture,Tables,Desk,5,52105.43,0.1,7954.81,Cash
+ORD-00654,2025-10-21,Neel Joshi,Small Business,South,Tamil Nadu,Chennai,Technology,Computers,Laptop,3,149158.09,0.0,24671.51,Cash
+ORD-00472,2025-10-21,Meera Nair,Consumer,East,West Bengal,Kolkata,Office Supplies,Paper,Notebook,3,369.88,0.0,97.56,Cash
+ORD-01199,2025-10-21,Tara Menon,Corporate,South,Tamil Nadu,Coimbatore,Furniture,Tables,Desk,2,16255.63,0.2,1427.14,Cash
+ORD-00291,2025-10-22,Tara Menon,Consumer,East,Bihar,Patna,Technology,Computers,Laptop,3,149196.75,0.1,13862.43,Debit Card
+ORD-00837,2025-10-23,Arjun Das,Consumer,North,Rajasthan,Jaipur,Furniture,Chairs,Office Chair,1,5720.04,0.05,943.3,UPI
+ORD-01001,2025-10-23,Arjun Das,Small Business,North,Uttar Pradesh,Lucknow,Furniture,Storage,Bookshelf,3,19310.69,0.15,2782.23,Credit Card
+ORD-00227,2025-10-23,Aadhya Gupta,Consumer,North,Uttar Pradesh,Lucknow,Office Supplies,Accessories,Stapler,4,885.21,0.1,209.53,Debit Card
+ORD-00336,2025-10-23,Ishaan Kumar,Consumer,West,Maharashtra,Pune,Technology,Phones,Smartphone,1,19479.31,0.1,1862.77,Net Banking
+ORD-00885,2025-10-24,Ananya Rao,Consumer,East,West Bengal,Kolkata,Technology,Accessories,Headphones,2,3426.16,0.25,82.1,Cash
+ORD-00166,2025-10-25,Aadhya Gupta,Small Business,East,Bihar,Patna,Technology,Accessories,Monitor,2,20142.55,0.1,1683.68,Debit Card
+ORD-00514,2025-10-26,Diya Patel,Consumer,North,Uttar Pradesh,Lucknow,Office Supplies,Accessories,Stapler,4,1047.87,0.05,232.94,Cash
+ORD-00741,2025-10-26,Vivaan Shah,Small Business,South,Tamil Nadu,Chennai,Technology,Phones,Smartphone,3,49276.6,0.2,2495.51,UPI
+ORD-01025,2025-10-27,Aadhya Gupta,Corporate,East,Bihar,Patna,Office Supplies,Paper,Notebook,4,484.9,0.0,145.0,Credit Card
+ORD-00867,2025-10-27,Aarav Sharma,Small Business,East,Bihar,Patna,Office Supplies,Paper,Printer Paper,4,1483.29,0.0,415.6,Credit Card
+ORD-00149,2025-10-27,Advik Bose,Consumer,West,Maharashtra,Mumbai,Office Supplies,Paper,Notebook,2,230.01,0.0,83.43,Debit Card
+ORD-00849,2025-10-27,Diya Patel,Consumer,South,Telangana,Hyderabad,Office Supplies,Accessories,Stapler,4,833.59,0.25,117.83,Debit Card
+ORD-00028,2025-10-28,Diya Patel,Consumer,South,Tamil Nadu,Coimbatore,Technology,Computers,Laptop,2,92403.13,0.05,9773.83,UPI
+ORD-00433,2025-10-29,Ira Reddy,Small Business,South,Tamil Nadu,Coimbatore,Technology,Accessories,Headphones,5,9405.39,0.15,833.26,Net Banking
+ORD-00302,2025-10-29,Diya Patel,Small Business,South,Telangana,Hyderabad,Technology,Phones,Smartphone,1,17429.81,0.2,-98.97,UPI
+ORD-00794,2025-10-29,Ira Reddy,Consumer,South,Karnataka,Bengaluru,Technology,Accessories,Headphones,5,9542.9,0.2,477.32,Debit Card
+ORD-00605,2025-10-29,Rohan Iyer,Corporate,North,Rajasthan,Jaipur,Furniture,Chairs,Office Chair,5,24756.69,0.15,3520.96,UPI
+ORD-00524,2025-10-29,Rohan Iyer,Consumer,West,Maharashtra,Mumbai,Technology,Computers,Laptop,4,201126.35,0.1,21230.34,Credit Card
+ORD-01040,2025-10-29,Ishaan Kumar,Small Business,East,West Bengal,Kolkata,Furniture,Tables,Desk,3,28274.16,0.2,3147.79,Credit Card
+ORD-00553,2025-10-30,Advik Bose,Consumer,North,Delhi,Delhi,Furniture,Tables,Desk,3,24502.76,0.25,2498.25,Net Banking
+ORD-00334,2025-10-30,Tara Menon,Corporate,West,Maharashtra,Mumbai,Furniture,Chairs,Office Chair,2,11184.93,0.2,743.74,Cash
+ORD-00038,2025-10-30,Arjun Das,Consumer,West,Maharashtra,Mumbai,Technology,Accessories,Headphones,3,6453.08,0.2,112.79,Cash
+ORD-00482,2025-10-30,Ira Reddy,Corporate,North,Rajasthan,Jaipur,Office Supplies,Paper,Printer Paper,5,1361.39,0.15,227.87,Debit Card
+ORD-00545,2025-10-31,Sana Khan,Corporate,East,Odisha,Bhubaneswar,Technology,Accessories,Headphones,5,11499.78,0.05,1624.05,Debit Card
+ORD-00388,2025-10-31,Meera Nair,Small Business,West,Maharashtra,Pune,Technology,Phones,Smartphone,2,49172.53,0.0,9253.48,Net Banking
+ORD-00101,2025-10-31,Rohan Iyer,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Accessories,Stapler,1,212.01,0.1,52.61,Net Banking
+ORD-00084,2025-10-31,Rohan Iyer,Small Business,West,Maharashtra,Pune,Technology,Accessories,Monitor,2,16610.87,0.25,555.54,Net Banking
+ORD-00090,2025-10-31,Aarav Sharma,Small Business,North,Delhi,Delhi,Technology,Phones,Smartphone,5,79549.1,0.2,5225.35,Credit Card
+ORD-00611,2025-11-01,Advik Bose,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Writing,Pen Set,1,137.84,0.25,25.64,UPI
+ORD-00582,2025-11-01,Arjun Das,Small Business,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,Printer Paper,1,310.0,0.0,88.1,UPI
+ORD-01097,2025-11-01,Tara Menon,Corporate,South,Tamil Nadu,Coimbatore,Technology,Accessories,Headphones,1,2112.01,0.15,197.05,Debit Card
+ORD-01080,2025-11-02,Aarav Sharma,Small Business,East,Odisha,Bhubaneswar,Furniture,Chairs,Office Chair,4,18710.56,0.2,1055.32,UPI
+ORD-01016,2025-11-02,Rohan Iyer,Corporate,South,Tamil Nadu,Coimbatore,Office Supplies,Paper,Notebook,2,201.03,0.1,48.03,Credit Card
+ORD-00868,2025-11-02,Sana Khan,Small Business,East,Odisha,Bhubaneswar,Technology,Accessories,Headphones,4,9473.41,0.0,1421.54,Cash
+ORD-00816,2025-11-02,Kabir Singh,Small Business,East,Bihar,Patna,Furniture,Storage,Bookshelf,2,13410.37,0.15,2188.37,UPI
+ORD-00589,2025-11-02,Aadhya Gupta,Small Business,South,Karnataka,Bengaluru,Office Supplies,Paper,Printer Paper,2,589.61,0.15,137.94,Net Banking
+ORD-00459,2025-11-03,Ishaan Kumar,Small Business,West,Maharashtra,Pune,Office Supplies,Accessories,Stapler,3,559.0,0.2,117.45,Cash
+ORD-01086,2025-11-03,Aarav Sharma,Corporate,West,Maharashtra,Pune,Technology,Accessories,Monitor,2,26608.87,0.0,3929.55,Net Banking
+ORD-01125,2025-11-03,Vivaan Shah,Consumer,North,Rajasthan,Jaipur,Office Supplies,Accessories,Stapler,2,451.43,0.0,163.04,UPI
+ORD-00963,2025-11-03,Meera Nair,Small Business,North,Rajasthan,Jaipur,Technology,Accessories,Monitor,4,46413.42,0.1,4851.16,UPI
+ORD-00019,2025-11-03,Vivaan Shah,Small Business,East,Bihar,Patna,Technology,Computers,Laptop,3,119236.53,0.25,7301.23,Debit Card
+ORD-00513,2025-11-03,Sana Khan,Consumer,South,Telangana,Hyderabad,Furniture,Storage,Bookshelf,1,7661.16,0.1,1337.77,Credit Card
+ORD-01093,2025-11-04,Arjun Das,Corporate,East,Odisha,Bhubaneswar,Office Supplies,Writing,Pen Set,5,833.54,0.0,255.64,Net Banking
+ORD-01126,2025-11-04,Aarav Sharma,Small Business,East,West Bengal,Kolkata,Office Supplies,Paper,Notebook,4,398.86,0.1,83.33,Cash
+ORD-00093,2025-11-04,Aarav Sharma,Corporate,North,Delhi,Delhi,Furniture,Chairs,Office Chair,4,22384.25,0.1,5248.47,Cash
+ORD-01024,2025-11-04,Neel Joshi,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Paper,Notebook,2,192.1,0.1,28.67,Net Banking
+ORD-00590,2025-11-04,Arjun Das,Small Business,East,West Bengal,Kolkata,Technology,Accessories,Monitor,4,42873.33,0.05,2911.75,Net Banking
+ORD-00865,2025-11-05,Ananya Rao,Consumer,South,Karnataka,Bengaluru,Technology,Computers,Laptop,2,99317.33,0.0,19033.61,Net Banking
+ORD-01144,2025-11-05,Kabir Singh,Consumer,West,Maharashtra,Pune,Furniture,Chairs,Office Chair,1,5456.84,0.15,847.11,Debit Card
+ORD-00361,2025-11-05,Rohan Iyer,Consumer,West,Maharashtra,Pune,Technology,Phones,Smartphone,3,61855.28,0.0,9979.51,Net Banking
+ORD-00775,2025-11-05,Rohan Iyer,Small Business,South,Tamil Nadu,Coimbatore,Office Supplies,Writing,Pen Set,5,835.12,0.15,181.06,Net Banking
+ORD-00723,2025-11-05,Advik Bose,Consumer,East,Odisha,Bhubaneswar,Office Supplies,Paper,Printer Paper,4,1304.94,0.1,308.86,Cash
+ORD-01163,2025-11-06,Vivaan Shah,Corporate,West,Maharashtra,Pune,Technology,Accessories,Monitor,3,29289.99,0.15,2539.11,Debit Card
+ORD-00477,2025-11-06,Aarav Sharma,Corporate,North,Delhi,Delhi,Office Supplies,Writing,Pen Set,4,635.76,0.1,127.78,UPI
+ORD-00650,2025-11-06,Ishaan Kumar,Corporate,North,Rajasthan,Jaipur,Office Supplies,Writing,Pen Set,2,357.82,0.05,101.25,Net Banking
+ORD-01158,2025-11-07,Ishaan Kumar,Consumer,South,Telangana,Hyderabad,Office Supplies,Accessories,Stapler,1,227.42,0.05,63.57,Cash
+ORD-01150,2025-11-07,Aarav Sharma,Corporate,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,4,29816.89,0.1,5176.46,UPI
+ORD-00856,2025-11-07,Diya Patel,Consumer,South,Tamil Nadu,Chennai,Office Supplies,Writing,Pen Set,4,682.61,0.05,168.72,UPI
+ORD-00882,2025-11-07,Ananya Rao,Small Business,North,Rajasthan,Jaipur,Furniture,Chairs,Office Chair,1,5843.73,0.0,1142.29,Debit Card
+ORD-00780,2025-11-07,Rohan Iyer,Consumer,South,Karnataka,Bengaluru,Furniture,Tables,Desk,3,29299.95,0.2,2635.59,UPI
+ORD-00560,2025-11-07,Aadhya Gupta,Small Business,West,Gujarat,Ahmedabad,Technology,Computers,Laptop,5,259604.4,0.1,18668.93,Cash
+ORD-01007,2025-11-07,Sana Khan,Corporate,West,Maharashtra,Mumbai,Technology,Computers,Laptop,2,88726.07,0.2,2192.54,Cash
+ORD-00297,2025-11-07,Kabir Singh,Corporate,West,Gujarat,Ahmedabad,Furniture,Chairs,Office Chair,5,26924.67,0.2,2157.17,Cash
+ORD-00643,2025-11-08,Ishaan Kumar,Consumer,North,Delhi,Delhi,Technology,Computers,Laptop,3,183140.47,0.0,25267.71,Credit Card
+ORD-01127,2025-11-08,Ananya Rao,Consumer,West,Maharashtra,Pune,Office Supplies,Accessories,Stapler,2,488.0,0.1,144.23,Credit Card
+ORD-00146,2025-11-08,Kiara Jain,Corporate,West,Gujarat,Ahmedabad,Technology,Computers,Laptop,1,44981.31,0.15,2345.24,Debit Card
+ORD-00835,2025-11-08,Meera Nair,Corporate,West,Gujarat,Ahmedabad,Office Supplies,Writing,Pen Set,5,808.39,0.05,226.05,Net Banking
+ORD-00232,2025-11-09,Advik Bose,Small Business,East,Bihar,Patna,Office Supplies,Paper,Printer Paper,3,965.85,0.0,313.89,Debit Card
+ORD-00125,2025-11-09,Neel Joshi,Corporate,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,2,17600.7,0.0,4262.18,Cash
+ORD-01042,2025-11-09,Ananya Rao,Small Business,East,Bihar,Patna,Office Supplies,Writing,Pen Set,5,689.75,0.15,124.04,Cash
+ORD-00151,2025-11-09,Meera Nair,Consumer,West,Maharashtra,Mumbai,Technology,Accessories,Monitor,5,43730.26,0.2,1012.52,Credit Card
+ORD-00006,2025-11-10,Aadhya Gupta,Small Business,North,Rajasthan,Jaipur,Technology,Accessories,Headphones,5,10599.96,0.2,205.66,Debit Card
+ORD-00610,2025-11-10,Advik Bose,Corporate,East,Odisha,Bhubaneswar,Technology,Phones,Smartphone,5,89516.08,0.15,7125.56,Cash
+ORD-00037,2025-11-10,Advik Bose,Corporate,West,Maharashtra,Mumbai,Furniture,Tables,Desk,4,39374.35,0.1,7335.17,Net Banking
+ORD-00668,2025-11-11,Ishaan Kumar,Corporate,South,Karnataka,Bengaluru,Technology,Accessories,Monitor,4,39343.17,0.15,2352.49,Debit Card
+ORD-00427,2025-11-12,Ananya Rao,Small Business,West,Gujarat,Ahmedabad,Technology,Accessories,Monitor,3,34337.58,0.1,2488.88,Credit Card
+ORD-00829,2025-11-12,Kabir Singh,Corporate,South,Tamil Nadu,Coimbatore,Furniture,Storage,Bookshelf,5,27807.02,0.25,1014.3,Credit Card
+ORD-00492,2025-11-13,Vivaan Shah,Consumer,West,Maharashtra,Pune,Office Supplies,Paper,Notebook,4,404.68,0.05,109.4,UPI
+ORD-00504,2025-11-13,Ira Reddy,Small Business,West,Maharashtra,Pune,Technology,Phones,Smartphone,2,48516.18,0.0,7524.85,Debit Card
+ORD-01023,2025-11-14,Aarav Sharma,Consumer,South,Tamil Nadu,Coimbatore,Furniture,Chairs,Office Chair,3,19455.03,0.1,3724.75,Cash
+ORD-00921,2025-11-15,Tara Menon,Corporate,West,Gujarat,Ahmedabad,Office Supplies,Writing,Pen Set,3,538.99,0.1,139.81,Debit Card
+ORD-00396,2025-11-16,Aadhya Gupta,Consumer,East,Odisha,Bhubaneswar,Furniture,Tables,Desk,5,58498.32,0.0,12150.47,Cash
+ORD-00558,2025-11-16,Tara Menon,Corporate,East,Bihar,Patna,Office Supplies,Writing,Pen Set,1,142.58,0.15,50.73,Debit Card
+ORD-00781,2025-11-17,Diya Patel,Consumer,North,Delhi,Delhi,Technology,Phones,Smartphone,5,117304.58,0.0,19184.16,UPI
+ORD-00812,2025-11-17,Kabir Singh,Small Business,South,Tamil Nadu,Coimbatore,Office Supplies,Writing,Pen Set,2,336.75,0.15,91.19,UPI
+ORD-00517,2025-11-18,Arjun Das,Consumer,East,Odisha,Bhubaneswar,Technology,Accessories,Headphones,4,8196.63,0.2,31.29,UPI
+ORD-01141,2025-11-18,Kabir Singh,Consumer,South,Telangana,Hyderabad,Technology,Phones,Smartphone,4,65692.07,0.25,-272.94,Credit Card
+ORD-00904,2025-11-19,Advik Bose,Consumer,West,Gujarat,Ahmedabad,Furniture,Tables,Desk,1,8262.82,0.25,184.85,Credit Card
+ORD-01004,2025-11-20,Advik Bose,Small Business,North,Rajasthan,Jaipur,Office Supplies,Writing,Pen Set,1,154.85,0.05,51.91,Debit Card
+ORD-00375,2025-11-20,Vivaan Shah,Small Business,West,Maharashtra,Pune,Technology,Computers,Laptop,3,161512.17,0.1,16344.82,Cash
+ORD-00035,2025-11-21,Ishaan Kumar,Consumer,North,Delhi,Delhi,Office Supplies,Paper,Notebook,1,130.78,0.0,43.09,Credit Card
+ORD-00565,2025-11-21,Diya Patel,Small Business,West,Maharashtra,Pune,Furniture,Storage,Bookshelf,4,28197.3,0.0,7025.13,Cash
+ORD-00358,2025-11-22,Sana Khan,Corporate,West,Gujarat,Ahmedabad,Office Supplies,Writing,Pen Set,1,159.15,0.2,9.4,Debit Card
+ORD-00362,2025-11-22,Vivaan Shah,Corporate,South,Telangana,Hyderabad,Office Supplies,Writing,Pen Set,4,624.14,0.15,123.6,Net Banking
+ORD-00389,2025-11-22,Vivaan Shah,Corporate,South,Tamil Nadu,Coimbatore,Furniture,Tables,Desk,1,11863.95,0.0,2453.09,Credit Card
+ORD-00048,2025-11-22,Kabir Singh,Corporate,South,Karnataka,Bengaluru,Technology,Computers,Laptop,2,119576.98,0.0,19096.19,Debit Card
+ORD-00579,2025-11-23,Sana Khan,Consumer,East,West Bengal,Kolkata,Technology,Accessories,Monitor,4,44202.08,0.0,8333.73,UPI
+ORD-00364,2025-11-23,Diya Patel,Consumer,West,Maharashtra,Mumbai,Office Supplies,Paper,Notebook,4,400.4,0.2,65.7,UPI
+ORD-00740,2025-11-24,Advik Bose,Corporate,West,Maharashtra,Pune,Furniture,Tables,Desk,1,9234.7,0.1,1271.15,Credit Card
+ORD-00095,2025-11-24,Ananya Rao,Small Business,North,Uttar Pradesh,Lucknow,Furniture,Storage,Bookshelf,3,17860.21,0.25,1432.66,UPI
+ORD-00828,2025-11-24,Arjun Das,Small Business,East,Odisha,Bhubaneswar,Office Supplies,Paper,Printer Paper,2,681.57,0.0,204.7,Credit Card
+ORD-00304,2025-11-24,Diya Patel,Small Business,South,Telangana,Hyderabad,Office Supplies,Accessories,Stapler,2,450.22,0.15,89.02,Credit Card
+ORD-00179,2025-11-25,Vivaan Shah,Consumer,South,Karnataka,Bengaluru,Technology,Phones,Smartphone,2,41410.85,0.05,5915.64,Credit Card
+ORD-00592,2025-11-26,Ananya Rao,Corporate,West,Maharashtra,Mumbai,Technology,Computers,Laptop,3,172676.83,0.0,23733.95,Credit Card
+ORD-00220,2025-11-26,Rohan Iyer,Small Business,South,Tamil Nadu,Chennai,Furniture,Chairs,Office Chair,4,24734.38,0.15,2472.88,UPI
+ORD-01037,2025-11-26,Ananya Rao,Corporate,East,Bihar,Patna,Office Supplies,Accessories,Stapler,3,637.0,0.2,97.98,Cash
+ORD-00067,2025-11-27,Neel Joshi,Small Business,South,Tamil Nadu,Coimbatore,Furniture,Storage,Bookshelf,4,26878.51,0.2,3580.89,Credit Card
+ORD-00345,2025-11-27,Ira Reddy,Small Business,South,Tamil Nadu,Chennai,Furniture,Tables,Desk,1,9670.37,0.1,1556.59,Credit Card
+ORD-01108,2025-11-28,Diya Patel,Corporate,West,Maharashtra,Pune,Furniture,Storage,Bookshelf,2,12548.39,0.15,1565.89,Cash
+ORD-01154,2025-11-28,Kabir Singh,Consumer,South,Telangana,Hyderabad,Furniture,Tables,Desk,2,16795.97,0.2,1630.65,Debit Card
+ORD-00202,2025-11-28,Diya Patel,Consumer,West,Gujarat,Ahmedabad,Office Supplies,Writing,Pen Set,3,481.61,0.0,130.65,Net Banking
+ORD-00843,2025-11-28,Advik Bose,Small Business,East,Bihar,Patna,Technology,Phones,Smartphone,3,44316.32,0.25,840.95,Net Banking
+ORD-00840,2025-11-29,Advik Bose,Consumer,North,Uttar Pradesh,Lucknow,Technology,Accessories,Monitor,4,50550.17,0.0,8339.82,Credit Card
+ORD-00943,2025-11-30,Diya Patel,Corporate,East,West Bengal,Kolkata,Technology,Accessories,Headphones,1,1801.5,0.25,9.15,Net Banking
+ORD-00529,2025-12-01,Neel Joshi,Corporate,North,Rajasthan,Jaipur,Technology,Accessories,Headphones,1,1701.83,0.25,12.52,Net Banking
+ORD-01170,2025-12-01,Sana Khan,Consumer,East,Bihar,Patna,Office Supplies,Accessories,Stapler,4,824.35,0.2,125.85,Credit Card
+ORD-00324,2025-12-01,Neel Joshi,Consumer,East,West Bengal,Kolkata,Technology,Accessories,Headphones,4,9186.69,0.15,1035.51,Net Banking
+ORD-00642,2025-12-01,Arjun Das,Corporate,West,Maharashtra,Pune,Technology,Accessories,Headphones,3,6588.0,0.15,537.28,Cash
+ORD-00153,2025-12-01,Vivaan Shah,Corporate,South,Tamil Nadu,Coimbatore,Furniture,Storage,Bookshelf,5,27858.16,0.25,2030.95,Debit Card
+ORD-01081,2025-12-02,Aarav Sharma,Small Business,South,Karnataka,Bengaluru,Furniture,Storage,Bookshelf,5,41688.74,0.0,10308.03,Debit Card
+ORD-01103,2025-12-02,Rohan Iyer,Small Business,West,Maharashtra,Mumbai,Technology,Computers,Laptop,1,60411.17,0.0,9409.66,Debit Card
+ORD-00969,2025-12-02,Ishaan Kumar,Consumer,West,Maharashtra,Mumbai,Technology,Accessories,Monitor,4,40137.33,0.15,3618.39,UPI
+ORD-00715,2025-12-02,Rohan Iyer,Consumer,South,Karnataka,Bengaluru,Technology,Accessories,Monitor,1,10377.33,0.2,43.58,Cash
+ORD-00669,2025-12-02,Kabir Singh,Corporate,North,Uttar Pradesh,Lucknow,Technology,Phones,Smartphone,5,87848.73,0.2,3489.87,Credit Card
+ORD-00804,2025-12-02,Neel Joshi,Consumer,North,Delhi,Delhi,Furniture,Tables,Desk,2,17491.2,0.2,1129.01,Credit Card
+ORD-00530,2025-12-03,Meera Nair,Corporate,East,West Bengal,Kolkata,Office Supplies,Accessories,Stapler,2,357.65,0.2,51.37,Net Banking
+ORD-00061,2025-12-03,Diya Patel,Consumer,East,West Bengal,Kolkata,Office Supplies,Writing,Pen Set,2,376.37,0.05,90.53,Cash
+ORD-00733,2025-12-03,Rohan Iyer,Corporate,West,Gujarat,Ahmedabad,Technology,Accessories,Monitor,2,21863.08,0.05,3421.62,Debit Card
+ORD-01006,2025-12-03,Vivaan Shah,Consumer,East,West Bengal,Kolkata,Technology,Phones,Smartphone,2,47401.66,0.0,5564.84,Credit Card
+ORD-00577,2025-12-04,Aadhya Gupta,Consumer,North,Delhi,Delhi,Office Supplies,Paper,Printer Paper,2,687.97,0.0,212.63,Debit Card
+ORD-00586,2025-12-04,Ananya Rao,Small Business,South,Tamil Nadu,Chennai,Furniture,Tables,Desk,3,23559.89,0.2,2926.6,Cash
+ORD-00527,2025-12-04,Sana Khan,Small Business,East,West Bengal,Kolkata,Furniture,Chairs,Office Chair,1,6541.28,0.0,1577.48,Cash
+ORD-00264,2025-12-04,Ishaan Kumar,Small Business,West,Maharashtra,Pune,Furniture,Tables,Desk,5,49189.68,0.0,13174.17,Credit Card
+ORD-00452,2025-12-04,Ishaan Kumar,Consumer,South,Tamil Nadu,Coimbatore,Furniture,Storage,Bookshelf,4,34686.38,0.0,8663.19,Cash
+ORD-01067,2025-12-04,Kiara Jain,Corporate,North,Delhi,Delhi,Furniture,Storage,Bookshelf,1,6923.69,0.2,558.26,Cash
+ORD-00438,2025-12-05,Vivaan Shah,Corporate,South,Telangana,Hyderabad,Technology,Accessories,Monitor,5,59188.61,0.05,6634.76,Debit Card
+ORD-00421,2025-12-05,Diya Patel,Corporate,South,Tamil Nadu,Coimbatore,Furniture,Tables,Desk,2,20315.55,0.15,2879.34,UPI
+ORD-00862,2025-12-05,Kiara Jain,Small Business,South,Tamil Nadu,Chennai,Technology,Computers,Laptop,3,131516.78,0.25,1028.76,Cash
+ORD-00024,2025-12-05,Kabir Singh,Consumer,North,Uttar Pradesh,Lucknow,Furniture,Chairs,Office Chair,4,21360.39,0.1,3639.41,Net Banking
+ORD-01182,2025-12-05,Arjun Das,Corporate,North,Delhi,Delhi,Furniture,Storage,Bookshelf,2,13467.96,0.15,1240.47,Debit Card
+ORD-00499,2025-12-05,Aadhya Gupta,Corporate,South,Tamil Nadu,Chennai,Furniture,Storage,Bookshelf,5,40253.65,0.05,7601.69,Cash
+ORD-00722,2025-12-06,Kiara Jain,Small Business,South,Tamil Nadu,Chennai,Office Supplies,Accessories,Stapler,2,334.4,0.25,45.23,UPI
+ORD-00693,2025-12-06,Aarav Sharma,Corporate,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Notebook,1,96.74,0.15,33.12,Credit Card
+ORD-01143,2025-12-06,Advik Bose,Corporate,West,Maharashtra,Mumbai,Furniture,Chairs,Office Chair,1,5761.1,0.2,660.11,Cash
+ORD-00470,2025-12-07,Tara Menon,Consumer,West,Maharashtra,Mumbai,Technology,Computers,Laptop,3,143198.81,0.05,16716.82,Debit Card
+ORD-00491,2025-12-07,Ira Reddy,Consumer,South,Tamil Nadu,Chennai,Technology,Computers,Laptop,2,104193.27,0.15,5226.68,Credit Card
+ORD-00382,2025-12-08,Ira Reddy,Small Business,West,Maharashtra,Mumbai,Office Supplies,Writing,Pen Set,5,760.62,0.15,145.4,UPI
+ORD-00754,2025-12-08,Ishaan Kumar,Corporate,West,Maharashtra,Pune,Technology,Accessories,Headphones,2,5145.75,0.0,576.89,Credit Card
+ORD-00348,2025-12-08,Diya Patel,Small Business,South,Telangana,Hyderabad,Furniture,Tables,Desk,1,10359.28,0.05,2073.95,Cash
+ORD-00409,2025-12-08,Rohan Iyer,Small Business,North,Uttar Pradesh,Lucknow,Technology,Computers,Laptop,3,123557.15,0.25,3437.62,UPI
+ORD-00680,2025-12-08,Diya Patel,Consumer,South,Telangana,Hyderabad,Technology,Phones,Smartphone,2,45628.38,0.05,7426.2,Cash
+ORD-00764,2025-12-08,Arjun Das,Corporate,West,Maharashtra,Pune,Technology,Computers,Laptop,3,144364.04,0.1,15715.22,UPI
+ORD-00319,2025-12-09,Kabir Singh,Small Business,West,Gujarat,Ahmedabad,Office Supplies,Accessories,Stapler,2,465.44,0.1,86.87,Net Banking
+ORD-00181,2025-12-09,Diya Patel,Small Business,North,Rajasthan,Jaipur,Office Supplies,Paper,Printer Paper,2,604.64,0.2,90.78,Cash
+ORD-00286,2025-12-09,Kabir Singh,Consumer,North,Rajasthan,Jaipur,Furniture,Chairs,Office Chair,4,18930.49,0.25,985.7,UPI
+ORD-00081,2025-12-10,Tara Menon,Corporate,West,Maharashtra,Pune,Technology,Phones,Smartphone,5,117815.15,0.0,19595.27,Cash
+ORD-00936,2025-12-10,Rohan Iyer,Small Business,South,Karnataka,Bengaluru,Office Supplies,Paper,Printer Paper,1,288.86,0.1,73.28,UPI
+ORD-01109,2025-12-10,Tara Menon,Corporate,East,Bihar,Patna,Technology,Accessories,Headphones,2,4283.89,0.05,547.3,Credit Card
+ORD-00949,2025-12-12,Kabir Singh,Small Business,North,Uttar Pradesh,Lucknow,Furniture,Tables,Desk,2,20881.69,0.0,4581.74,Debit Card
+ORD-00694,2025-12-12,Kabir Singh,Corporate,East,Odisha,Bhubaneswar,Furniture,Chairs,Office Chair,2,12858.04,0.05,2397.24,Cash
+ORD-00383,2025-12-12,Kabir Singh,Small Business,North,Rajasthan,Jaipur,Technology,Accessories,Monitor,1,9469.36,0.15,553.02,Net Banking
+ORD-00926,2025-12-12,Vivaan Shah,Small Business,South,Telangana,Hyderabad,Furniture,Chairs,Office Chair,4,27500.38,0.0,6830.6,Credit Card
+ORD-00763,2025-12-13,Aarav Sharma,Consumer,South,Tamil Nadu,Coimbatore,Furniture,Tables,Desk,2,15327.89,0.25,499.81,Credit Card
+ORD-00571,2025-12-13,Neel Joshi,Small Business,North,Rajasthan,Jaipur,Technology,Computers,Laptop,1,48168.7,0.05,5883.48,Debit Card
+ORD-00965,2025-12-13,Rohan Iyer,Consumer,West,Maharashtra,Pune,Office Supplies,Accessories,Stapler,1,208.71,0.25,25.29,Cash
+ORD-00640,2025-12-13,Neel Joshi,Consumer,South,Tamil Nadu,Chennai,Office Supplies,Writing,Pen Set,2,247.38,0.25,37.29,Net Banking
+ORD-00671,2025-12-14,Aadhya Gupta,Consumer,West,Maharashtra,Mumbai,Technology,Accessories,Headphones,2,4040.76,0.25,26.16,UPI
+ORD-00340,2025-12-14,Kabir Singh,Small Business,North,Delhi,Delhi,Office Supplies,Accessories,Stapler,2,477.16,0.05,134.2,Credit Card
+ORD-00776,2025-12-14,Ishaan Kumar,Small Business,East,Bihar,Patna,Office Supplies,Paper,Printer Paper,4,1206.05,0.1,251.05,Credit Card
+ORD-00448,2025-12-15,Kabir Singh,Consumer,East,West Bengal,Kolkata,Furniture,Chairs,Office Chair,3,13576.73,0.25,985.31,Cash
+ORD-00293,2025-12-15,Ishaan Kumar,Corporate,South,Karnataka,Bengaluru,Office Supplies,Writing,Pen Set,3,476.87,0.1,116.36,Cash
+ORD-00274,2025-12-16,Ishaan Kumar,Corporate,North,Delhi,Delhi,Furniture,Storage,Bookshelf,3,21010.79,0.1,2336.35,Net Banking
+ORD-01054,2025-12-16,Meera Nair,Small Business,East,Bihar,Patna,Furniture,Tables,Desk,1,7428.25,0.25,665.35,Cash
+ORD-01083,2025-12-16,Ira Reddy,Small Business,North,Uttar Pradesh,Lucknow,Technology,Phones,Smartphone,1,21502.48,0.05,2943.21,Debit Card
+ORD-00684,2025-12-16,Meera Nair,Small Business,South,Telangana,Hyderabad,Office Supplies,Paper,Printer Paper,2,639.9,0.1,166.99,Cash
+ORD-00515,2025-12-17,Kiara Jain,Consumer,East,Bihar,Patna,Technology,Computers,Laptop,5,219619.49,0.25,-9962.41,Debit Card
+ORD-00649,2025-12-17,Ishaan Kumar,Corporate,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Notebook,2,223.45,0.1,30.59,Cash
+ORD-00195,2025-12-17,Aadhya Gupta,Consumer,East,Bihar,Patna,Furniture,Tables,Desk,2,19271.54,0.05,4109.75,Credit Card
+ORD-00751,2025-12-17,Kiara Jain,Corporate,West,Gujarat,Ahmedabad,Technology,Accessories,Monitor,5,54327.67,0.1,5939.86,UPI
+ORD-00683,2025-12-17,Kiara Jain,Corporate,North,Delhi,Delhi,Furniture,Storage,Bookshelf,2,12655.22,0.2,1530.61,Credit Card
+ORD-00451,2025-12-17,Aadhya Gupta,Corporate,South,Tamil Nadu,Chennai,Office Supplies,Accessories,Stapler,1,208.68,0.25,33.79,Debit Card
+ORD-00200,2025-12-18,Vivaan Shah,Consumer,West,Gujarat,Ahmedabad,Furniture,Tables,Desk,5,55193.45,0.05,8989.42,Cash
+ORD-00503,2025-12-18,Diya Patel,Consumer,South,Tamil Nadu,Coimbatore,Furniture,Storage,Bookshelf,5,31371.77,0.15,4599.53,Cash
+ORD-00999,2025-12-18,Aadhya Gupta,Corporate,East,Odisha,Bhubaneswar,Office Supplies,Paper,Notebook,5,533.81,0.15,125.54,Credit Card
+ORD-00337,2025-12-18,Ishaan Kumar,Corporate,East,Bihar,Patna,Technology,Computers,Laptop,4,187482.92,0.2,5563.84,UPI
+ORD-00853,2025-12-18,Ira Reddy,Consumer,West,Gujarat,Ahmedabad,Technology,Accessories,Monitor,1,10716.48,0.2,49.29,Cash
+ORD-00466,2025-12-19,Ishaan Kumar,Corporate,East,Bihar,Patna,Technology,Accessories,Headphones,4,9199.17,0.15,783.78,Net Banking
+ORD-00609,2025-12-19,Arjun Das,Small Business,North,Delhi,Delhi,Office Supplies,Writing,Pen Set,2,310.69,0.2,60.72,Net Banking
+ORD-00797,2025-12-20,Ishaan Kumar,Small Business,South,Tamil Nadu,Coimbatore,Furniture,Tables,Desk,4,35994.92,0.2,774.31,Net Banking
+ORD-00417,2025-12-20,Kabir Singh,Corporate,South,Karnataka,Bengaluru,Office Supplies,Paper,Notebook,5,541.35,0.15,122.63,UPI
+ORD-00355,2025-12-20,Kiara Jain,Consumer,North,Delhi,Delhi,Technology,Phones,Smartphone,4,71518.35,0.25,2664.87,Debit Card
+ORD-00208,2025-12-20,Aarav Sharma,Corporate,West,Maharashtra,Pune,Technology,Accessories,Monitor,3,27947.96,0.25,358.41,Credit Card
+ORD-00861,2025-12-20,Tara Menon,Small Business,North,Uttar Pradesh,Lucknow,Furniture,Tables,Desk,2,16878.32,0.15,2169.98,Credit Card
+ORD-00064,2025-12-20,Aadhya Gupta,Corporate,North,Uttar Pradesh,Lucknow,Office Supplies,Paper,Printer Paper,1,277.25,0.15,62.5,UPI
+ORD-00959,2025-12-21,Diya Patel,Corporate,West,Maharashtra,Mumbai,Technology,Accessories,Headphones,2,5379.63,0.0,712.02,UPI
+ORD-00046,2025-12-21,Meera Nair,Corporate,North,Delhi,Delhi,Furniture,Tables,Desk,5,40906.14,0.2,4252.75,Cash
+ORD-00404,2025-12-21,Advik Bose,Small Business,South,Telangana,Hyderabad,Furniture,Tables,Desk,4,45108.05,0.05,7948.73,Cash
+ORD-00441,2025-12-22,Arjun Das,Small Business,West,Maharashtra,Pune,Technology,Accessories,Monitor,4,40631.02,0.05,6625.0,Credit Card
+ORD-00325,2025-12-22,Aarav Sharma,Corporate,East,Odisha,Bhubaneswar,Furniture,Storage,Bookshelf,4,32537.76,0.05,4728.27,Debit Card
+ORD-00947,2025-12-22,Diya Patel,Consumer,West,Gujarat,Ahmedabad,Furniture,Chairs,Office Chair,2,10691.39,0.25,675.12,UPI
+ORD-00012,2025-12-23,Vivaan Shah,Small Business,South,Tamil Nadu,Coimbatore,Furniture,Tables,Desk,1,8827.71,0.1,1140.03,Cash
+ORD-00894,2025-12-24,Aarav Sharma,Consumer,East,Odisha,Bhubaneswar,Furniture,Tables,Desk,1,8757.46,0.25,139.79,Net Banking
+ORD-00914,2025-12-24,Aadhya Gupta,Consumer,West,Gujarat,Ahmedabad,Furniture,Tables,Desk,5,51613.96,0.1,7281.22,Credit Card
+ORD-00594,2025-12-24,Rohan Iyer,Corporate,North,Rajasthan,Jaipur,Furniture,Storage,Bookshelf,1,8503.52,0.0,2459.1,UPI
+ORD-00851,2025-12-24,Meera Nair,Consumer,East,Bihar,Patna,Furniture,Tables,Desk,2,20355.6,0.0,5407.57,Credit Card
+ORD-01198,2025-12-25,Kabir Singh,Small Business,East,Bihar,Patna,Office Supplies,Paper,Printer Paper,1,251.18,0.2,32.7,Net Banking
+ORD-00141,2025-12-25,Kiara Jain,Corporate,West,Maharashtra,Mumbai,Furniture,Storage,Bookshelf,2,12718.9,0.25,923.49,Debit Card
+ORD-00555,2025-12-26,Ira Reddy,Small Business,West,Maharashtra,Mumbai,Technology,Phones,Smartphone,1,19702.76,0.15,499.68,Credit Card
+ORD-00772,2025-12-27,Advik Bose,Small Business,South,Karnataka,Bengaluru,Office Supplies,Writing,Pen Set,1,128.79,0.2,7.21,Credit Card
+ORD-01082,2025-12-28,Aadhya Gupta,Corporate,West,Maharashtra,Mumbai,Furniture,Tables,Desk,2,15803.53,0.25,1090.4,Debit Card
+ORD-01088,2025-12-28,Meera Nair,Small Business,East,Odisha,Bhubaneswar,Office Supplies,Writing,Pen Set,3,428.23,0.2,70.97,Debit Card
+ORD-00347,2025-12-28,Ira Reddy,Corporate,East,Bihar,Patna,Office Supplies,Writing,Pen Set,5,893.14,0.0,236.2,Credit Card
+ORD-00265,2025-12-28,Vivaan Shah,Consumer,East,Odisha,Bhubaneswar,Furniture,Storage,Bookshelf,5,40335.02,0.0,8362.35,UPI
+ORD-00356,2025-12-29,Ananya Rao,Small Business,East,West Bengal,Kolkata,Technology,Phones,Smartphone,3,71819.99,0.0,9300.91,Net Banking
+ORD-00145,2025-12-29,Advik Bose,Consumer,East,West Bengal,Kolkata,Furniture,Chairs,Office Chair,3,18194.39,0.15,2603.5,Credit Card
+ORD-01056,2025-12-30,Ananya Rao,Consumer,East,West Bengal,Kolkata,Office Supplies,Paper,Notebook,4,399.76,0.25,54.46,Cash
+ORD-00161,2025-12-30,Kabir Singh,Consumer,East,Odisha,Bhubaneswar,Technology,Accessories,Headphones,5,13051.11,0.05,1841.05,Debit Card
+ORD-00691,2025-12-30,Kiara Jain,Consumer,North,Rajasthan,Jaipur,Technology,Accessories,Headphones,4,8471.64,0.2,109.17,UPI
+ORD-00810,2025-12-30,Aarav Sharma,Corporate,South,Karnataka,Bengaluru,Furniture,Storage,Bookshelf,3,19811.11,0.15,2137.6,Credit Card
+ORD-00511,2025-12-30,Meera Nair,Small Business,East,Odisha,Bhubaneswar,Furniture,Chairs,Office Chair,4,21116.54,0.15,2833.74,Net Banking
+ORD-01117,2025-12-30,Rohan Iyer,Corporate,North,Rajasthan,Jaipur,Furniture,Storage,Bookshelf,3,24126.07,0.0,6156.14,UPI
+ORD-01169,2025-12-31,Kiara Jain,Corporate,West,Gujarat,Ahmedabad,Furniture,Storage,Bookshelf,5,38578.45,0.1,6135.58,Cash
+ORD-00401,2025-12-31,Ishaan Kumar,Consumer,West,Gujarat,Ahmedabad,Technology,Accessories,Headphones,4,8350.57,0.2,29.82,Credit Card
+ORD-00820,2025-12-31,Neel Joshi,Small Business,East,Bihar,Patna,Furniture,Chairs,Office Chair,1,5479.0,0.2,281.1,UPI
